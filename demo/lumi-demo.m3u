@@ -1,19 +1,89 @@
 #EXTM3U url-tvg="https://bigpercaso.github.io/lumitvpro/demo/epg.xml"
-#EXTINF:-1 tvg-id="lumi4" tvg-name="Lumi Cinema" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/lumi4.png" group-title="Animation",Lumi Cinema
+#EXTINF:-1 tvg-id="eins" tvg-chno="1" tvg-name="Lumi 1" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/eins.png" group-title="Vollprogramm",Lumi 1
 https://test-streams.mux.dev/tos_ismc/main.m3u8
-#EXTINF:-1 tvg-id="lumi3" tvg-name="Lumi Kids" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/lumi3.png" group-title="Animation",Lumi Kids
+#EXTINF:-1 tvg-id="zwei" tvg-chno="2" tvg-name="Lumi 2" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/zwei.png" group-title="Vollprogramm",Lumi 2
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
-#EXTINF:-1 tvg-id="lumi1" tvg-name="Lumi Demo 1" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/lumi1.png" group-title="Demo",Lumi Demo 1
+#EXTINF:-1 tvg-id="news" tvg-chno="3" tvg-name="Lumi News" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/news.png" group-title="Nachrichten",Lumi News
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="info24" tvg-chno="4" tvg-name="Lumi 24" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/info24.png" group-title="Nachrichten",Lumi 24
 https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
-#EXTINF:-1 tvg-id="lumi2" tvg-name="Lumi Demo 2" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/lumi2.png" group-title="Demo",Lumi Demo 2
+#EXTINF:-1 tvg-id="wetter" tvg-chno="5" tvg-name="Lumi Wetter" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/wetter.png" group-title="Nachrichten",Lumi Wetter
 https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
-#EXTINF:-1 tvg-type="movie" tvg-name="Sintel (2010)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="Open Movies",Sintel (2010)
-https://download.blender.org/demo/movies/Sintel.2010.1080p.mkv
-#EXTINF:-1 tvg-type="movie" tvg-name="Tears of Steel (2012)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tos-poster.png" group-title="Open Movies",Tears of Steel (2012)
-https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
-#EXTINF:-1 tvg-type="movie" tvg-name="Elephants Dream (2006)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e8/Elephants_Dream_s5_both.jpg" group-title="Open Movies",Elephants Dream (2006)
-https://download.blender.org/ED/ED_1024.avi
-#EXTINF:-1 tvg-type="movie" tvg-name="Big Buck Bunny (2008)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg" group-title="Animation",Big Buck Bunny (2008)
+#EXTINF:-1 tvg-id="cinema" tvg-chno="6" tvg-name="Lumi Cinema" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/cinema.png" group-title="Filme & Serien",Lumi Cinema
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="action" tvg-chno="7" tvg-name="Lumi Action" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/action.png" group-title="Filme & Serien",Lumi Action
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="krimi" tvg-chno="8" tvg-name="Lumi Krimi" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/krimi.png" group-title="Filme & Serien",Lumi Krimi
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="serien" tvg-chno="9" tvg-name="Lumi Serien" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/serien.png" group-title="Filme & Serien",Lumi Serien
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-id="retro" tvg-chno="10" tvg-name="Lumi Retro" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/retro.png" group-title="Filme & Serien",Lumi Retro
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-id="comedy" tvg-chno="11" tvg-name="Lumi Comedy" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/comedy.png" group-title="Unterhaltung",Lumi Comedy
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
-#EXTINF:-1 tvg-type="movie" tvg-name="Sintel – Trailer" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="Trailer",Sintel – Trailer
-https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
+#EXTINF:-1 tvg-id="show" tvg-chno="12" tvg-name="Lumi Show" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/show.png" group-title="Unterhaltung",Lumi Show
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="sport" tvg-chno="13" tvg-name="Lumi Sport" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/sport.png" group-title="Sport",Lumi Sport
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
+#EXTINF:-1 tvg-id="sport2" tvg-chno="14" tvg-name="Lumi Sport 2" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/sport2.png" group-title="Sport",Lumi Sport 2
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="motor" tvg-chno="15" tvg-name="Lumi Motor" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/motor.png" group-title="Sport",Lumi Motor
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-id="doku" tvg-chno="16" tvg-name="Lumi Doku" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/doku.png" group-title="Doku & Wissen",Lumi Doku
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="natur" tvg-chno="17" tvg-name="Lumi Natur" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/natur.png" group-title="Doku & Wissen",Lumi Natur
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="wissen" tvg-chno="18" tvg-name="Lumi Wissen" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/wissen.png" group-title="Doku & Wissen",Lumi Wissen
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="reise" tvg-chno="19" tvg-name="Lumi Reise" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/reise.png" group-title="Doku & Wissen",Lumi Reise
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
+#EXTINF:-1 tvg-id="kueche" tvg-chno="20" tvg-name="Lumi Küche" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/kueche.png" group-title="Doku & Wissen",Lumi Küche
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="kids" tvg-chno="21" tvg-name="Lumi Kids" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/kids.png" group-title="Kinder",Lumi Kids
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="junior" tvg-chno="22" tvg-name="Lumi Junior" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/junior.png" group-title="Kinder",Lumi Junior
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="musik" tvg-chno="23" tvg-name="Lumi Musik" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/musik.png" group-title="Musik",Lumi Musik
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="hits" tvg-chno="24" tvg-name="Lumi Hits" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/hits.png" group-title="Musik",Lumi Hits
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+#EXTINF:-1 tvg-type="movie" tvg-name="Sintel (2010)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/sintel.jpg" group-title="Animation",Sintel (2010)
+https://download.blender.org/demo/movies/Sintel.2010.1080p.mkv
+#EXTINF:-1 tvg-type="movie" tvg-name="Spring (2019)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/spring.jpg" group-title="Animation",Spring (2019)
+https://archive.org/download/spring_blenderopenmovie/Spring%20-%20Blender%20Open%20Movie%20-%20YouTube.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Big Buck Bunny (2008)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/bbb.jpg" group-title="Animation",Big Buck Bunny (2008)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-type="movie" tvg-name="Cosmos Laundromat (2015)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/cosmos.jpg" group-title="Animation",Cosmos Laundromat (2015)
+https://archive.org/download/CosmosLaundromatFirstCycle/Cosmos%20Laundromat%20-%20First%20Cycle%20%281080p%29.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Elephants Dream (2006)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/elephants.jpg" group-title="Animation",Elephants Dream (2006)
+https://download.blender.org/ED/ED_1024.avi
+#EXTINF:-1 tvg-type="movie" tvg-name="Caminandes: Llama Drama (2013)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/caminandes.jpg" group-title="Animation",Caminandes: Llama Drama (2013)
+https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Tears of Steel (2012)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/tos.jpg" group-title="Science-Fiction",Tears of Steel (2012)
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
+#EXTINF:-1 tvg-type="movie" tvg-name="Die Reise zum Mond (1902)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/mond.jpg" group-title="Science-Fiction",Die Reise zum Mond (1902)
+https://archive.org/download/ATripToTheMoonGeorgeMelies/A%20Trip%20to%20the%20Moon-George%20M%C3%A9li%C3%A8s.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Das Cabinet des Dr. Caligari (1920)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/caligari.jpg" group-title="Horror & Fantasy",Das Cabinet des Dr. Caligari (1920)
+https://archive.org/download/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari/The_Cabinet_of_Dr._Caligari_512kb.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Der Golem, wie er in die Welt kam (1920)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/golem.jpg" group-title="Horror & Fantasy",Der Golem, wie er in die Welt kam (1920)
+https://archive.org/download/the-golem-1920/The%20Golem%20%281920%29.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Faust – eine deutsche Volkssage (1926)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/faust.jpg" group-title="Horror & Fantasy",Faust – eine deutsche Volkssage (1926)
+https://archive.org/download/FaustF.W.MurnauSilentFilm/Faust2.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Das Wachsfigurenkabinett (1924)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/wachsfiguren.jpg" group-title="Horror & Fantasy",Das Wachsfigurenkabinett (1924)
+https://archive.org/download/waxworks-1924-restored-movie-720p-hd/waxworks-1924-restored%20movie-720p-hd.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Sunrise – Lied von zwei Menschen (1927)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/sunrise.jpg" group-title="Drama",Sunrise – Lied von zwei Menschen (1927)
+https://archive.org/download/sunrise-a-song-of-two-humans-f.-w.-murnau-1927/Sunrise%20A%20Song%20of%20Two%20Humans%20-%20F.W.%20Murnau%20%281927%29.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Panzerkreuzer Potemkin (1925)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/potemkin.jpg" group-title="Drama",Panzerkreuzer Potemkin (1925)
+https://archive.org/download/BattleshipPotemkin/Battleship_Potemkin_512kb.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Intoleranz (1916)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/intolerance.jpg" group-title="Drama",Intoleranz (1916)
+https://archive.org/download/INTOLERANCE_201407/Intolerance-v2.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Das Zeichen des Zorro (1920)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/zorro.jpg" group-title="Abenteuer",Das Zeichen des Zorro (1920)
+https://archive.org/download/vidzo/The-Mark-of-Zorro-v2.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Der große Eisenbahnraub (1903)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/eisenbahnraub.jpg" group-title="Abenteuer",Der große Eisenbahnraub (1903)
+https://archive.org/download/TheGreatTrainRobbery_555/TheGreatTrainRobbery.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Die Austernprinzessin (1919)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/austernprinzessin.jpg" group-title="Komödie",Die Austernprinzessin (1919)
+https://archive.org/download/silent-the-oyster-princess/The%20Oyster%20Princess.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Nanuk, der Eskimo (1922)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/nanook.jpg" group-title="Dokumentation",Nanuk, der Eskimo (1922)
+https://archive.org/download/nanookOfTheNorth1922/NanookOfTheNorth1922.mp4
+#EXTINF:-1 tvg-type="movie" tvg-name="Der Mann mit der Kamera (1929)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/kamera.jpg" group-title="Dokumentation",Der Mann mit der Kamera (1929)
+https://archive.org/download/ChelovekskinoapparatomManWithAMovieCamera/Chelovek_s_kino-apparatom_512kb.mp4
