@@ -1,0 +1,19 @@
+#EXTM3U url-tvg="https://bigpercaso.github.io/lumitvpro/demo/epg.xml"
+#EXTINF:-1 tvg-id="lumi1" tvg-name="Lumi Demo 1" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/lumi1.png" group-title="Demo",Lumi Demo 1
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="lumi2" tvg-name="Lumi Demo 2" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/lumi2.png" group-title="Demo",Lumi Demo 2
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+#EXTINF:-1 tvg-id="lumi3" tvg-name="Lumi Kids" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/lumi3.png" group-title="Animation",Lumi Kids
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="lumi4" tvg-name="Lumi Cinema" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/lumi4.png" group-title="Animation",Lumi Cinema
+https://test-streams.mux.dev/tos_ismc/main.m3u8
+#EXTINF:-1 tvg-type="movie" tvg-name="Sintel (2010)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="Open Movies",Sintel (2010)
+https://download.blender.org/demo/movies/Sintel.2010.1080p.mkv
+#EXTINF:-1 tvg-type="movie" tvg-name="Tears of Steel (2012)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tos-poster.png" group-title="Open Movies",Tears of Steel (2012)
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
+#EXTINF:-1 tvg-type="movie" tvg-name="Elephants Dream (2006)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e8/Elephants_Dream_s5_both.jpg" group-title="Open Movies",Elephants Dream (2006)
+https://download.blender.org/ED/ED_1024.avi
+#EXTINF:-1 tvg-type="movie" tvg-name="Big Buck Bunny (2008)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg" group-title="Animation",Big Buck Bunny (2008)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-type="movie" tvg-name="Sintel – Trailer" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="Trailer",Sintel – Trailer
+https://download.blender.org/durian/trailer/sintel_trailer-720p.mp4
