@@ -25,6 +25,9 @@ HLS = {
     "bip43": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8",
     "bipts": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8",
 }
+# eigene 2-Minuten-Streams aus Blender-Filmen (CC BY), erzeugt von tools/demo_hls.sh
+for _n in ("sintel", "spring", "cosmos", "caminandes", "elephants"):
+    HLS[_n] = f"{BASE}hls/{_n}/index.m3u8"
 
 CHANNELS = [  # id (= Logo logo/<id>.png), Name, Gruppe, Stream  (Reihenfolge = Sendernummer; alle Sender frei erfunden)
     ("eins", "Lumi 1", "Vollprogramm", "tos"),
@@ -32,22 +35,22 @@ CHANNELS = [  # id (= Logo logo/<id>.png), Name, Gruppe, Stream  (Reihenfolge = 
     ("news", "Lumi News", "Nachrichten", "tos2"),
     ("info24", "Lumi 24", "Nachrichten", "bip"),
     ("wetter", "Lumi Wetter", "Nachrichten", "bip16"),
-    ("cinema", "Lumi Cinema", "Filme & Serien", "tos"),
+    ("cinema", "Lumi Cinema", "Filme & Serien", "sintel"),
     ("action", "Lumi Action", "Filme & Serien", "tos2"),
-    ("krimi", "Lumi Krimi", "Filme & Serien", "tos2"),
-    ("serien", "Lumi Serien", "Filme & Serien", "tos"),
-    ("retro", "Lumi Retro", "Filme & Serien", "bip43"),
+    ("krimi", "Lumi Krimi", "Filme & Serien", "elephants"),
+    ("serien", "Lumi Serien", "Filme & Serien", "cosmos"),
+    ("retro", "Lumi Retro", "Filme & Serien", "elephants"),
     ("comedy", "Lumi Comedy", "Unterhaltung", "bbb"),
     ("show", "Lumi Show", "Unterhaltung", "bip"),
     ("sport", "Lumi Sport", "Sport", "bipts"),
     ("sport2", "Lumi Sport 2", "Sport", "bip16"),
     ("motor", "Lumi Motor", "Sport", "bip43"),
-    ("doku", "Lumi Doku", "Doku & Wissen", "tos2"),
-    ("natur", "Lumi Natur", "Doku & Wissen", "bbb"),
+    ("doku", "Lumi Doku", "Doku & Wissen", "cosmos"),
+    ("natur", "Lumi Natur", "Doku & Wissen", "spring"),
     ("wissen", "Lumi Wissen", "Doku & Wissen", "bip"),
-    ("reise", "Lumi Reise", "Doku & Wissen", "bipts"),
+    ("reise", "Lumi Reise", "Doku & Wissen", "spring"),
     ("kueche", "Lumi Küche", "Doku & Wissen", "bip16"),
-    ("kids", "Lumi Kids", "Kinder", "bbb"),
+    ("kids", "Lumi Kids", "Kinder", "caminandes"),
     ("junior", "Lumi Junior", "Kinder", "bbb"),
     ("musik", "Lumi Musik", "Musik", "bip"),
     ("hits", "Lumi Hits", "Musik", "bip43"),
@@ -116,7 +119,7 @@ SHOWS = {  # erfundene Sendungen je Sender (Titel, Beschreibung, Minuten), laufe
 def m3u():
     lines = [f'#EXTM3U url-tvg="{BASE}epg.xml"']
     for n, (cid, name, grp, stream) in enumerate(CHANNELS, 1):
-        lines += [f'#EXTINF:-1 tvg-id="{cid}" tvg-chno="{n}" tvg-name="{name}" tvg-logo="{BASE}logo/{cid}.png" group-title="{grp}",{name}', HLS[stream]]
+        lines += [f'#EXTINF:-1 tvg-id="{cid}" tvg-chno="{n}" tvg-name="{name}" tvg-logo="{BASE}logo/{cid}.png" group-title="{grp}",{name}', f"{HLS[stream]}?ch={cid}"]
     for name, grp, url, poster in MOVIES:
         lines += [f'#EXTINF:-1 tvg-type="movie" tvg-name="{name}" tvg-logo="{BASE}poster/{poster}.jpg" group-title="{grp}",{name}', url]
     (OUT / "lumi-demo.m3u").write_text("\n".join(lines) + "\n", encoding="utf-8")

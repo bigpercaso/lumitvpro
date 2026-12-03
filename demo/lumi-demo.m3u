@@ -1,52 +1,52 @@
 #EXTM3U url-tvg="https://bigpercaso.github.io/lumitvpro/demo/epg.xml"
 #EXTINF:-1 tvg-id="eins" tvg-chno="1" tvg-name="Lumi 1" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/eins.png" group-title="Vollprogramm",Lumi 1
-https://test-streams.mux.dev/tos_ismc/main.m3u8
+https://test-streams.mux.dev/tos_ismc/main.m3u8?ch=eins
 #EXTINF:-1 tvg-id="zwei" tvg-chno="2" tvg-name="Lumi 2" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/zwei.png" group-title="Vollprogramm",Lumi 2
-https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?ch=zwei
 #EXTINF:-1 tvg-id="news" tvg-chno="3" tvg-name="Lumi News" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/news.png" group-title="Nachrichten",Lumi News
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8?ch=news
 #EXTINF:-1 tvg-id="info24" tvg-chno="4" tvg-name="Lumi 24" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/info24.png" group-title="Nachrichten",Lumi 24
-https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8?ch=info24
 #EXTINF:-1 tvg-id="wetter" tvg-chno="5" tvg-name="Lumi Wetter" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/wetter.png" group-title="Nachrichten",Lumi Wetter
-https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8?ch=wetter
 #EXTINF:-1 tvg-id="cinema" tvg-chno="6" tvg-name="Lumi Cinema" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/cinema.png" group-title="Filme & Serien",Lumi Cinema
-https://test-streams.mux.dev/tos_ismc/main.m3u8
+https://bigpercaso.github.io/lumitvpro/demo/hls/sintel/index.m3u8?ch=cinema
 #EXTINF:-1 tvg-id="action" tvg-chno="7" tvg-name="Lumi Action" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/action.png" group-title="Filme & Serien",Lumi Action
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8?ch=action
 #EXTINF:-1 tvg-id="krimi" tvg-chno="8" tvg-name="Lumi Krimi" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/krimi.png" group-title="Filme & Serien",Lumi Krimi
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+https://bigpercaso.github.io/lumitvpro/demo/hls/elephants/index.m3u8?ch=krimi
 #EXTINF:-1 tvg-id="serien" tvg-chno="9" tvg-name="Lumi Serien" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/serien.png" group-title="Filme & Serien",Lumi Serien
-https://test-streams.mux.dev/tos_ismc/main.m3u8
+https://bigpercaso.github.io/lumitvpro/demo/hls/cosmos/index.m3u8?ch=serien
 #EXTINF:-1 tvg-id="retro" tvg-chno="10" tvg-name="Lumi Retro" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/retro.png" group-title="Filme & Serien",Lumi Retro
-https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+https://bigpercaso.github.io/lumitvpro/demo/hls/elephants/index.m3u8?ch=retro
 #EXTINF:-1 tvg-id="comedy" tvg-chno="11" tvg-name="Lumi Comedy" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/comedy.png" group-title="Unterhaltung",Lumi Comedy
-https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?ch=comedy
 #EXTINF:-1 tvg-id="show" tvg-chno="12" tvg-name="Lumi Show" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/show.png" group-title="Unterhaltung",Lumi Show
-https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8?ch=show
 #EXTINF:-1 tvg-id="sport" tvg-chno="13" tvg-name="Lumi Sport" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/sport.png" group-title="Sport",Lumi Sport
-https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8?ch=sport
 #EXTINF:-1 tvg-id="sport2" tvg-chno="14" tvg-name="Lumi Sport 2" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/sport2.png" group-title="Sport",Lumi Sport 2
-https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8?ch=sport2
 #EXTINF:-1 tvg-id="motor" tvg-chno="15" tvg-name="Lumi Motor" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/motor.png" group-title="Sport",Lumi Motor
-https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8?ch=motor
 #EXTINF:-1 tvg-id="doku" tvg-chno="16" tvg-name="Lumi Doku" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/doku.png" group-title="Doku & Wissen",Lumi Doku
-https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+https://bigpercaso.github.io/lumitvpro/demo/hls/cosmos/index.m3u8?ch=doku
 #EXTINF:-1 tvg-id="natur" tvg-chno="17" tvg-name="Lumi Natur" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/natur.png" group-title="Doku & Wissen",Lumi Natur
-https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+https://bigpercaso.github.io/lumitvpro/demo/hls/spring/index.m3u8?ch=natur
 #EXTINF:-1 tvg-id="wissen" tvg-chno="18" tvg-name="Lumi Wissen" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/wissen.png" group-title="Doku & Wissen",Lumi Wissen
-https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8?ch=wissen
 #EXTINF:-1 tvg-id="reise" tvg-chno="19" tvg-name="Lumi Reise" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/reise.png" group-title="Doku & Wissen",Lumi Reise
-https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
+https://bigpercaso.github.io/lumitvpro/demo/hls/spring/index.m3u8?ch=reise
 #EXTINF:-1 tvg-id="kueche" tvg-chno="20" tvg-name="Lumi Küche" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/kueche.png" group-title="Doku & Wissen",Lumi Küche
-https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8?ch=kueche
 #EXTINF:-1 tvg-id="kids" tvg-chno="21" tvg-name="Lumi Kids" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/kids.png" group-title="Kinder",Lumi Kids
-https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+https://bigpercaso.github.io/lumitvpro/demo/hls/caminandes/index.m3u8?ch=kids
 #EXTINF:-1 tvg-id="junior" tvg-chno="22" tvg-name="Lumi Junior" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/junior.png" group-title="Kinder",Lumi Junior
-https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?ch=junior
 #EXTINF:-1 tvg-id="musik" tvg-chno="23" tvg-name="Lumi Musik" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/musik.png" group-title="Musik",Lumi Musik
-https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8?ch=musik
 #EXTINF:-1 tvg-id="hits" tvg-chno="24" tvg-name="Lumi Hits" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/logo/hits.png" group-title="Musik",Lumi Hits
-https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8?ch=hits
 #EXTINF:-1 tvg-type="movie" tvg-name="Sintel (2010)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/sintel.jpg" group-title="Animation",Sintel (2010)
 https://download.blender.org/demo/movies/Sintel.2010.1080p.mkv
 #EXTINF:-1 tvg-type="movie" tvg-name="Spring (2019)" tvg-logo="https://bigpercaso.github.io/lumitvpro/demo/poster/spring.jpg" group-title="Animation",Spring (2019)
