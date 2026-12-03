@@ -14,11 +14,11 @@ BASE = "https://bigpercaso.github.io/lumitvpro/demo/"
 OUT = pathlib.Path(__file__).resolve().parent.parent / "demo"
 W = "https://upload.wikimedia.org/wikipedia/commons/"
 
-CHANNELS = [  # id, Name, Gruppe, Stream, Logo
+CHANNELS = [  # id, Name, Gruppe, Stream, Logo  (Reihenfolge = Sendernummer)
+    ("lumi4", "Lumi Cinema", "Animation", "https://test-streams.mux.dev/tos_ismc/main.m3u8", "lumi4.png"),
+    ("lumi3", "Lumi Kids", "Animation", "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "lumi3.png"),
     ("lumi1", "Lumi Demo 1", "Demo", "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8", "lumi1.png"),
     ("lumi2", "Lumi Demo 2", "Demo", "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8", "lumi2.png"),
-    ("lumi3", "Lumi Kids", "Animation", "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "lumi3.png"),
-    ("lumi4", "Lumi Cinema", "Animation", "https://test-streams.mux.dev/tos_ismc/main.m3u8", "lumi4.png"),
 ]
 MOVIES = [  # Name, Gruppe, Datei, Poster
     ("Sintel (2010)", "Open Movies", "https://download.blender.org/demo/movies/Sintel.2010.1080p.mkv", W + "8/8f/Sintel_poster.jpg"),
