@@ -1,0 +1,20 @@
+name: Demo-TV-Programm erneuern
+# Schreibt demo/epg.xml täglich neu (tools/demo.py), damit das Demo-Programm für die App-Prüfung nie abläuft.
+# Ändert nur Dateien im Ordner demo/.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  epg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/demo.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add demo
+          git diff --cached --quiet || { git commit -m "Demo-TV-Programm erneuert"; git push; }
