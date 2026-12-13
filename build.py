@@ -7,6 +7,7 @@ PAGES = [
     ("datenschutz.html", "Datenschutz", "Lumi TV Pro – Datenschutz / Privacy"),
     ("agb.html", "Nutzungsbedingungen", "Lumi TV Pro – Nutzungsbedingungen / Terms"),
     ("impressum.html", "Impressum", "Lumi TV Pro – Impressum / Legal notice"),
+    ("launcher-datenschutz.html", "Datenschutz Launcher", "Lumi Launcher – Datenschutz / Privacy"),
 ]
 
 
