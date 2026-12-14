@@ -72,11 +72,6 @@
  <channel id="tagesschau24.de">
   <display-name>tagesschau24</display-name>
  </channel>
- <programme start="20261214043000 +0100" stop="20261214052000 +0100" channel="3sat.de">
-  <title>Die Schweizergarde - Das geheime Leben im Vatikan</title>
-  <desc>Das geheime Leben im Vatikan </desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:a48ba86e4dd9714e/16x9?imwidth=1920&amp;ch=1e4f02698242a484&amp;w=640" />
- </programme>
  <programme start="20261214052000 +0100" stop="20261214062000 +0100" channel="3sat.de">
   <title>Die Schweizergarde - Das geheime Leben im Vatikan</title>
   <desc>Die Soldaten der Schweizergarde, die in ihren einzigartigen Uniformen sofort erkennbar sind, schwören persönlich, den Papst zu schützen. Offiziell gegründet wurde die Schweizergarde 1506.
@@ -1808,12 +1803,6 @@ Film von Lisa Knittel</desc>
   <desc>Von den rund 200 Skigebieten des Landes ist das schwedische Åre in der Provinz Jämtland mit knapp 100 Pistenkilometern das größte. Die knapp 3.000 Einwohner sprechen nicht über ihre Karriere oder verabreden sich zum Kaffee. In Åre geht es um Schneehöhen, um die spannendste Abfahrt. Sozialer Treffpunkt: Loipe, Lift oder Gipfel. Das schwedische Wintersportparadies mit einem ungewöhnlichen Blick und tollen Bildern und Geschichten im Schnee. Moderation: Lisa Knittel</desc>
   <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:9286c581b8b6252b/16x9?imwidth=1920&amp;ch=89ba32a0801264f8&amp;w=640" />
  </programme>
- <programme start="20261214035500 +0100" stop="20261214051500 +0100" channel="ARDalpha.de">
-  <title>Space Night classics</title>
-  <sub-title>moon-walks</sub-title>
-  <desc>"Gesättigt von den wunderschönen Bildern fallen die Augen irgendwann ganz von alleine zu. Sie schweben zurück ins Bett und träumen von einem Planeten, den Sie am liebsten erobern würden. Gleich morgen!" So schwärmt die "Süddeutsche Zeitung" von der Space Night - dem Nachtprogramm im BR Fernsehen.</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNw==/66f67dd35d52df61a16f43b4_1793621219598.jpg?w=640" />
- </programme>
  <programme start="20261214051500 +0100" stop="20261214053000 +0100" channel="ARDalpha.de">
   <title>alpha-centauri</title>
   <sub-title>Was steckt im Krebsnebel?</sub-title>
@@ -3361,19 +3350,6 @@ Zwei Jahre später produzierte er die ersten Malkurse im Fernsehen: "The Joy of 
   <desc>"Gesättigt von den wunderschönen Bildern fallen die Augen irgendwann ganz von alleine zu. Sie schweben zurück ins Bett und träumen von einem Planeten, den Sie am liebsten erobern würden. Gleich morgen!" So schwärmt die "Süddeutsche Zeitung" von der Space Night - dem Nachtprogramm im BR Fernsehen.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNw==/66f67dd35d52df61a16f43b4_1793621219598.jpg?w=640" />
  </programme>
- <programme start="20261214042000 +0100" stop="20261214050000 +0100" channel="ARTE.de">
-  <title>Impulse</title>
-  <sub-title>Schwerkraft: Ganz schön anziehend!</sub-title>
-  <desc>Bloß keine mathematischen Formeln und keine physikalischen Gleichungen? Die Serie „Impulse“ macht naturwissenschaftliche Sachverhalte auch für Mathe-, Physik- und Wissenschaftsmuffel schmackhaft. „Impulse“ bereitet die wichtigsten Fragen und Antworten der Naturwissenschaft auf und erklärt sie so, dass selbst Schöngeister, die um Mathe und Physik lieber einen großen Bogen machen, sich dafür begeistern können.
-Diese Folge widmet sich der Erforschung der Schwerkraft und den klugen Köpfen, die bedeutend an ihr mitgewirkt haben. Eine Reise ins Reich der Schwerkraft, der Geschwindigkeit und der Trägheit.
-
-Der Mensch hat immer wieder versucht, sich über die Naturgesetze hinwegzusetzen. Schon die rätselhaften Megalithen aus prähistorischer Zeit bezeugen, was sich später, ob beim Pyramidenbau oder beim Aufstieg der ersten Heißluftballons, immer wieder bestätigte: Bereits unsere Vorfahren wussten, dass man beobachten und experimentieren muss, um die Welt zu verstehen. 
-
-Heute sind die komplexen Mechanismen der Physik immer besser bekannt, und wir sind sogar in der Lage, die Anziehungskraft der Erde zu überwinden und den Weltraum zu erschließen. Diese Folge der Serie „Impulse“ blickt auf die großen Etappen der Erforschung der Schwerkraft und geht auf jene Wissenschaftler ein, die dafür „Impulse“ setzten: Aristoteles, Ptolemäus, Kopernikus, Galilei, Newton und Einstein. Eine populärwissenschaftliche Reise ins Reich der Schwerkraft, der Geschwindigkeit und der Trägheit.
-
-„Impulse“ hat es sich zur Aufgabe gemacht, die Wissenschaftsbegeisterung jener zu wecken, die sich stets für naturwissenschaftlich unbegabt gehalten haben. Die Serie will an komplexe Themenbereiche wie Genetik, Strömungsmechanik, elektromagnetische Wellen, Mikrobiologie oder Quantenphysik heranführen und für sie begeistern. Und dann sage nochmal einer, Wissenschaft mache keinen Spaß!</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyNS0wNi0xOA==/68534e615c9803c855671b0f_1750290017667.jpg?w=640" />
- </programme>
  <programme start="20261214050000 +0100" stop="20261214055500 +0100" channel="ARTE.de">
   <title>Auf den Spuren der Bären</title>
   <sub-title> Frankreich 2023</sub-title>
@@ -3399,31 +3375,21 @@ Farbenfreudige Geschichten, die das Leben schreibt. Reisen, Rituale und Feste mi
  <programme start="20261214065000 +0100" stop="20261214072000 +0100" channel="ARTE.de">
   <title>Zu Tisch mit Lucie - Kitchen Hacks</title>
   <sub-title>Honig</sub-title>
-  <desc>Was die alten Ägypter als Götterspeise verehrten, verzaubert noch heute: Honig hat eine faszinierende Geschichte zu erzählen. Als Heilmittel, Opfergabe oder kulinarischer Schatz - kaum ein Naturprodukt verbindet so viel Mystik und Genuss. In Galluras Bergwelt hegen Renzo und Franca Corda ihre Bienen zwischen wildem Rosmarin und Thymian, während Guarapero Tanausú Chavez auf La Gomera nach alter Tradition den seltenen Palmhonig aus Kanarischen Dattelpalmen gewinnt. Köchin Lucie Fischer-Chapalain entdeckt die süße Vielseitigkeit: Sie zaubert cremiges Honigeis und veredelt ihr Hirschfilet mit einer Honig-Lebkuchenkruste. Das flüssige Gold ist aber nicht nur Delikatesse, sondern auch natürliches Antibiotikum - ein Geschenk der Natur.
-
-Seit vielen Jahren führt die Kulinarik-Reihe „Zu Tisch“ zu den Wurzeln europäischer Kochtraditionen. Dabei bleibt oft wenig Raum für ausführlichere kulturgeschichtliche oder ernährungswissenschaftliche Exkurse. Die Reihe „Zu Tisch mit Lucie“ will genau das ändern.
-Die Deutsch-Französin Lucie Fischer-Chapalain, ausgebildete Köchin, nimmt Obst und Gemüse genauer unter die Lupe. Mit ihrer unterhaltsamen und kurzweiligen Art vermittelt sie kulinarisch-wissenschaftliche Inhalte: Was sind Bergamotten? Wie schmecken Rosen? Und warum braucht man Salz in der Suppe?
-
-„Zu Tisch mit Lucie“ beleuchtet die kulturgeschichtliche Bedeutung von Regionen, vermittelt Wissen über traditionelle und moderne Anbaumethoden und erklärt die ernährungsphysiologischen sowie chemischen Eigenschaften von Lebensmitteln.</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyNS0wOS0yMQ==/68d08b0f277eafdd1165df1a_1758497551246.jpg?w=640" />
+  <desc>Was die alten Ägypter als Götterspeise verehrten, verzaubert noch heute: Honig hat eine faszinierende Geschichte zu erzählen. Als Heilmittel, Opfergabe oder kulinarischer Schatz – kaum ein Naturprodukt verbindet so viel Mystik und Genuss. In Galluras Bergwelt hegen Renzo und Franca Corda ihre Bienen zwischen wildem Rosmarin und Thymian, während Guarapero Tanausú Chavez auf La Gomera nach alter Tradition den seltenen Palmhonig aus kanarischen Dattelpalmen gewinnt. Köchin Lucie Fischer-Chapalain entdeckt die süße Vielseitigkeit: Sie zaubert cremiges Honigeis und veredelt ihr Hirschfilet mit einer Honig-Lebkuchenkruste. Das flüssige Gold ist aber nicht nur Delikatesse, sondern auch natürliches Antibiotikum – ein Geschenk der Natur.</desc>
+  <icon src="https://api.ardmediathek.de/image-service/images/urn:ard:image:057e44c1cb444157?w=640&amp;ch=ae3061b8d3953e17" />
  </programme>
  <programme start="20261214072000 +0100" stop="20261214080500 +0100" channel="ARTE.de">
   <title>Stadt Land Kunst</title>
   <sub-title>Kosovo / Kolumbien / Spanien</sub-title>
-  <desc>* Kosovo: Ismail Kadares zweite Heimat
-Um die Jahrtausendwende geriet ein Land in die Schlagzeilen, das zuvor kaum Beachtung gefunden hatte: das Kosovo. 1998 brach ein Krieg zwischen Serben und Albanern aus. Seit Jahren hatte der albanische Schriftsteller Ismail Kadare vor einem Konflikt zwischen beiden Bevölkerungsgruppen gewarnt, einer absehbaren Tragödie mit langer Vorgeschichte. Er machte das Kosovo zum Schauplatz mehrerer Werke, darunter "Drei Totengesänge für das Kosovo".
-
-* Kolumbien: Ein Hoch auf das Maultier
+  <desc>(1): Kosovo: Ismail Kadares zweite Heimat
+Um die Jahrtausendwende geriet ein Land in die Schlagzeilen, das zuvor kaum Beachtung gefunden hatte: das Kosovo. 1998 brach ein bewaffneter Konflikt zwischen Serben und Albanern aus. Seit Jahren hatte der albanische Schriftsteller Ismail Kadare bereits davor gewarnt – eine absehbare Tragödie mit langer Vorgeschichte. Kadare machte das Kosovo zum Schauplatz mehrerer Werke, darunter "Drei Totengesänge für das Kosovo".
+(2): Kolumbien: Ein Hoch auf das Maultier
 Kein Kolumbianer würde es wagen, ein Maultier zu schlagen oder zu beschimpfen, denn die robuste Kreuzung aus Hauspferd und Esel leistet wertvolle Dienste: Maultiere transportierten Gold, Kaffee und Post in die entlegensten Andenregionen wie Manizales und werden auch heute noch als Lastentiere eingesetzt. Als genügsame und treue Verbündete der Menschen wurden sie Teil der kolumbianischen Geschichte.
-
-* Frankreich: Samias Tajine mit Fischrogen
-Marseille hat Samia aufgenommen, und die Marokkanerin hat sich in die Küche der Hafenstadt verliebt. So bereitet sie ihr Tajine mit Meeräsche-Rogen zu. Zuerst macht sie eine Charmoula, eine typisch nordafrikanische Marinade, mit der sie den Rogen bestreicht. Dann gibt sie diesen vorsichtig mit diversem Gemüse und einer Prise Safran in den Tajine-Topf.
-
-* Spanien: Ein verheerender Dammbruch
-In den 1940er Jahren setzte Spanien unter Franco auf Wasserkraft, um seinen wirtschaftlichen Rückstand aufzuholen. Die Ortschaft Ribadelago wurde für den Bau eines Staudamms auserkoren. Doch in einer Januarnacht 1959 geschah ein furchtbares Unglück.
-
-Jeden Tag eine kleine Pause im Alltag: ARTE lädt täglich auf eine Reise an besondere Orte ein, die sich durch ihr künstlerisches, kulturelles oder landschaftliches Erbe auszeichnen.</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyNi0wMi0yNw==/69a0e64306c6ec8343686671_1772152387661.jpg?w=640" />
+(3): Frankreich: Samias Tajine mit Fischrogen
+Marseille hat Samia aufgenommen, und die Marokkanerin hat sich in die Küche der Hafenstadt verliebt. So bereitet sie ihr Tajine mit Meeräsche-Rogen zu. Zuerst macht sie eine Charmoula, eine typisch nordafrikanische Marinade, mit der sie den Rogen bestreicht. Dann gibt sie ihn vorsichtig mit verschiedenem Gemüse und einer Prise Safran in den Tajine-Topf.
+(4): Spanien: Ein verheerender Dammbruch
+In den 1940er Jahren setzte Spanien unter Franco auf Wasserkraft, um seinen wirtschaftlichen Rückstand aufzuholen. Die Ortschaft Ribadelago wurde für den Bau eines Staudamms auserkoren. Doch in einer Januarnacht 1959 geschah ein furchtbares Unglück …</desc>
+  <icon src="https://api.ardmediathek.de/image-service/images/urn:ard:image:ce6a7d14bdbb9148?w=640&amp;ch=7370a0040266079f" />
  </programme>
  <programme start="20261214080500 +0100" stop="20261214085500 +0100" channel="ARTE.de">
   <title>Stadt Land Kunst Spezial</title>
@@ -3478,15 +3444,10 @@ Farbenfreudige Geschichten, die das Leben schreibt. Reisen, Rituale und Feste mi
   <title>Re: Ein Chor für den letzten Weg</title>
   <sub-title> Deutschland 2026</sub-title>
   <desc>Nickie Aven singt für Menschen, die bald sterben. Mit ihrem Chor "MoorHeart" besucht sie in Devon im Südwesten Englands Hospize und Krankenhäuser. Die Lieder sind kurz und schlicht und erinnern an Wiegenlieder. Gesungen wird nur, wenn die Sterbenden und ihre Zugehörigen es wünschen. Für viele ist das ein sehr emotionaler Moment.
-
-Nickie Aven kennt Trauer aus eigener Erfahrung. Vor neun Jahren verlor sie innerhalb kürzester Zeit erst ihren Sohn und dann ihren Ehemann, den sie mit dem Chor während seiner schweren Krankheit begleitete. In dieser dunklen Zeit gaben ihr die regelmäßigen Treffen des Chors Halt. Heute steht Nickie als Seelsorgerin auch Hinterbliebenen zur Seite.
-
-In Berlin will die Bestatterin Julia Michael einen Chor für Abschiede nach dem Vorbild von "MoorHeart" gründen. Auch sie möchte in Hospizen singen und Sterbenden beistehen. Bis dahin ist es aber ein langer Weg, denn die Chormitglieder fühlen sich noch nicht bereit für diese Aufgabe.
-
-Die Reportage erzählt von Menschen, die dem Tod nicht ausweichen, sondern sich Abschied und Trauer bewusst stellen.
-
-Nah dran, authentisch, echt - der Mensch im Mittelpunkt. In 30 Minuten taucht "Re:" in Lebenswelten ein und macht Europas Vielfalt erlebbar.</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNw==/681b0d92524a49d5772fae75_1746603410959.jpg?w=640" />
+ Nickie Aven kennt Trauer aus eigener Erfahrung. Vor neun Jahren verlor sie innerhalb kürzester Zeit erst ihren Sohn und dann ihren Ehemann, den sie mit dem Chor während seiner schweren Krankheit begleitete. In dieser dunklen Zeit gaben ihr die regelmäßigen Treffen des Chors Halt. Heute steht Nickie als Seelsorgerin auch Hinterbliebenen zur Seite.
+ In Berlin will die Bestatterin Julia Michael einen Chor für Abschiede nach dem Vorbild von "MoorHeart" gründen. Auch sie möchte in Hospizen singen und Sterbenden beistehen. Bis dahin ist es aber ein langer Weg, denn die Chormitglieder fühlen sich noch nicht bereit für diese Aufgabe. 
+ Die Reportage erzählt von Menschen, die dem Tod nicht ausweichen, sondern sich Abschied und Trauer bewusst stellen.</desc>
+  <icon src="https://api.ardmediathek.de/image-service/images/urn:ard:image:e1377b307cdafee8?w=640&amp;ch=33678be3a904d96b" />
  </programme>
  <programme start="20261214115500 +0100" stop="20261214122500 +0100" channel="ARTE.de">
   <title>Küchen der Welt</title>
@@ -4976,27 +4937,6 @@ Wissenschaftlerinnen und Wissenschaftler müssen auch dort sein, wo die Verände
 Lars Ostenfeld ist ein erfahrener Naturfilmer. In "Into the Ice" folgt er Spitzenwissenschaftlern in eine der wildesten und extremsten Landschaften der Welt, um mehr über die unvorhersehbaren Prozesse des Eises zu erfahren.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0xNg==/6827ce961c020bba51c63a5b_1747439254835.jpg?w=640" />
  </programme>
- <programme start="20261214042500 +0100" stop="20261214050500 +0100" channel="BRFernsehenNord.de">
-  <title>Schwaben + Altbayern</title>
-  <sub-title>Moderation: Eva Mayer</sub-title>
-  <desc>Bedrohung für Honigbienen: Asiatische Hornisse breitet sich aus | Nach Dürresommer: Größter Hopfenbauer ist pleite | Wiederentdeckung: Papierkrippen aus dem Böhmerwald | Drehorgelspieler von Rosenheim: Joachim Voit sammelt für Kinder | Eigenständig trotz Sehbehinderung: Blindentrainerin Annette Dix
-
-Bedrohung für Honigbienen - Asiatische Hornisse breitet sich aus
-Sie ernährt sich von Honigbienen und versetzt damit Imker in Schrecken: Die Asiatische Hornisse. Von Nordwesten her breitet sie sich immer weiter nach Südbayern aus. Jetzt wurde in Schwaben das erste Nest in freier Wildbahn entdeckt. Ronald Jäger vom Institut für Bienenkunde rückt aus, um es zu bekämpfen. Kann er die Invasion stoppen?
-
-Nach Dürresommer - Größter Hopfenbauer ist pleite
-Stefan Schlagenhaufer aus Pförring in der Hallertau hatte sich vorgenommen Deutschlands größter Hopfenbauer zu werden. Er hat es geschafft. Doch jetzt ist sein Traum geplatzt. Die dritte Missernte in fünf Jahren hat ihm den Rest gegeben …
-
-Wiederentdeckung - Papierkrippen aus dem Böhmerwald
-Im Böhmerwald gibt es eine lange Tradition von kunstvollen Papierkrippen, die früher diesseits und jenseits der Grenze weit verbreitet waren. Benno Hofbrückl hat viele davon gesammelt. Jetzt will er damit in Vilshofen eine Ausstellung machen.
-
-Drehorgelspieler von Rosenheim - Joachim Voit sammelt für Kinder
-Während er spielt, denkt Joachim Voit oft an seine verstorbene Frau: Die Drehorgel war ihre gemeinsame Leidenschaft. Seit über 20 Jahren spielt Joachim Voit schon Drehorgel auf dem Rosenheimer Christkindlmarkt. Die Einnahmen spendet er an den Kinderschutzbund.
-
-Eigenständig trotz Sehbehinderung - Blindentrainerin Annette Dix
-Stefanie Holdenried aus Augsburg ist von Geburt an blind und wohnt in ihrer ersten eigenen Wohnung. Es ist für sie nicht einfach, die Hausarbeit zu bewältigen. Reha-Trainerin Annette Dix unterstützt sie auf ihrem Weg in die Selbstständigkeit.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:df0f961127c14f83/16x9?imwidth=1920&amp;ch=8f0e66aef37369f0&amp;w=640" />
- </programme>
  <programme start="20261214050500 +0100" stop="20261214054000 +0100" channel="BRFernsehenNord.de">
   <title>Querbeet</title>
   <sub-title>Dekoideen mit Christrosen</sub-title>
@@ -5558,6 +5498,7 @@ Hier treten Prominente zu einem außergewöhnlichen Duell an. Um zu gewinnen, m�
  </programme>
  <programme start="20261215173000 +0100" stop="20261215180000 +0100" channel="BRFernsehenNord.de">
   <title>Frankenschau aktuell</title>
+  <sub-title>Moderation: Tobias Burkert</sub-title>
   <desc>Die Frankenschau aktuell informiert Sie werktäglich über die neuesten und interessantesten Themen aus den drei fränkischen Regierungsbezirken.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNg==/66f5338402f3e593f09e099f_1729248813731.jpg?w=640" />
  </programme>
@@ -5724,6 +5665,7 @@ Auch Dani soll an diesem PR-Event teilnehmen. Ihre Freude verfliegt im Nu, als i
  </programme>
  <programme start="20261216045000 +0100" stop="20261216052500 +0100" channel="BRFernsehenNord.de">
   <title>Frankenschau aktuell</title>
+  <sub-title>Moderation: Tobias Burkert</sub-title>
   <desc>Die Frankenschau aktuell informiert Sie werktäglich über die neuesten und interessantesten Themen aus den drei fränkischen Regierungsbezirken.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNg==/66f5338402f3e593f09e099f_1729248813731.jpg?w=640" />
  </programme>
@@ -5915,6 +5857,7 @@ Das ist der „Quizduell-Olymp“ – Marie-Louise Finck, Staatsanwältin aus Ki
  </programme>
  <programme start="20261216173000 +0100" stop="20261216180000 +0100" channel="BRFernsehenNord.de">
   <title>Frankenschau aktuell</title>
+  <sub-title>Moderation: Julia Büchler</sub-title>
   <desc>Die Frankenschau aktuell informiert Sie werktäglich über die neuesten und interessantesten Themen aus den drei fränkischen Regierungsbezirken.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNg==/66f5338402f3e593f09e099f_1729248813731.jpg?w=640" />
  </programme>
@@ -6029,6 +5972,7 @@ Dem italienischen Regisseur Pietro Marcello gelingt mit seinem zweiten Spielfilm
  </programme>
  <programme start="20261217040000 +0100" stop="20261217043000 +0100" channel="BRFernsehenNord.de">
   <title>Frankenschau aktuell</title>
+  <sub-title>Moderation: Julia Büchler</sub-title>
   <desc>Die Frankenschau aktuell informiert Sie werktäglich über die neuesten und interessantesten Themen aus den drei fränkischen Regierungsbezirken.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNg==/66f5338402f3e593f09e099f_1729248813731.jpg?w=640" />
  </programme>
@@ -6384,6 +6328,7 @@ Doch je länger Charlotte in der winterlichen Idylle Lapplands bleibt und je bes
  </programme>
  <programme start="20261218041000 +0100" stop="20261218044000 +0100" channel="BRFernsehenNord.de">
   <title>Frankenschau aktuell</title>
+  <sub-title>Moderation: Julia Büchler</sub-title>
   <desc>Die Frankenschau aktuell informiert Sie werktäglich über die neuesten und interessantesten Themen aus den drei fränkischen Regierungsbezirken.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNg==/66f5338402f3e593f09e099f_1729248813731.jpg?w=640" />
  </programme>
@@ -6398,27 +6343,6 @@ Doch je länger Charlotte in der winterlichen Idylle Lapplands bleibt und je bes
   <sub-title>Alles was Bayern bewegt</sub-title>
   <desc>Aktuelle Berichte aus Bayern, Hintergründe zu brisanten Themen, Geschichten, die unter die Haut gehen - das ist die Abendschau.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNg==/66f50093b69e85c94310d5fc_1729248495567.jpg?w=640" />
- </programme>
- <programme start="20261214042500 +0100" stop="20261214050500 +0100" channel="BRFernsehenSued.de">
-  <title>Schwaben + Altbayern</title>
-  <sub-title>Moderation: Eva Mayer</sub-title>
-  <desc>Bedrohung für Honigbienen: Asiatische Hornisse breitet sich aus | Nach Dürresommer: Größter Hopfenbauer ist pleite | Wiederentdeckung: Papierkrippen aus dem Böhmerwald | Drehorgelspieler von Rosenheim: Joachim Voit sammelt für Kinder | Eigenständig trotz Sehbehinderung: Blindentrainerin Annette Dix
-
-Bedrohung für Honigbienen - Asiatische Hornisse breitet sich aus
-Sie ernährt sich von Honigbienen und versetzt damit Imker in Schrecken: Die Asiatische Hornisse. Von Nordwesten her breitet sie sich immer weiter nach Südbayern aus. Jetzt wurde in Schwaben das erste Nest in freier Wildbahn entdeckt. Ronald Jäger vom Institut für Bienenkunde rückt aus, um es zu bekämpfen. Kann er die Invasion stoppen?
-
-Nach Dürresommer - Größter Hopfenbauer ist pleite
-Stefan Schlagenhaufer aus Pförring in der Hallertau hatte sich vorgenommen Deutschlands größter Hopfenbauer zu werden. Er hat es geschafft. Doch jetzt ist sein Traum geplatzt. Die dritte Missernte in fünf Jahren hat ihm den Rest gegeben …
-
-Wiederentdeckung - Papierkrippen aus dem Böhmerwald
-Im Böhmerwald gibt es eine lange Tradition von kunstvollen Papierkrippen, die früher diesseits und jenseits der Grenze weit verbreitet waren. Benno Hofbrückl hat viele davon gesammelt. Jetzt will er damit in Vilshofen eine Ausstellung machen.
-
-Drehorgelspieler von Rosenheim - Joachim Voit sammelt für Kinder
-Während er spielt, denkt Joachim Voit oft an seine verstorbene Frau: Die Drehorgel war ihre gemeinsame Leidenschaft. Seit über 20 Jahren spielt Joachim Voit schon Drehorgel auf dem Rosenheimer Christkindlmarkt. Die Einnahmen spendet er an den Kinderschutzbund.
-
-Eigenständig trotz Sehbehinderung - Blindentrainerin Annette Dix
-Stefanie Holdenried aus Augsburg ist von Geburt an blind und wohnt in ihrer ersten eigenen Wohnung. Es ist für sie nicht einfach, die Hausarbeit zu bewältigen. Reha-Trainerin Annette Dix unterstützt sie auf ihrem Weg in die Selbstständigkeit.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:df0f961127c14f83/16x9?imwidth=1920&amp;ch=8f0e66aef37369f0&amp;w=640" />
  </programme>
  <programme start="20261214050500 +0100" stop="20261214054000 +0100" channel="BRFernsehenSued.de">
   <title>Querbeet</title>
@@ -6981,6 +6905,7 @@ Hier treten Prominente zu einem außergewöhnlichen Duell an. Um zu gewinnen, m�
  </programme>
  <programme start="20261215173000 +0100" stop="20261215180000 +0100" channel="BRFernsehenSued.de">
   <title>Frankenschau aktuell</title>
+  <sub-title>Moderation: Tobias Burkert</sub-title>
   <desc>Die Frankenschau aktuell informiert Sie werktäglich über die neuesten und interessantesten Themen aus den drei fränkischen Regierungsbezirken.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNg==/66f5338402f3e593f09e099f_1729248813731.jpg?w=640" />
  </programme>
@@ -7147,6 +7072,7 @@ Auch Dani soll an diesem PR-Event teilnehmen. Ihre Freude verfliegt im Nu, als i
  </programme>
  <programme start="20261216045000 +0100" stop="20261216052500 +0100" channel="BRFernsehenSued.de">
   <title>Frankenschau aktuell</title>
+  <sub-title>Moderation: Tobias Burkert</sub-title>
   <desc>Die Frankenschau aktuell informiert Sie werktäglich über die neuesten und interessantesten Themen aus den drei fränkischen Regierungsbezirken.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNg==/66f5338402f3e593f09e099f_1729248813731.jpg?w=640" />
  </programme>
@@ -7338,6 +7264,7 @@ Das ist der „Quizduell-Olymp“ – Marie-Louise Finck, Staatsanwältin aus Ki
  </programme>
  <programme start="20261216173000 +0100" stop="20261216180000 +0100" channel="BRFernsehenSued.de">
   <title>Frankenschau aktuell</title>
+  <sub-title>Moderation: Julia Büchler</sub-title>
   <desc>Die Frankenschau aktuell informiert Sie werktäglich über die neuesten und interessantesten Themen aus den drei fränkischen Regierungsbezirken.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNg==/66f5338402f3e593f09e099f_1729248813731.jpg?w=640" />
  </programme>
@@ -7452,6 +7379,7 @@ Dem italienischen Regisseur Pietro Marcello gelingt mit seinem zweiten Spielfilm
  </programme>
  <programme start="20261217040000 +0100" stop="20261217043000 +0100" channel="BRFernsehenSued.de">
   <title>Frankenschau aktuell</title>
+  <sub-title>Moderation: Julia Büchler</sub-title>
   <desc>Die Frankenschau aktuell informiert Sie werktäglich über die neuesten und interessantesten Themen aus den drei fränkischen Regierungsbezirken.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNg==/66f5338402f3e593f09e099f_1729248813731.jpg?w=640" />
  </programme>
@@ -7807,6 +7735,7 @@ Doch je länger Charlotte in der winterlichen Idylle Lapplands bleibt und je bes
  </programme>
  <programme start="20261218041000 +0100" stop="20261218044000 +0100" channel="BRFernsehenSued.de">
   <title>Frankenschau aktuell</title>
+  <sub-title>Moderation: Julia Büchler</sub-title>
   <desc>Die Frankenschau aktuell informiert Sie werktäglich über die neuesten und interessantesten Themen aus den drei fränkischen Regierungsbezirken.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNg==/66f5338402f3e593f09e099f_1729248813731.jpg?w=640" />
  </programme>
@@ -8004,6 +7933,17 @@ Doch je länger Charlotte in der winterlichen Idylle Lapplands bleibt und je bes
   <icon src="https://static.dw.com/image/69105246_605.webp" />
  </programme>
  <programme start="20261214210200 +0000" stop="20261214211500 +0000" channel="DWEnglish.de">
+  <title>DW News</title>
+  <sub-title>News</sub-title>
+  <icon src="https://static.dw.com/image/69105246_605.webp" />
+ </programme>
+ <programme start="20261214211500 +0000" stop="20261214220000 +0000" channel="DWEnglish.de">
+  <title>DocFilm</title>
+  <sub-title>From Hoarding to Diogenes Syndrome</sub-title>
+  <desc>Diogenes syndrome, also known as senile squalor syndrome, is a complex mental health disorder. People living with the condition may disappear behind closed doors, surrounded by mountains of possessions and trash.</desc>
+  <icon src="https://static.dw.com/image/63407761_605.webp" />
+ </programme>
+ <programme start="20261214220000 +0000" stop="20261214220200 +0000" channel="DWEnglish.de">
   <title>DW News</title>
   <sub-title>News</sub-title>
   <icon src="https://static.dw.com/image/69105246_605.webp" />
@@ -8443,7 +8383,7 @@ Sarah Marquardt plant, nach ihrer Schicht in der Klinik Heiligabend mit Dr. Kami
  <programme start="20261215214500 +0100" stop="20261215221500 +0100" channel="DasErste.de">
   <title>Report Mainz</title>
   <sub-title>Moderation: Nadia Kailouli</sub-title>
-  <desc>Geplante Themen:
+  <desc>Themen:
 * Neue Dimension bei Cyberangriffen – Kommunen akut gefährdet
 * Aktuelle Lage - Sachsen-Anhalt nach der Ministerpräsidenten-Wahl
 * Undercover Beauty-OPs – das gefährliche Geschäft mit der Schönheit
@@ -8535,7 +8475,7 @@ Die 30-minütige Dokumentation führt zu Hamid Mossadeghs Anfängen als VW-Käfe
  <programme start="20261216050000 +0100" stop="20261216053000 +0100" channel="DasErste.de">
   <title>Report Mainz</title>
   <sub-title>Moderation: Nadia Kailouli</sub-title>
-  <desc>Geplante Themen:
+  <desc>Themen:
 * Neue Dimension bei Cyberangriffen – Kommunen akut gefährdet
 * Aktuelle Lage - Sachsen-Anhalt nach der Ministerpräsidenten-Wahl
 * Undercover Beauty-OPs – das gefährliche Geschäft mit der Schönheit
@@ -8833,8 +8773,7 @@ Zu Beginn jeder Spielrunde darf ein Team aus zwei Kategorien auswählen – ohne
   <desc>* Ski-Weltcup
 Abfahrt Männer
 Reporter: Bernd Schmelzer
-Übertragung aus Gröden
-
+Übertragung aus Val Gardena
 * Gespräche: Markus Othmer und Felix Neureuther im Studio in München</desc>
  </programme>
  <programme start="20261217131500 +0100" stop="20261217140000 +0100" channel="DasErste.de">
@@ -9049,19 +8988,6 @@ Ein Wasserschaden zwingt Familie Beissl zum Umzug. Ausgerechnet mitten im Umzugs
   <sub-title>Goldener Schuss</sub-title>
   <desc>Der Tischlermeister Herbert Heidemann, 55, wird tot in seinem Wohnzimmer aufgefunden. Eine kleine Einstichstelle zwischen den Schultern deutet darauf hin, dass der Mann keines natürlichen Todes gestorben ist. In der Rechtsmedizin bestätigt sich die Vermutung: Das Opfer starb an einer Überdosis Morphium. Der Verdacht, ihren Mann mit einer Spritze ermordet zu haben, fällt auf Lola Heidemann. Als angehende Ärztin hätte sie leichten Zugriff auf die tödlichen Drogen gehabt.</desc>
   <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:a4e6953bb36cec6b/16x9?imwidth=1920&amp;ch=1dba465dd3b12b7e&amp;w=640" />
- </programme>
- <programme start="20261214040500 +0100" stop="20261214045500 +0100" channel="HRFernsehen.de">
-  <title>Tierärztin Dr. Mertens (40)</title>
-  <sub-title>Der Mann mit dem Papagei</sub-title>
-  <desc>Susanne und Fährmann halten Dr. Berkhoff, den neuen Kurator, für einen Spitzel. Ein seltener Papagei, den Berkhoff im Zoo unterbringt, schürt bei Susanne zusätzlich den Verdacht, dass es sich um Schmuggelware handelt.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:d304698f6bdce5a8/16x9?imwidth=1920&amp;ch=6b90fd2528e1f45c&amp;w=640" />
- </programme>
- <programme start="20261214045500 +0100" stop="20261214052000 +0100" channel="HRFernsehen.de">
-  <title>Tinka und der Spiegel der Seele (3)</title>
-  <sub-title>Die geheimnisvollen Rollen</sub-title>
-  <desc>Ingi erzählt Tinka, dass sie einen Stammbaum gefunden hat, aus dem hervorgeht, dass Tinkas Vater König Sturm zwei Kinder hatte. Möglicherweise ist Tinka also gar kein Einzelkind. Tinka trifft eine folgenschwere Entscheidung: Sie möchte in die Menschenwelt gehen und herausfinden, ob das stimmt.
-
-"Tinka und der Spiegel der Seele" ist ein TV-Adventskalender und ist eine Fortsetzung des Adventskalenders "Tinka und das Königsspiel" und der dritte und letzte Adventskalender einer Serie und Trilogie über die Halbelfe Tinka und ihren menschlichen Freund Lasse sowie über die Elfenwelt und das Zusammenleben der Menschenwelt.</desc>
  </programme>
  <programme start="20261214052000 +0100" stop="20261214054500 +0100" channel="HRFernsehen.de">
   <title>Tinka und der Spiegel der Seele (4)</title>
@@ -9494,11 +9420,11 @@ Erst als sich herausstellt, dass Reitinger auf einem Heimat-Blog Restaurantkriti
   <sub-title>Moderation: Leonie Koch</sub-title>
   <desc>Themen:
 * Zauberhaft Staunen
+Hand aufs Herz: Wann haben Sie das letzte Mal so richtig gestaunt – so wie früher als Kind? Genau dieses Gefühl bringt Magier Nicolai Friedrich zurück.
 * Weihnachtsgewürze
+Wir feiern die Weihnachtsgewürze. Sie duften, schmecken und machen unser Immunsystem stark.
 * Pflegereform
-* Magische Momente
-* Exotische Weihnachten
-* Neuerungen Pflege
+Wir geben Infos, was sich mit der Pflegereform 2027 alles ändert.
 
 Der Nachmittag im hr-fernsehen: „hallo hessen“ zeigt Hessen in seiner ganzen Vielfalt, spricht über Themen, die die Menschen in Hessen bewegen und beschäftigen. „hallo hessen“ bietet jede Menge Service-Tipps und -Kniffe, die das Leben leichter machen, gibt nützliche Alltagstipps, stellt wunderschöne Ausflugsziele und köstliche Rezeptideen vor.
 
@@ -9513,12 +9439,12 @@ Täglich erzählen Menschen aus Hessen ihre ganz eigene spannende Geschichte. Di
   <title>hallo hessen</title>
   <sub-title>Moderation: Leonie Koch</sub-title>
   <desc>Themen:
-* Zauberhaft Staunen
-* Weihnachtsgewürze
-* Pflegereform
 * Magische Momente
+Nicolai Friedrich ist preisgekrönter Mentalmagier. Er liest Gedanken, sagt Entscheidungen voraus und das mit ganz viel Charme und Humor.
 * Exotische Weihnachten
+Wir stellen exotische Weihnachtsgewürze vor und zeigen, wie Sie frische Nelken erkennen.
 * Neuerungen Pflege
+Wir erklären, was die Pflegereform für Heimbewohner bedeutet.
 
 Der Nachmittag im hr-fernsehen: „hallo hessen“ zeigt Hessen in seiner ganzen Vielfalt, spricht über Themen, die die Menschen in Hessen bewegen und beschäftigen. „hallo hessen“ bietet jede Menge Service-Tipps und -Kniffe, die das Leben leichter machen, gibt nützliche Alltagstipps, stellt wunderschöne Ausflugsziele und köstliche Rezeptideen vor.
 
@@ -9548,11 +9474,8 @@ Täglich erzählen Menschen aus Hessen ihre ganz eigene spannende Geschichte. Di
  <programme start="20261215184500 +0100" stop="20261215191500 +0100" channel="HRFernsehen.de">
   <title>Die Ratgeber</title>
   <sub-title>Moderation: Kai Fischer</sub-title>
-  <desc>Themen:
-* Second Hand unter dem Weihnachtsbaum
-* Serie: Weihnachten is(s)t bunt mit Danijel (2)
-* Geschenkpapiergadgets im Check
-* Schuhe trocknen
+  <desc>* Second Hand unter dem Weihnachtsbaum
+Viele Menschen haben großen Budgetdruck, gerade vor Weihnachten. Die Preise haben spürbar angezogen. Schon in den vergangen beiden Jahren ging der Trend daher zum gebrauchten Geschenk. Worauf Sie bei Käufen auf Second Hand- Plattformen im Internet achten müssen.
 
 "Die Ratgeber" ist ein multithematisches Ratgeber-Magazin rund um die Themen Verbraucher, Gesundheit, Ernährung, Reise, Haus und Garten und mit Ausflugs- und Freizeit-Tipps.
 
@@ -9736,11 +9659,8 @@ Flora mischt sich zunehmend in die Politik der Wichtel ein, obwohl Tinka ihr ges
  <programme start="20261216083500 +0100" stop="20261216090500 +0100" channel="HRFernsehen.de">
   <title>Die Ratgeber</title>
   <sub-title>Moderation: Kai Fischer</sub-title>
-  <desc>Themen:
-* Second Hand unter dem Weihnachtsbaum
-* Serie: Weihnachten is(s)t bunt mit Danijel (2)
-* Geschenkpapiergadgets im Check
-* Schuhe trocknen
+  <desc>* Second Hand unter dem Weihnachtsbaum
+Viele Menschen haben großen Budgetdruck, gerade vor Weihnachten. Die Preise haben spürbar angezogen. Schon in den vergangen beiden Jahren ging der Trend daher zum gebrauchten Geschenk. Worauf Sie bei Käufen auf Second Hand- Plattformen im Internet achten müssen.
 
 "Die Ratgeber" ist ein multithematisches Ratgeber-Magazin rund um die Themen Verbraucher, Gesundheit, Ernährung, Reise, Haus und Garten und mit Ausflugs- und Freizeit-Tipps.
 
@@ -9762,10 +9682,8 @@ Außerdem: Professor Klaus Eulenberger hat eine Premiere vor sich. Zum ersten Ma
  <programme start="20261216094000 +0100" stop="20261216103000 +0100" channel="HRFernsehen.de">
   <title>Quizduell-Olymp</title>
   <sub-title>Gäste: Christian Hümbs und Bettina Schliephake-Burchardt</sub-title>
-  <desc>Gäste: Jochen Breyer und Alexander Schlüter
-
-Hier treten Prominente zu einem außergewöhnlichen Duell an. Um zu gewinnen, müssen die Stars die superschlauen "Quizduell"-Profis schlagen. Ein Wissenswettkampf David gegen Goliath - die Stars gegen den "Quizduell-Olymp". Es geht um Wissen und Nervenstärke, aber auch um die Einschätzung der Gegner und die Bereitschaft zu zocken. Und es geht um viel Geld. Doch Vorsicht! Im packenden Finale am Ende jeder Show heißt es entweder Sieg für den Olymp und somit Team Deutschland oder Sieg für die Promis.</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNg==/6819ee74aa80fa261be0f94a_1762429156447.jpg?w=640" />
+  <desc>Hier treten Prominente zu einem außergewöhnlichen Duell an. Um zu gewinnen, müssen die Stars die superschlauen "Quizduell"-Profis schlagen. Ein Wissenswettkampf David gegen Goliath - die Stars gegen den "Quizduell-Olymp". Es geht um Wissen und Nervenstärke, aber auch um die Einschätzung der Gegner und die Bereitschaft zu zocken. Und es geht um viel Geld. Doch Vorsicht! Im packenden Finale am Ende jeder Show heißt es entweder Sieg für den Olymp und somit Team Deutschland oder Sieg für die Promis.</desc>
+  <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNg==/6819bad12aed8d91a65ab32b_1746516676448.jpg?w=640" />
  </programme>
  <programme start="20261216103000 +0100" stop="20261216112000 +0100" channel="HRFernsehen.de">
   <title>Rote Rosen (4439)</title>
@@ -9822,11 +9740,12 @@ Im Laufe der Ermittlungen tauchen viele Motive und Indizien auf, aber Beweise gi
   <sub-title>Moderation: Leonie Koch</sub-title>
   <desc>Themen:
 * Weihnachtskrippen
+Leonie Koch im "hallo hessen"-Studio.
+Seit Jahrzehnten sammelt eine Reinheimer Familie Weihnachtskrippen aus aller Welt. Rund 400 der teils außergewöhnlichen Exemplare stellt Ina Rau-Ohlemüller aus.
 * Bewegung im Winter
+Wir zeigen die schönsten Stücke. Außerdem zeigen wir Übungen für den Winter, die Spaß machen und fit halten.
 * Weihnachtsstress
-* Krippen aus aller Welt
-* Fit im Winter
-* Entspanntes Fest
+Wir haben Tipps gegen Weihnachtsstress.
 
 Der Nachmittag im hr-fernsehen: „hallo hessen“ zeigt Hessen in seiner ganzen Vielfalt, spricht über Themen, die die Menschen in Hessen bewegen und beschäftigen. „hallo hessen“ bietet jede Menge Service - Tipps und Kniffe -, die das Leben leichter machen, gibt nützliche Alltagstipps, stellt wunderschöne Ausflugsziele und köstliche Rezeptideen vor. Täglich erzählen Menschen aus Hessen ihre ganz eigene spannende Geschichte. Die Meinung der Zuschauer ist „hallo hessen“ wichtig: Sie können Fragen an die Experten und Studiogäste stellen, live per Telefon oder per E-Mail.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNw==/681b3efe524a49d5772fbccf_1746616130186.jpg?w=640" />
@@ -9839,12 +9758,12 @@ Der Nachmittag im hr-fernsehen: „hallo hessen“ zeigt Hessen in seiner ganzen
   <title>hallo hessen</title>
   <sub-title>Moderation: Leonie Koch</sub-title>
   <desc>Themen:
-* Weihnachtskrippen
-* Bewegung im Winter
-* Weihnachtsstress
 * Krippen aus aller Welt
+Ina Rau-Ohlemüller liebt Weihnachten. In einer Scheune im Reinheimer Stadtteil Ueberau (Darmstadt-Dieburg) hat sie einen großen Teil davon ausgestellt, die man Sonntags kostenlos besichtigen kann.
 * Fit im Winter
+Wir zeigen, wie Sie sich trotz Kälte gesund bewegen können.
 * Entspanntes Fest
+Wir haben Tipps für ein entspanntes Fest.
 
 Der Nachmittag im hr-fernsehen: „hallo hessen“ zeigt Hessen in seiner ganzen Vielfalt, spricht über Themen, die die Menschen in Hessen bewegen und beschäftigen. „hallo hessen“ bietet jede Menge Service - Tipps und Kniffe -, die das Leben leichter machen, gibt nützliche Alltagstipps, stellt wunderschöne Ausflugsziele und köstliche Rezeptideen vor. Täglich erzählen Menschen aus Hessen ihre ganz eigene spannende Geschichte. Die Meinung der Zuschauer ist „hallo hessen“ wichtig: Sie können Fragen an die Experten und Studiogäste stellen, live per Telefon oder per E-Mail.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNw==/681b3efe524a49d5772fbccf_1746616130186.jpg?w=640" />
@@ -9877,6 +9796,9 @@ Der Nachmittag im hr-fernsehen: „hallo hessen“ zeigt Hessen in seiner ganzen
 * Serie: Weihnachten is(s)t bunt mit Danijel (3)
 * Zeit statt Zeug: Gutscheine zu Weihnachten 
 * Glühwein
+
+* Leukämie
+Vor sechs Jahren bekam Edith Schleiter die Diagnose: akute Leukämie. Glücklicherweise konnte ihr schnell geholfen werden. Sie bekam eine Stammzellenspende von ihrem Bruder, er hat ihr das Leben gerettet. Behandelt wurde Edith im José-Carreras-Zentrum in Marburg. Für sie immer noch ein Ort, der gemischte Gefühle auslöst.
 
 „Die Ratgeber“ ist ein multithematisches Ratgeber-Magazin rund um die Themen Verbraucher, Gesundheit, Ernährung, Reise, Haus und Garten und mit Ausflugs- und Freizeit-Tipps. „Die Ratgeber“ fragen nach, welche Produkte und Dienstleistungen etwas taugen, wie der Verbraucher Geld spart und zu seinem Recht kommt. Außerdem gibt es jede Menge Tipps, die den Alltag einfacher machen. Im wöchentlichen Wechsel moderieren Anne Brüning, Jennifer Sieglar, Daniel Johé und Kai Fischer die werktägliche Live-Sendung.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNg==/6819f852a6c85c10aa85ed0b_1746532434927.jpg?w=640" />
@@ -10020,6 +9942,9 @@ Das Kleinstadtleben von Brokenwood dient als Fundus für ebenso spannende wie hi
 * Zeit statt Zeug: Gutscheine zu Weihnachten 
 * Glühwein
 
+* Leukämie
+Vor sechs Jahren bekam Edith Schleiter die Diagnose: akute Leukämie. Glücklicherweise konnte ihr schnell geholfen werden. Sie bekam eine Stammzellenspende von ihrem Bruder, er hat ihr das Leben gerettet. Behandelt wurde Edith im José-Carreras-Zentrum in Marburg. Für sie immer noch ein Ort, der gemischte Gefühle auslöst.
+
 „Die Ratgeber“ ist ein multithematisches Ratgeber-Magazin rund um die Themen Verbraucher, Gesundheit, Ernährung, Reise, Haus und Garten und mit Ausflugs- und Freizeit-Tipps. „Die Ratgeber“ fragen nach, welche Produkte und Dienstleistungen etwas taugen, wie der Verbraucher Geld spart und zu seinem Recht kommt. Außerdem gibt es jede Menge Tipps, die den Alltag einfacher machen. Im wöchentlichen Wechsel moderieren Anne Brüning, Jennifer Sieglar, Daniel Johé und Kai Fischer die werktägliche Live-Sendung.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNg==/6819f852a6c85c10aa85ed0b_1746532434927.jpg?w=640" />
  </programme>
@@ -10108,11 +10033,11 @@ Die Kommissare beginnen bei den nächsten Angehörigen zu ermitteln, jedoch lebt
   <sub-title>Moderation: Leonie Koch</sub-title>
   <desc>Themen:
 * Christrosen
+Die Christrose gilt als Königin des Winters und bringt uns zur Adventszeit strahlendes Weiß ins Haus oder auf die Terrasse. Wir zeigen, wie man sie richtig pflegt und in Szene setzt.
 * Rezept: Mini-Gugelhupfe
+Wir backen Orangen-Pistazien-Mini-Gugelhupfe.
 * Datenschutz im Alltag
-* Immergrüner Garten
-* Rezept: Schokoladen-Tarte
-* Daten schützen
+Wir geben Tipps zum Datenschutz im Alltag.
 
 Der Nachmittag im hr-fernsehen: „hallo hessen“ zeigt Hessen in seiner ganzen Vielfalt, spricht über Themen, die die Menschen in Hessen bewegen und beschäftigen. „hallo hessen“ bietet jede Menge Service - Tipps und Kniffe -, die das Leben leichter machen, gibt nützliche Alltagstipps, stellt wunderschöne Ausflugsziele und köstliche Rezeptideen vor. Täglich erzählen Menschen aus Hessen ihre ganz eigene spannende Geschichte. Die Meinung der Zuschauer ist „hallo hessen“ wichtig: Sie können Fragen an die Experten und Studiogäste stellen, live per Telefon oder per E-Mail.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNw==/681b3efe524a49d5772fbccf_1746616130186.jpg?w=640" />
@@ -10125,12 +10050,12 @@ Der Nachmittag im hr-fernsehen: „hallo hessen“ zeigt Hessen in seiner ganzen
   <title>hallo hessen</title>
   <sub-title>Moderation: Leonie Koch</sub-title>
   <desc>Themen:
-* Christrosen
-* Rezept: Mini-Gugelhupfe
-* Datenschutz im Alltag
 * Immergrüner Garten
+Wir bringen weihnachtliches Grün ins Gartenbeet. Wir geben Tipps, wie mit immergrünen Bäumen und Büschen der Garten auch im Winter freundlich, lebendig und weihnachtlich aussieht.
 * Rezept: Schokoladen-Tarte
+Wir backen eine Schokoladen-Maronen-Tarte.
 * Daten schützen
+WIr zeigen, wie Sie Ihre eigenen sensiblen Daten besser schützen.
 
 Der Nachmittag im hr-fernsehen: „hallo hessen“ zeigt Hessen in seiner ganzen Vielfalt, spricht über Themen, die die Menschen in Hessen bewegen und beschäftigen. „hallo hessen“ bietet jede Menge Service - Tipps und Kniffe -, die das Leben leichter machen, gibt nützliche Alltagstipps, stellt wunderschöne Ausflugsziele und köstliche Rezeptideen vor. Täglich erzählen Menschen aus Hessen ihre ganz eigene spannende Geschichte. Die Meinung der Zuschauer ist „hallo hessen“ wichtig: Sie können Fragen an die Experten und Studiogäste stellen, live per Telefon oder per E-Mail.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNw==/681b3efe524a49d5772fbccf_1746616130186.jpg?w=640" />
@@ -10164,6 +10089,9 @@ Der Nachmittag im hr-fernsehen: „hallo hessen“ zeigt Hessen in seiner ganzen
 * Alkoholfreie Bitter-Aperitifs
 * Gieriger Apotheker streckt Krebsmedikamente
 
+* ADAC-Gebrauchtwagen
+Wer sich anstelle eines Neuwagens einen Gebrauchtwagen kauft, der kann eine Menge sparen. Allerdings kann so ein Kauf für Laien viele Tücken haben. Deshalb setzen viele Interessenten auf vertrauensvolle Anbieter. Aber auch das kann schiefgehen.
+
 „Die Ratgeber“ ist ein multithematisches Ratgeber-Magazin rund um die Themen Verbraucher, Gesundheit, Ernährung, Reise, Haus und Garten und mit Ausflugs- und Freizeit-Tipps. „Die Ratgeber“ fragen nach, welche Produkte und Dienstleistungen etwas taugen, wie der Verbraucher Geld spart und zu seinem Recht kommt. Außerdem gibt es jede Menge Tipps, die den Alltag einfacher machen. Im wöchentlichen Wechsel moderieren Anne Brüning, Jennifer Sieglar, Daniel Johé und Kai Fischer die werktägliche Live-Sendung.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNg==/6819f852a6c85c10aa85ed0b_1746532434927.jpg?w=640" />
  </programme>
@@ -10195,9 +10123,8 @@ Der Nachmittag im hr-fernsehen: „hallo hessen“ zeigt Hessen in seiner ganzen
  </programme>
  <programme start="20261217210000 +0100" stop="20261217214500 +0100" channel="HRFernsehen.de">
   <title>Visite</title>
-  <sub-title>Moderation: Vera Cordes</sub-title>
-  <desc>* Parkinson: wie eine Medikamentenpumpe hilft
-Zitternde Hände, steife Muskeln, langsame Bewegungen: Bei Parkinson schwankt bei Betroffenen die Beweglichkeit im Verlauf der Erkrankung oft unvorhersehbar und kann Sicherheit und Selbstbestimmung einschränken. Medikamente können helfen, jedoch kann deren Wirkung im langfristigen Verlauf schwanken. Dann kann eine Pumpentherapie infrage kommen: Sie verabreicht den Wirkstoff kontinuierlich entweder subkutan ins Unterhautfettgewebe oder über eine Sonde in den Dünndarm. So bleibt der Wirkstoffspiegel stabiler als bei Tabletten, starke Bewegungsschwankungen und unwillkürliche Überbewegungen lassen sich häufig besser ausgleichen. Für viele bedeutet das mehr Freiheit im Alltag mit längeren beweglichen Phasen. Für wen die Pumpentherapie infrage kommt, wie sie funktioniert, welche Nebenwirkungen und welche Grenzen sie hat, zeigt "Visite"
+  <sub-title>Parkinson: wie eine Medikamentenpumpe hilft</sub-title>
+  <desc>Zitternde Hände, steife Muskeln, langsame Bewegungen: Bei Parkinson schwankt bei Betroffenen die Beweglichkeit im Verlauf der Erkrankung oft unvorhersehbar und kann Sicherheit und Selbstbestimmung einschränken. Medikamente können helfen, jedoch kann deren Wirkung im langfristigen Verlauf schwanken. Dann kann eine Pumpentherapie infrage kommen: Sie verabreicht den Wirkstoff kontinuierlich entweder subkutan ins Unterhautfettgewebe oder über eine Sonde in den Dünndarm. So bleibt der Wirkstoffspiegel stabiler als bei Tabletten, starke Bewegungsschwankungen und unwillkürliche Überbewegungen lassen sich häufig besser ausgleichen. Für viele bedeutet das mehr Freiheit im Alltag mit längeren beweglichen Phasen. Für wen die Pumpentherapie infrage kommt, wie sie funktioniert, welche Nebenwirkungen und welche Grenzen sie hat, zeigt "Visite".
 
 Visite informiert über aktuelle Entwicklungen aus den Bereichen Medizin und Gesundheit - aus Klinik, Praxis und Forschung.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wMS0xNA==/6786287f7f04647eae0aeb1a_1746537439435.jpg?w=640" />
@@ -11532,18 +11459,6 @@ Im heutigen Kidstutorial zeigt Katharina, wie man mit einem Trick der Ehrlich Br
  <programme start="20261217210000 +0100" stop="20261218060000 +0100" channel="KiKA.de">
   <title>Sendeschluss</title>
  </programme>
- <programme start="20261214042500 +0100" stop="20261214045500 +0100" channel="MDRSachsen.de">
-  <title>MDR SACHSEN-ANHALT HEUTE</title>
-  <sub-title>Moderation: Thorsten Melzer</sub-title>
-  <desc>+++ Kristallkönigin lädt ein in die Glasmanufaktur Derenburg +++ Zurück ins Leben: Perspektivwechsel eines Krankenpflegers nach der Krebsdiagnose +++ Wintersport-Talent: Junge Rennrodlerin unterwegs im Eiskanal +++</desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:2641bb0c723677b9/16x9?imwidth=1920&amp;ch=2a9060a2221fab53&amp;w=640" />
- </programme>
- <programme start="20261214045500 +0100" stop="20261214052500 +0100" channel="MDRSachsen.de">
-  <title>MDR THÜRINGEN JOURNAL</title>
-  <sub-title>Moderation: Lars Sänger</sub-title>
-  <desc>+++ Neue Verbindungen: Wie Thüringen vom Fahrplanwechsel profitiert +++ Wie teuer ist Weihnachtsbeleuchtung? +++ Wintersport: Victoria Carl und Max Langenhan feiern Weltcupsiege +++</desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:7f35eccbc9c412dd/16x9?imwidth=1920&amp;ch=6fdb1f08e6129f05&amp;w=640" />
- </programme>
  <programme start="20261214052500 +0100" stop="20261214061500 +0100" channel="MDRSachsen.de">
   <title>Rote Rosen (1899)</title>
   <sub-title> Deutschland 2014</sub-title>
@@ -11629,8 +11544,8 @@ Sofia Galura (Olivia Papoli-Barawati)</desc>
  </programme>
  <programme start="20261214105800 +0100" stop="20261214110000 +0100" channel="MDRSachsen.de">
   <title>MDR aktuell</title>
-  <desc>Der Einstieg in den Nachrichtentag mit MDR aktuell. Ob international, national oder regional - Sie erfahren das Wichtigste der letzten Stunden und zugleich einen Ausblick auf weitere interessante Themen des Tages. Die Sendung enthält immer auch einen Querverweis auf ein spezielles Internet-Angebot unter mdraktuell.de</desc>
-  <icon src="https://programm-api.ard.de/images/external/images.mdr.de/7XxIV9wk65oQIJdyrgpobg_16x9-big.jpg?width=1920&amp;w=640" />
+  <desc>+++ G20-Gipfel: Kanzler Merz trifft Chinas Staatschef Xi +++ Sparpaket: Einige Krankenkassen wollen Beiträge senken +++ 160 Arbeitsplätze betroffen: Saucenwerk Rogätz (Müller-Gruppe) schließt 2027 endgültig +++</desc>
+  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:89fa3d6a4f2c144e/16x9?imwidth=1920&amp;ch=dcef12bf70cb8f5c&amp;w=640" />
  </programme>
  <programme start="20261214110000 +0100" stop="20261214114500 +0100" channel="MDRSachsen.de">
   <title>In aller Freundschaft (1046)</title>
@@ -11661,9 +11576,19 @@ Mit Steffi Kühnert, Frida-Lovisa Hamann, Lucie Heinze, Marc Benjamin u.a. | Buc
  </programme>
  <programme start="20261214140000 +0100" stop="20261214142500 +0100" channel="MDRSachsen.de">
   <title>MDR um 2</title>
-  <desc>Stefan Bernschein, Anja Petzold, Susi Brandt und Marco Pahl berichten im wöchentlichen Wechsel über die Nachrichten aus Mitteldeutschland.
+  <sub-title>Moderation: Thorsten Melzer</sub-title>
+  <desc>Die Themen u.a.:
 
-Das Nachmittagsmagazin "MDR um 2" informiert täglich von Montag bis Freitag live um 14 Uhr über aktuelle Themen, die die Menschen in Thüringen, Sachsen und Sachsen-Anhalt betreffen. Authentische Geschichten aus der Region und ein täglicher Sport-Schwerpunkt runden die knappe halbe Stunde ab.</desc>
+* Turmbläser
+Weihnachtslieder hoch über dem eisigen Strehla
+
+* Strickaktion
+Mützen, Kuscheltiere und Co. für den guten Zweck
+
+* Kart am Limit
+Dessauer Senkrechtstarter mit Adrenalin überm Asphalt
+
+Moderation: Thorsten Melzer</desc>
   <icon src="https://programm-api.ard.de/images/external/images.mdr.de/tuJbwV7vbDf9ikhw0gUq2w_16x9-big.jpg?width=1920&amp;w=640" />
  </programme>
  <programme start="20261214142500 +0100" stop="20261214151500 +0100" channel="MDRSachsen.de">
@@ -12898,11 +12823,6 @@ Das "MDR THÜRINGEN JOURNAL" hat es sich unter anderem zur Aufgabe gemacht, den 
 Von wichtigen Entscheidungen im Erfurter Landtag oder interessanten Alltagshelden über hochkarätige Kulturereignisse in Weimar und aufsehenerregende Gerichtsprozesse bis hin zu spektakulären Firmenübernahmen, neuen Angeboten für Touristen oder der Übergabe großer Bauprojekte in Thüringer Städten und Gemeinden - das Themenspektrum ist so vielfältig wie das ganze Land.</desc>
   <icon src="https://programm-api.ard.de/images/external/images.mdr.de/vXy7iUiHJEgpiDCFWSwAZQ_16x9-big.jpg?width=1920&amp;w=640" />
  </programme>
- <programme start="20261214044000 +0100" stop="20261214051000 +0100" channel="NDRHamburg.de">
-  <title>Die Nordreportage: Hofgeschichten</title>
-  <desc>Bestes Sommerwetter in Schleswig-Holstein: Auf Hof Schmidt in Sarnekow machen sich Lisa und Marco Ladewig auf, um Strohballen auf den Hof zu holen. Je mehr helfende Hände dabei im Einsatz sind, desto größer ist die Chance, alles trocken einlagern zu können. Deshalb ist auch noch ein Freund der Familie mit seinem Trecker dabei. Karsten Dudziak und Elias Reich wollen auf dem Hof in Sophienhof bei Neustrelitz den zweiten Zuchtbullen auf die Weide bringen. Allerdings steht dort schon ein Bulle bei der Herde. Die beiden müssen schauen, wie die Tiere sich vertragen.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/images/urn:ard:image:5d11e0e6cf8cf249?w=640&amp;ch=a2acc8ca9863cb7c" />
- </programme>
  <programme start="20261214051000 +0100" stop="20261214055500 +0100" channel="NDRHamburg.de">
   <title>DAS! Rote Sofa</title>
   <sub-title>Gast: Moderator und Autor Ralph Caspers</sub-title>
@@ -14103,11 +14023,6 @@ Im Gespräch mit Inka Schneider blickt Anja Reschke auf die aktuellen Themen in 
 
 Jeden Abend pünktlich 18:45 Uhr nimmt ein prominenter Gast bei uns Platz - dazu informiert "DAS! Rote Sofa" täglich, was im Norden Gesprächsthema ist.</desc>
   <icon src="https://programm-api.ard.de/images/external/images.ndr.de/xy3rUbXq7AivKcAUk9Bbng_das-rote-sofa-102.webp?width=1920&amp;w=640" />
- </programme>
- <programme start="20261214044000 +0100" stop="20261214051000 +0100" channel="NDRMecklenburgVorpommern.de">
-  <title>Die Nordreportage: Hofgeschichten</title>
-  <desc>Bestes Sommerwetter in Schleswig-Holstein: Auf Hof Schmidt in Sarnekow machen sich Lisa und Marco Ladewig auf, um Strohballen auf den Hof zu holen. Je mehr helfende Hände dabei im Einsatz sind, desto größer ist die Chance, alles trocken einlagern zu können. Deshalb ist auch noch ein Freund der Familie mit seinem Trecker dabei. Karsten Dudziak und Elias Reich wollen auf dem Hof in Sophienhof bei Neustrelitz den zweiten Zuchtbullen auf die Weide bringen. Allerdings steht dort schon ein Bulle bei der Herde. Die beiden müssen schauen, wie die Tiere sich vertragen.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/images/urn:ard:image:5d11e0e6cf8cf249?w=640&amp;ch=a2acc8ca9863cb7c" />
  </programme>
  <programme start="20261214051000 +0100" stop="20261214055500 +0100" channel="NDRMecklenburgVorpommern.de">
   <title>DAS! Rote Sofa</title>
@@ -15310,11 +15225,6 @@ Im Gespräch mit Inka Schneider blickt Anja Reschke auf die aktuellen Themen in 
 Jeden Abend pünktlich 18:45 Uhr nimmt ein prominenter Gast bei uns Platz - dazu informiert "DAS! Rote Sofa" täglich, was im Norden Gesprächsthema ist.</desc>
   <icon src="https://programm-api.ard.de/images/external/images.ndr.de/xy3rUbXq7AivKcAUk9Bbng_das-rote-sofa-102.webp?width=1920&amp;w=640" />
  </programme>
- <programme start="20261214044000 +0100" stop="20261214051000 +0100" channel="NDRNiedersachsen.de">
-  <title>Die Nordreportage: Hofgeschichten</title>
-  <desc>Bestes Sommerwetter in Schleswig-Holstein: Auf Hof Schmidt in Sarnekow machen sich Lisa und Marco Ladewig auf, um Strohballen auf den Hof zu holen. Je mehr helfende Hände dabei im Einsatz sind, desto größer ist die Chance, alles trocken einlagern zu können. Deshalb ist auch noch ein Freund der Familie mit seinem Trecker dabei. Karsten Dudziak und Elias Reich wollen auf dem Hof in Sophienhof bei Neustrelitz den zweiten Zuchtbullen auf die Weide bringen. Allerdings steht dort schon ein Bulle bei der Herde. Die beiden müssen schauen, wie die Tiere sich vertragen.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/images/urn:ard:image:5d11e0e6cf8cf249?w=640&amp;ch=a2acc8ca9863cb7c" />
- </programme>
  <programme start="20261214051000 +0100" stop="20261214055500 +0100" channel="NDRNiedersachsen.de">
   <title>DAS! Rote Sofa</title>
   <sub-title>Gast: Moderator und Autor Ralph Caspers</sub-title>
@@ -16515,11 +16425,6 @@ Im Gespräch mit Inka Schneider blickt Anja Reschke auf die aktuellen Themen in 
 
 Jeden Abend pünktlich 18:45 Uhr nimmt ein prominenter Gast bei uns Platz - dazu informiert "DAS! Rote Sofa" täglich, was im Norden Gesprächsthema ist.</desc>
   <icon src="https://programm-api.ard.de/images/external/images.ndr.de/xy3rUbXq7AivKcAUk9Bbng_das-rote-sofa-102.webp?width=1920&amp;w=640" />
- </programme>
- <programme start="20261214044000 +0100" stop="20261214051000 +0100" channel="NDRSchleswigHolstein.de">
-  <title>Die Nordreportage: Hofgeschichten</title>
-  <desc>Bestes Sommerwetter in Schleswig-Holstein: Auf Hof Schmidt in Sarnekow machen sich Lisa und Marco Ladewig auf, um Strohballen auf den Hof zu holen. Je mehr helfende Hände dabei im Einsatz sind, desto größer ist die Chance, alles trocken einlagern zu können. Deshalb ist auch noch ein Freund der Familie mit seinem Trecker dabei. Karsten Dudziak und Elias Reich wollen auf dem Hof in Sophienhof bei Neustrelitz den zweiten Zuchtbullen auf die Weide bringen. Allerdings steht dort schon ein Bulle bei der Herde. Die beiden müssen schauen, wie die Tiere sich vertragen.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/images/urn:ard:image:5d11e0e6cf8cf249?w=640&amp;ch=a2acc8ca9863cb7c" />
  </programme>
  <programme start="20261214051000 +0100" stop="20261214055500 +0100" channel="NDRSchleswigHolstein.de">
   <title>DAS! Rote Sofa</title>
@@ -18956,14 +18861,6 @@ Wir folgen damit einer Maßgabe der Medienpolitik.
 Wir danken für Ihre langjährige Treue zu ONE. Serien-Highlights, Filme, Shows &amp; Comedy finden Sie weiterhin in der ARD Mediathek.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNi0wNy0wNg==/6a4b5786aa4e5c80a410a2f4_1783322502140.jpg?w=640" />
  </programme>
- <programme start="20261214043000 +0100" stop="20261214051500 +0100" channel="Phoenix.de">
-  <title>Der Geparden-Clan (3/3)</title>
-  <sub-title>Gemeinsam stark</sub-title>
-  <desc>Ein Schutzreservat in Südafrika ist der Schauplatz einer außergewöhnlichen Gepardengeschichte. Zwei Mütter ziehen gemeinsam neun Welpen auf - und das, obwohl Geparden eigentlich Einzelgänger sind. In der letzten Episode der Reihe geht es um Trennungen und Wiedersehen, um Verzweiflung und Mut - und schließlich auch um neue Chancen.
-
-Die dritte Folge begleitet die Jungtiere im Alter von sechs bis zehn Monaten, in der sie entscheidende Fähigkeiten lernen, um in der gnadenlosen afrikanischen Wildnis zu überleben. Die Jungtiere gehen jetzt in die Welt hinaus, was viele Abenteuer mit sich bringt. Das Wichtigste: Sie lernen zu jagen. Ihre Mutter Chilli hat nun die wichtige Aufgabe, alle Jungtiere zu beschützen und zu ernähren und sie zu lehren, wie sie jagen können. Die heranwachsenden Jungtiere brauchen täglich mehr Nahrung und bald wird Chilli mit ihren wachsenden Anforderungen nicht mehr Schritt halten können. Die Jungtiere müssen jetzt für sich selber sorgen. Inara dagegen hat sich kürzlich mit dem Männchen Sam zusammengetan, ist inzwischen trächtig und wird bald gebären. Es sind also weitere Gepardenjunge unterwegs.</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyNS0xMS0yNw==/69279c8d880a12d3cbadbce4_1764203661608.jpg?w=640" />
- </programme>
  <programme start="20261214051500 +0100" stop="20261214053000 +0100" channel="Phoenix.de">
   <title>Plastikmüll statt Paradies</title>
   <sub-title>Bali versinkt im Müll</sub-title>
@@ -20096,11 +19993,6 @@ Film von Dagmar Wittmers | Erstsendung: 24.10.2020 (rbb)</desc>
  </programme>
  <programme start="20261218051500 +0100" stop="20261218053000 +0100" channel="Phoenix.de">
   <title>Dokumentation</title>
- </programme>
- <programme start="20261214044000 +0100" stop="20261214051000 +0100" channel="RadioBremenTV.de">
-  <title>Die Nordreportage: Hofgeschichten</title>
-  <desc>Bestes Sommerwetter in Schleswig-Holstein: Auf Hof Schmidt in Sarnekow machen sich Lisa und Marco Ladewig auf, um Strohballen auf den Hof zu holen. Je mehr helfende Hände dabei im Einsatz sind, desto größer ist die Chance, alles trocken einlagern zu können. Deshalb ist auch noch ein Freund der Familie mit seinem Trecker dabei. Karsten Dudziak und Elias Reich wollen auf dem Hof in Sophienhof bei Neustrelitz den zweiten Zuchtbullen auf die Weide bringen. Allerdings steht dort schon ein Bulle bei der Herde. Die beiden müssen schauen, wie die Tiere sich vertragen.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/images/urn:ard:image:5d11e0e6cf8cf249?w=640&amp;ch=a2acc8ca9863cb7c" />
  </programme>
  <programme start="20261214051000 +0100" stop="20261214055500 +0100" channel="RadioBremenTV.de">
   <title>DAS! Rote Sofa</title>
@@ -21361,12 +21253,6 @@ Im Gespräch mit Inka Schneider blickt Anja Reschke auf die aktuellen Themen in 
 Jeden Abend pünktlich 18:45 Uhr nimmt ein prominenter Gast bei uns Platz - dazu informiert "DAS! Rote Sofa" täglich, was im Norden Gesprächsthema ist.</desc>
   <icon src="https://programm-api.ard.de/images/external/images.ndr.de/xy3rUbXq7AivKcAUk9Bbng_das-rote-sofa-102.webp?width=1920&amp;w=640" />
  </programme>
- <programme start="20261214045000 +0100" stop="20261214052000 +0100" channel="SRFernsehen.de">
-  <title>Treffpunkt</title>
-  <sub-title>Von Julbord bis Christmas Pudding: Weihnachtliche Spezialitäten aus Europa</sub-title>
-  <desc>Eine kulinarische Weihnachtsreise für Genießer: Wir begegnen Menschen, die die Weihnachtsbräuche ihrer Heimat lebendig halten. Käsefondue oder Raclette aus der Schweiz sind bekannt. Aber ein schwedisches Julbord mit Fisch, Weihnachtsschinken und Köttbullar kennt man hierzulande kaum. Auch Christmas Pudding und Christmas Crackers aus Großbritannien sind Gerichte, die man nur selten bei uns findet. Im Elsass gibt es als Vorspeise Foie Gras. Die Ukraine leistet sich ähnlich wie Polen in der Vorweihnachtszeit sage und schreibe zwölf Fastenspeisen, die an die zwölf Apostel erinnern - darunter Varenyky (Teigtaschen) und Borschtsch (Eintopf mit roter Bete). Der Treffpunkt zeigt, wo man solche internationalen Weihnachts-Spezialitäten auch bei uns probieren kann: zum Beispiel im Little Britain Inn im Westerwald, im Restaurant Töpfle in Stuttgart, auf der Insel Mainau im Bodensee oder in der Berghütte Lauterbad im Schwarzwald.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:91d3454a1764e8f8/16x9?imwidth=1920&amp;ch=41965174f24c88c7&amp;w=640" />
- </programme>
  <programme start="20261214052000 +0100" stop="20261214053000 +0100" channel="SRFernsehen.de">
   <title>Wintersonne über dem Schwarzwald</title>
   <desc>Impressionen von einem sonnigen Wintertag in der tiefverschneiten Feldberg-Region des Hochschwarzwalds. Ein junges Paar bricht am Münsterplatz in Freiburg auf, um einen Skiausflug zu unternehmen und trifft dabei auf Schulkinder, die auf Skiern zur Storenschule fahren und auf Bergbauern, die das Leben auf einem Schwarzwaldhof im Winter zeigen. Schwarz-weiß-Film aus dem Jahr 1947, mit schönen Landschaftsaufnahmen, der seinen Reiz aus der zeitlichen Distanz bezieht.
@@ -22409,7 +22295,7 @@ Der Dokumentarfilm begleitet Schwangere und das engagierte Personal des Krankenh
  <programme start="20261218010000 +0100" stop="20261218012500 +0100" channel="SRFernsehen.de">
   <title>Report Mainz</title>
   <sub-title>Moderation: Nadia Kailouli</sub-title>
-  <desc>Geplante Themen:
+  <desc>Themen:
 * Neue Dimension bei Cyberangriffen – Kommunen akut gefährdet
 * Aktuelle Lage - Sachsen-Anhalt nach der Ministerpräsidenten-Wahl
 * Undercover Beauty-OPs – das gefährliche Geschäft mit der Schönheit
@@ -22456,12 +22342,6 @@ Das Nachmittagsbuffet des SWR Fernsehens bietet Wissenswertes aller Sparten. Mit
   <title>SWR Aktuell Rheinland-Pfalz</title>
   <desc>SWR Aktuell informiert über die aktuelle Nachrichtenlage.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNg==/681a336f7c15fa6d77cb2250_1746547572970.jpg?w=640" />
- </programme>
- <programme start="20261214045000 +0100" stop="20261214052000 +0100" channel="SWRBadenWuerttemberg.de">
-  <title>Treffpunkt</title>
-  <sub-title>Von Julbord bis Christmas Pudding: Weihnachtliche Spezialitäten aus Europa</sub-title>
-  <desc>Eine kulinarische Weihnachtsreise für Genießer: Wir begegnen Menschen, die die Weihnachtsbräuche ihrer Heimat lebendig halten. Käsefondue oder Raclette aus der Schweiz sind bekannt. Aber ein schwedisches Julbord mit Fisch, Weihnachtsschinken und Köttbullar kennt man hierzulande kaum. Auch Christmas Pudding und Christmas Crackers aus Großbritannien sind Gerichte, die man nur selten bei uns findet. Im Elsass gibt es als Vorspeise Foie Gras. Die Ukraine leistet sich ähnlich wie Polen in der Vorweihnachtszeit sage und schreibe zwölf Fastenspeisen, die an die zwölf Apostel erinnern - darunter Varenyky (Teigtaschen) und Borschtsch (Eintopf mit roter Bete). Der Treffpunkt zeigt, wo man solche internationalen Weihnachts-Spezialitäten auch bei uns probieren kann: zum Beispiel im Little Britain Inn im Westerwald, im Restaurant Töpfle in Stuttgart, auf der Insel Mainau im Bodensee oder in der Berghütte Lauterbad im Schwarzwald.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:91d3454a1764e8f8/16x9?imwidth=1920&amp;ch=41965174f24c88c7&amp;w=640" />
  </programme>
  <programme start="20261214052000 +0100" stop="20261214053000 +0100" channel="SWRBadenWuerttemberg.de">
   <title>Wintersonne über dem Schwarzwald</title>
@@ -23418,7 +23298,7 @@ Der Dokumentarfilm begleitet Schwangere und das engagierte Personal des Krankenh
  <programme start="20261218010000 +0100" stop="20261218012500 +0100" channel="SWRBadenWuerttemberg.de">
   <title>Report Mainz</title>
   <sub-title>Moderation: Nadia Kailouli</sub-title>
-  <desc>Geplante Themen:
+  <desc>Themen:
 * Neue Dimension bei Cyberangriffen – Kommunen akut gefährdet
 * Aktuelle Lage - Sachsen-Anhalt nach der Ministerpräsidenten-Wahl
 * Undercover Beauty-OPs – das gefährliche Geschäft mit der Schönheit
@@ -23465,12 +23345,6 @@ Das Nachmittagsbuffet des SWR Fernsehens bietet Wissenswertes aller Sparten. Mit
   <title>SWR Aktuell Rheinland-Pfalz</title>
   <desc>SWR Aktuell informiert über die aktuelle Nachrichtenlage.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNg==/681a336f7c15fa6d77cb2250_1746547572970.jpg?w=640" />
- </programme>
- <programme start="20261214045000 +0100" stop="20261214052000 +0100" channel="SWRRheinlandPfalz.de">
-  <title>Treffpunkt</title>
-  <sub-title>Von Julbord bis Christmas Pudding: Weihnachtliche Spezialitäten aus Europa</sub-title>
-  <desc>Eine kulinarische Weihnachtsreise für Genießer: Wir begegnen Menschen, die die Weihnachtsbräuche ihrer Heimat lebendig halten. Käsefondue oder Raclette aus der Schweiz sind bekannt. Aber ein schwedisches Julbord mit Fisch, Weihnachtsschinken und Köttbullar kennt man hierzulande kaum. Auch Christmas Pudding und Christmas Crackers aus Großbritannien sind Gerichte, die man nur selten bei uns findet. Im Elsass gibt es als Vorspeise Foie Gras. Die Ukraine leistet sich ähnlich wie Polen in der Vorweihnachtszeit sage und schreibe zwölf Fastenspeisen, die an die zwölf Apostel erinnern - darunter Varenyky (Teigtaschen) und Borschtsch (Eintopf mit roter Bete). Der Treffpunkt zeigt, wo man solche internationalen Weihnachts-Spezialitäten auch bei uns probieren kann: zum Beispiel im Little Britain Inn im Westerwald, im Restaurant Töpfle in Stuttgart, auf der Insel Mainau im Bodensee oder in der Berghütte Lauterbad im Schwarzwald.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:91d3454a1764e8f8/16x9?imwidth=1920&amp;ch=41965174f24c88c7&amp;w=640" />
  </programme>
  <programme start="20261214052000 +0100" stop="20261214053000 +0100" channel="SWRRheinlandPfalz.de">
   <title>Wintersonne über dem Schwarzwald</title>
@@ -24427,7 +24301,7 @@ Der Dokumentarfilm begleitet Schwangere und das engagierte Personal des Krankenh
  <programme start="20261218010000 +0100" stop="20261218012500 +0100" channel="SWRRheinlandPfalz.de">
   <title>Report Mainz</title>
   <sub-title>Moderation: Nadia Kailouli</sub-title>
-  <desc>Geplante Themen:
+  <desc>Themen:
 * Neue Dimension bei Cyberangriffen – Kommunen akut gefährdet
 * Aktuelle Lage - Sachsen-Anhalt nach der Ministerpräsidenten-Wahl
 * Undercover Beauty-OPs – das gefährliche Geschäft mit der Schönheit
@@ -24721,8 +24595,8 @@ Präsentiert wird "Hier und heute" in wöchentlichem Wechsel von Miriam Lange, S
  </programme>
  <programme start="20261216221500 +0100" stop="20261216230000 +0100" channel="WDR.de">
   <title>Die schönsten Weihnachtsmärkte - Lichterglanz und Budenzauber</title>
-  <desc>Wenn der Duft von gebrannten Mandeln und Glühwein in der Luft liegt und Lichterketten die Dunkelheit erleuchten, hat die wohl gemütlichste Zeit des Jahres begonnen: die Weihnachtsmarkt-Saison. Von der Nordsee bis an den Bodensee verwandeln sich Marktplätze, Straßen und Burgen in heimelige Begegnungsstätten voller Adventzauber und Leckereien. Hier treffen liebevolle Handwerkskunst auf lebendige Bräuche und überall liegt eine besondere Magie in der Luft, die die Vorfreude auf Weihnachten so schön macht. Jede Region hat ihre speziellen Traditionen und Schlemmereien. In Nürnberg heißt das Christkind die Besuchenden willkommen und in Rothenburg ob der Tauber spricht das "Reiterle zu Pferde" ein Grußwort. In Dresden auf dem Striezelmarkt bekommt der Stollen seinen großen Auftritt und in der Ravennaschlucht werden Schwarzwälder Spezialitäten feilgeboten. So unterschiedlich die Orte auch sind: Überall begegnen sich Menschen, um gemeinsam durch die Adventszeit zu gehen. </desc>
-  <icon src="https://programm-api.ard.de/images/MjAyNi0xMS0xMg==/6af50909eeeb5d0cf117efa1_1794443530250.jpg?w=640" />
+  <desc>Wenn der Duft von gebrannten Mandeln und Glühwein in der Luft liegt und Lichterketten die Dunkelheit zum Leuchten bringen, hat die wohl gemütlichste Zeit des Jahres begonnen: die Weihnachtsmarkt-Saison. Von der Nordsee bis an den Bodensee verwandeln sich Marktplätze, Straßen und Burgen in heimelige Begegnungsstätten voller Adventszauber und saisonalen Leckereien. Überall liegt diese ganz besondere Magie in der Luft, die die Vorfreude auf Weihnachten so schön macht.</desc>
+  <icon src="https://api.ardmediathek.de/image-service/images/urn:ard:image:5a486fed0e94a37a?w=640&amp;ch=143ab89662375450" />
  </programme>
  <programme start="20261216230000 +0100" stop="20261217004000 +0100" channel="WDR.de">
   <title>Der gezähmte Widerspenstige</title>
@@ -25044,19 +24918,6 @@ Der virtuose Gitarrist und ausdrucksstarke Sänger Torsten Goods verbindet techn
   <title>Lokalzeit aus Dortmund</title>
   <desc>Die Lokalzeit-Studios versorgen Sie mit Nachrichten und Berichten aus Ihrer Nähe und informieren Sie über alles, was Sie wissen wollen.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyMy0wOS0yMg==/650d42c3d3d5140008460077_1695367875288.jpg?w=640" />
- </programme>
- <programme start="20261214040500 +0100" stop="20261214045500 +0100" channel="rbbBerlin.de">
-  <title>Surface - Das versunkene Dorf (6/6)</title>
-  <sub-title> Deutschland/Frankreich 2025</sub-title>
-  <desc>Fernsehserie Frankreich/Deutschland 2025
-
-Eine Totgeglaubte taucht plötzlich wieder auf! Noémie (Laura Smet) bleibt aber nur wenig Zeit, das Rätsel vor ihrer Abberufung von Avalone zu lösen. Erneut schickt sie den Taucher Hugo (Tomer Sisley) auf den Boden des Sees, der etwas findet, das den Schlüssel zu dem Fall bilden könnte. Immer tiefer dringt die Pariser Ermittlerin in die Ereignisse der Vergangenheit ein. Doch erst als sie durch ein Geständnis erkennt, wer bislang unbemerkt im Zentrum des Falles steht, kommt sie einer Tragödie auf die Spur.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:5ef9a3b0b7de34fb/16x9?imwidth=1920&amp;ch=d7ea769f8379846a&amp;w=640" />
- </programme>
- <programme start="20261214045500 +0100" stop="20261214051500 +0100" channel="rbbBerlin.de">
-  <title>Berlin erwacht - Winter</title>
-  <desc>Stimmungsvolle Szenen aus dem winterlichen Berlin bis hin zum Morgengrauen.</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyMS0xMS0xNw==/6194b2d56dff7b000886a3a2_1637138072652.jpg?w=640" />
  </programme>
  <programme start="20261214051500 +0100" stop="20261214053000 +0100" channel="rbbBerlin.de">
   <title>Guck mal Retro - Netz und Reuse</title>
@@ -26058,19 +25919,6 @@ Mit 22 Jahren erhält John W. Müller die Diagnose Knochenkrebs. 14 Chemotherapi
   <desc>Nikolassee im Berliner Südwesten gehört zum Bezirk Steglitz-Zehlendorf. Der Grunewald grenzt an den Ortsteil mit seinen ruhigen Straßen und vielen Villen. Der Nikolassee und die Insel Schwanenwerder laden zum Spazieren ein. Zu Nikolassee gehören auch das Strandbad Wannsee, das Museumsdorf Düppel und die ehemalige Raststätte Dreilinden.</desc>
   <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:c8e858fb0cffb483/16x9?imwidth=1920&amp;ch=7ed79501c69350e2&amp;w=640" />
  </programme>
- <programme start="20261214040500 +0100" stop="20261214045500 +0100" channel="rbbBrandenburg.de">
-  <title>Surface - Das versunkene Dorf (6/6)</title>
-  <sub-title> Deutschland/Frankreich 2025</sub-title>
-  <desc>Fernsehserie Frankreich/Deutschland 2025
-
-Eine Totgeglaubte taucht plötzlich wieder auf! Noémie (Laura Smet) bleibt aber nur wenig Zeit, das Rätsel vor ihrer Abberufung von Avalone zu lösen. Erneut schickt sie den Taucher Hugo (Tomer Sisley) auf den Boden des Sees, der etwas findet, das den Schlüssel zu dem Fall bilden könnte. Immer tiefer dringt die Pariser Ermittlerin in die Ereignisse der Vergangenheit ein. Doch erst als sie durch ein Geständnis erkennt, wer bislang unbemerkt im Zentrum des Falles steht, kommt sie einer Tragödie auf die Spur.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:5ef9a3b0b7de34fb/16x9?imwidth=1920&amp;ch=d7ea769f8379846a&amp;w=640" />
- </programme>
- <programme start="20261214045500 +0100" stop="20261214051500 +0100" channel="rbbBrandenburg.de">
-  <title>Berlin erwacht - Winter</title>
-  <desc>Stimmungsvolle Szenen aus dem winterlichen Berlin bis hin zum Morgengrauen.</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyMS0xMS0xNw==/6194b2d56dff7b000886a3a2_1637138072652.jpg?w=640" />
- </programme>
  <programme start="20261214051500 +0100" stop="20261214053000 +0100" channel="rbbBrandenburg.de">
   <title>Guck mal Retro - Netz und Reuse</title>
   <desc>Ein altes ehrliches Handwerk ist die Fischerei. Doch die Anzahl der Fischermeister ist überschaubar, nur noch wenige stellen im Jahr 1962 ihre Netze an Havel und Spree. Wie seit hunderten von Jahren bringen sie ihre zappelnde Ernte ein. Von außen betrachtet eine einzige Idylle, für die Fischer ein Knochenjob.
@@ -27071,17 +26919,6 @@ Mit 22 Jahren erhält John W. Müller die Diagnose Knochenkrebs. 14 Chemotherapi
   <desc>Nikolassee im Berliner Südwesten gehört zum Bezirk Steglitz-Zehlendorf. Der Grunewald grenzt an den Ortsteil mit seinen ruhigen Straßen und vielen Villen. Der Nikolassee und die Insel Schwanenwerder laden zum Spazieren ein. Zu Nikolassee gehören auch das Strandbad Wannsee, das Museumsdorf Düppel und die ehemalige Raststätte Dreilinden.</desc>
   <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:c8e858fb0cffb483/16x9?imwidth=1920&amp;ch=7ed79501c69350e2&amp;w=640" />
  </programme>
- <programme start="20261214043000 +0100" stop="20261214050000 +0100" channel="tagesschau24.de">
-  <title>buten un binnen mit sportblitz</title>
-  <sub-title>Moderation: Kirsten Rademacher</sub-title>
-  <desc>Viele Menschen arbeiten in Bremen, wohnen aber im Umland. So etwa in Kirchlinteln bei Verden. Bisher vom Bahnnetz abgeschnitten, hält dort ab sofort wieder der Zug. Bremen gilt bei Kulturstaatsminister Weimer als Favorit für den nationalen Gedenkort zum Kolonialismus. Im Kulturausschuss gibt es daran jedoch Kritik. Ex-Werderanerin Larissa Mühlhaus entscheidet das Duell auf Platz 11. Frankfurt gewinnt 2:1 in Bremen. Werder kassiert die erste Heimniederlage der Saison. </desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:f0241efabfbaf520/16x9?imwidth=1920&amp;ch=41c43d13ca30b2cd&amp;w=640" />
- </programme>
- <programme start="20261214050000 +0100" stop="20261214050200 +0100" channel="tagesschau24.de">
-  <title>Tagesschau</title>
-  <desc>Die Nachrichten der ARD</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyMy0wOS0xMQ==/64ff4990359aef000973c01b_1719487229127.jpg?w=640" />
- </programme>
  <programme start="20261214050200 +0100" stop="20261214053000 +0100" channel="tagesschau24.de">
   <title>hessenschau</title>
   <sub-title>Moderation: Kristin Gesang</sub-title>
@@ -27501,7 +27338,7 @@ Fragen ohne vorzuführen, nachhaken ohne zu verletzen - Talk auf Augenhöhe - so
  <programme start="20261216000500 +0100" stop="20261216003500 +0100" channel="tagesschau24.de">
   <title>Report Mainz</title>
   <sub-title>Moderation: Nadia Kailouli</sub-title>
-  <desc>Geplante Themen:
+  <desc>Themen:
 * Neue Dimension bei Cyberangriffen – Kommunen akut gefährdet
 * Aktuelle Lage - Sachsen-Anhalt nach der Ministerpräsidenten-Wahl
 * Undercover Beauty-OPs – das gefährliche Geschäft mit der Schönheit
@@ -27719,7 +27556,7 @@ Die Tagesschau-Ausgaben zur vollen Stunde werden teilweise mit Videotext-Unterti
  <programme start="20261216214700 +0100" stop="20261216221500 +0100" channel="tagesschau24.de">
   <title>Report Mainz</title>
   <sub-title>Moderation: Nadia Kailouli</sub-title>
-  <desc>Geplante Themen:
+  <desc>Themen:
 * Neue Dimension bei Cyberangriffen – Kommunen akut gefährdet
 * Aktuelle Lage - Sachsen-Anhalt nach der Ministerpräsidenten-Wahl
 * Undercover Beauty-OPs – das gefährliche Geschäft mit der Schönheit
