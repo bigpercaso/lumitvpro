@@ -1,5 +1,5 @@
 name: TV-Programm freie Sender
-# Schreibt frei/epg.xml neu (tools/frei_epg.py) – nur aus offenen Programmdaten der Sender (ARD, DW).
+# Schreibt frei/epg.xml neu (tools/frei_epg.py) – nur aus offenen Programmdaten der Sender (ARD, RTVE, DW).
 # Alle 4 Stunden, weil DW nur die nächsten ~12 Stunden liefert. Ändert nur frei/epg.xml.
 on:
   schedule:

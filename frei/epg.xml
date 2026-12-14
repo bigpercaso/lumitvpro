@@ -1,5 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="Lumi TV Pro – freie Sender" source-info-name="Programmdaten der Sender (ARD, DW)">
+<tv generator-info-name="Lumi TV Pro – freie Sender" source-info-name="Programmdaten der Sender (ARD, RTVE, DW)">
+ <channel id="24Horas.es">
+  <display-name>24 Horas</display-name>
+ </channel>
+ <channel id="24HorasCatalunya.es">
+  <display-name>24 Horas Catalunya</display-name>
+ </channel>
  <channel id="3sat.de">
   <display-name>3sat</display-name>
  </channel>
@@ -15,6 +21,9 @@
  <channel id="BRFernsehenSued.de">
   <display-name>BR Fernsehen Süd</display-name>
  </channel>
+ <channel id="Clan.es">
+  <display-name>Clan</display-name>
+ </channel>
  <channel id="DWEnglish.de">
   <display-name>DW English</display-name>
  </channel>
@@ -26,6 +35,12 @@
  </channel>
  <channel id="KiKA.de">
   <display-name>KiKA</display-name>
+ </channel>
+ <channel id="La1.es">
+  <display-name>La 1</display-name>
+ </channel>
+ <channel id="La2.es">
+  <display-name>La 2</display-name>
  </channel>
  <channel id="MDRSachsen.de">
   <display-name>MDR Fernsehen</display-name>
@@ -60,6 +75,9 @@
  <channel id="SWRRheinlandPfalz.de">
   <display-name>SWR RP</display-name>
  </channel>
+ <channel id="Teledeporte.es">
+  <display-name>Teledeporte</display-name>
+ </channel>
  <channel id="WDR.de">
   <display-name>WDR Fernsehen</display-name>
  </channel>
@@ -72,6 +90,578 @@
  <channel id="tagesschau24.de">
   <display-name>tagesschau24</display-name>
  </channel>
+ <programme start="20261214050000 +0100" stop="20261214053000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261214053000 +0100" stop="20261214060000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261214060000 +0100" stop="20261214075000 +0100" channel="24Horas.es">
+  <title>Telediario matinal</title>
+ </programme>
+ <programme start="20261214075000 +0100" stop="20261214103500 +0100" channel="24Horas.es">
+  <title>La hora de la 1</title>
+ </programme>
+ <programme start="20261214103500 +0100" stop="20261214110000 +0100" channel="24Horas.es">
+  <title>Diario 24</title>
+ </programme>
+ <programme start="20261214110000 +0100" stop="20261214140000 +0100" channel="24Horas.es">
+  <title>Diario 24</title>
+ </programme>
+ <programme start="20261214140000 +0100" stop="20261214145500 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214145500 +0100" stop="20261214153200 +0100" channel="24Horas.es">
+  <title>Telediario 1</title>
+ </programme>
+ <programme start="20261214153200 +0100" stop="20261214153800 +0100" channel="24Horas.es">
+  <title>Teledeporte 1</title>
+  <sub-title>Deportes 1</sub-title>
+ </programme>
+ <programme start="20261214153800 +0100" stop="20261214154100 +0100" channel="24Horas.es">
+  <title>El tiempo</title>
+ </programme>
+ <programme start="20261214154100 +0100" stop="20261214160000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214160000 +0100" stop="20261214163000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214163000 +0100" stop="20261214170000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214170000 +0100" stop="20261214200000 +0100" channel="24Horas.es">
+  <title>La tarde en 24h</title>
+ </programme>
+ <programme start="20261214200000 +0100" stop="20261214202700 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214202700 +0100" stop="20261214205800 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214205800 +0100" stop="20261214215000 +0100" channel="24Horas.es">
+  <title>Telediario 2</title>
+ </programme>
+ <programme start="20261214215000 +0100" stop="20261214215500 +0100" channel="24Horas.es">
+  <title>Teledeporte 2</title>
+  <sub-title>Deportes 2</sub-title>
+ </programme>
+ <programme start="20261214215500 +0100" stop="20261215003000 +0100" channel="24Horas.es">
+  <title>La noche en 24h</title>
+ </programme>
+ <programme start="20261215003000 +0100" stop="20261215010000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215010000 +0100" stop="20261215013000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215013000 +0100" stop="20261215020000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215020000 +0100" stop="20261215023000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215023000 +0100" stop="20261215030000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215030000 +0100" stop="20261215033000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215033000 +0100" stop="20261215040000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215040000 +0100" stop="20261215043000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215043000 +0100" stop="20261215050000 +0100" channel="24Horas.es">
+  <title>La hora cultural</title>
+ </programme>
+ <programme start="20261215050000 +0100" stop="20261215053000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215053000 +0100" stop="20261215060000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215060000 +0100" stop="20261215075000 +0100" channel="24Horas.es">
+  <title>Telediario matinal</title>
+ </programme>
+ <programme start="20261215075000 +0100" stop="20261215103500 +0100" channel="24Horas.es">
+  <title>La hora de la 1</title>
+ </programme>
+ <programme start="20261215103500 +0100" stop="20261215110000 +0100" channel="24Horas.es">
+  <title>Diario 24</title>
+ </programme>
+ <programme start="20261215110000 +0100" stop="20261215140000 +0100" channel="24Horas.es">
+  <title>Diario 24</title>
+ </programme>
+ <programme start="20261215140000 +0100" stop="20261215145500 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215145500 +0100" stop="20261215153200 +0100" channel="24Horas.es">
+  <title>Telediario 1</title>
+ </programme>
+ <programme start="20261215153200 +0100" stop="20261215153800 +0100" channel="24Horas.es">
+  <title>Teledeporte 1</title>
+  <sub-title>Deportes 1</sub-title>
+ </programme>
+ <programme start="20261215153800 +0100" stop="20261215154100 +0100" channel="24Horas.es">
+  <title>El tiempo</title>
+ </programme>
+ <programme start="20261215154100 +0100" stop="20261215160000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215160000 +0100" stop="20261215163000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215163000 +0100" stop="20261215170000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215170000 +0100" stop="20261215200000 +0100" channel="24Horas.es">
+  <title>La tarde en 24h</title>
+ </programme>
+ <programme start="20261215200000 +0100" stop="20261215202700 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215202700 +0100" stop="20261215205800 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215205800 +0100" stop="20261215215000 +0100" channel="24Horas.es">
+  <title>Telediario 2</title>
+ </programme>
+ <programme start="20261215215000 +0100" stop="20261215215500 +0100" channel="24Horas.es">
+  <title>Teledeporte 2</title>
+  <sub-title>Deportes 2</sub-title>
+ </programme>
+ <programme start="20261215215500 +0100" stop="20261216003000 +0100" channel="24Horas.es">
+  <title>La noche en 24h</title>
+ </programme>
+ <programme start="20261216003000 +0100" stop="20261216010000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216010000 +0100" stop="20261216013000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216013000 +0100" stop="20261216020000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216020000 +0100" stop="20261216023000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216023000 +0100" stop="20261216030000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216030000 +0100" stop="20261216033000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216033000 +0100" stop="20261216040000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216040000 +0100" stop="20261216043000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216043000 +0100" stop="20261216050000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216050000 +0100" stop="20261216053000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216053000 +0100" stop="20261216060000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216060000 +0100" stop="20261216075000 +0100" channel="24Horas.es">
+  <title>Telediario matinal</title>
+ </programme>
+ <programme start="20261216075000 +0100" stop="20261216103500 +0100" channel="24Horas.es">
+  <title>La hora de la 1</title>
+ </programme>
+ <programme start="20261216103500 +0100" stop="20261216110000 +0100" channel="24Horas.es">
+  <title>Diario 24</title>
+ </programme>
+ <programme start="20261216110000 +0100" stop="20261216140000 +0100" channel="24Horas.es">
+  <title>Diario 24</title>
+ </programme>
+ <programme start="20261216140000 +0100" stop="20261216145500 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216145500 +0100" stop="20261216153200 +0100" channel="24Horas.es">
+  <title>Telediario 1</title>
+ </programme>
+ <programme start="20261216153200 +0100" stop="20261216153800 +0100" channel="24Horas.es">
+  <title>Teledeporte 1</title>
+  <sub-title>Deportes 1</sub-title>
+ </programme>
+ <programme start="20261216153800 +0100" stop="20261216154100 +0100" channel="24Horas.es">
+  <title>El tiempo</title>
+ </programme>
+ <programme start="20261216154100 +0100" stop="20261216160000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216160000 +0100" stop="20261216163000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216163000 +0100" stop="20261216170000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216170000 +0100" stop="20261216200000 +0100" channel="24Horas.es">
+  <title>La tarde en 24h</title>
+ </programme>
+ <programme start="20261216200000 +0100" stop="20261216202700 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216202700 +0100" stop="20261216205800 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216205800 +0100" stop="20261216215000 +0100" channel="24Horas.es">
+  <title>Telediario 2</title>
+ </programme>
+ <programme start="20261216215000 +0100" stop="20261216215500 +0100" channel="24Horas.es">
+  <title>Teledeporte 2</title>
+  <sub-title>Deportes 2</sub-title>
+ </programme>
+ <programme start="20261216215500 +0100" stop="20261217003000 +0100" channel="24Horas.es">
+  <title>La noche en 24h</title>
+ </programme>
+ <programme start="20261217003000 +0100" stop="20261217010000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261217010000 +0100" stop="20261217013000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261217013000 +0100" stop="20261217020000 +0100" channel="24Horas.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261217020000 +0100" stop="20261217023000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261217023000 +0100" stop="20261217030000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261217030000 +0100" stop="20261217033000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261217033000 +0100" stop="20261217040000 +0100" channel="24Horas.es">
+  <title>Metropolis</title>
+  <sub-title>Carta blanca a miguel álvarez-fernández</sub-title>
+ </programme>
+ <programme start="20261217040000 +0100" stop="20261217043000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261217043000 +0100" stop="20261217050000 +0100" channel="24Horas.es">
+  <title>Conversatorios en casa de américa</title>
+ </programme>
+ <programme start="20261217050000 +0100" stop="20261217053000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261217053000 +0100" stop="20261217063000 +0100" channel="24Horas.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261214050000 +0100" stop="20261214053000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261214053000 +0100" stop="20261214060000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261214060000 +0100" stop="20261214075000 +0100" channel="24HorasCatalunya.es">
+  <title>Telediario matinal</title>
+ </programme>
+ <programme start="20261214075000 +0100" stop="20261214103500 +0100" channel="24HorasCatalunya.es">
+  <title>La hora de la 1</title>
+ </programme>
+ <programme start="20261214103500 +0100" stop="20261214110000 +0100" channel="24HorasCatalunya.es">
+  <title>Diario 24</title>
+ </programme>
+ <programme start="20261214110000 +0100" stop="20261214135500 +0100" channel="24HorasCatalunya.es">
+  <title>Diario 24</title>
+ </programme>
+ <programme start="20261214135500 +0100" stop="20261214142000 +0100" channel="24HorasCatalunya.es">
+  <title>Informativo sobremesa catalunya</title>
+ </programme>
+ <programme start="20261214142000 +0100" stop="20261214145500 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214145500 +0100" stop="20261214153200 +0100" channel="24HorasCatalunya.es">
+  <title>Telediario 1</title>
+ </programme>
+ <programme start="20261214153200 +0100" stop="20261214153800 +0100" channel="24HorasCatalunya.es">
+  <title>Teledeporte 1</title>
+  <sub-title>Deportes 1</sub-title>
+ </programme>
+ <programme start="20261214153800 +0100" stop="20261214153900 +0100" channel="24HorasCatalunya.es">
+  <title>El tiempo</title>
+ </programme>
+ <programme start="20261214153900 +0100" stop="20261214154900 +0100" channel="24HorasCatalunya.es">
+  <title>Informativo cataluña sobremesa resumen</title>
+ </programme>
+ <programme start="20261214154900 +0100" stop="20261214160000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214160000 +0100" stop="20261214163000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214163000 +0100" stop="20261214170000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214170000 +0100" stop="20261214200000 +0100" channel="24HorasCatalunya.es">
+  <title>La tarde en 24h</title>
+ </programme>
+ <programme start="20261214200000 +0100" stop="20261214202700 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214202700 +0100" stop="20261214203000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214203000 +0100" stop="20261214205000 +0100" channel="24HorasCatalunya.es">
+  <title>El vespre</title>
+ </programme>
+ <programme start="20261214205000 +0100" stop="20261214205800 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214205800 +0100" stop="20261214215000 +0100" channel="24HorasCatalunya.es">
+  <title>Telediario 2</title>
+ </programme>
+ <programme start="20261214215000 +0100" stop="20261214215500 +0100" channel="24HorasCatalunya.es">
+  <title>Teledeporte 2</title>
+  <sub-title>Deportes 2</sub-title>
+ </programme>
+ <programme start="20261214215500 +0100" stop="20261215003000 +0100" channel="24HorasCatalunya.es">
+  <title>La noche en 24h</title>
+ </programme>
+ <programme start="20261215003000 +0100" stop="20261215010000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215010000 +0100" stop="20261215013000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215013000 +0100" stop="20261215020000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215020000 +0100" stop="20261215023000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215023000 +0100" stop="20261215030000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215030000 +0100" stop="20261215033000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215033000 +0100" stop="20261215040000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215040000 +0100" stop="20261215043000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215043000 +0100" stop="20261215050000 +0100" channel="24HorasCatalunya.es">
+  <title>La hora cultural</title>
+ </programme>
+ <programme start="20261215050000 +0100" stop="20261215053000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215053000 +0100" stop="20261215060000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261215060000 +0100" stop="20261215075000 +0100" channel="24HorasCatalunya.es">
+  <title>Telediario matinal</title>
+ </programme>
+ <programme start="20261215075000 +0100" stop="20261215103500 +0100" channel="24HorasCatalunya.es">
+  <title>La hora de la 1</title>
+ </programme>
+ <programme start="20261215103500 +0100" stop="20261215110000 +0100" channel="24HorasCatalunya.es">
+  <title>Diario 24</title>
+ </programme>
+ <programme start="20261215110000 +0100" stop="20261215135500 +0100" channel="24HorasCatalunya.es">
+  <title>Diario 24</title>
+ </programme>
+ <programme start="20261215135500 +0100" stop="20261215142000 +0100" channel="24HorasCatalunya.es">
+  <title>Informativo sobremesa catalunya</title>
+ </programme>
+ <programme start="20261215142000 +0100" stop="20261215145500 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215145500 +0100" stop="20261215153200 +0100" channel="24HorasCatalunya.es">
+  <title>Telediario 1</title>
+ </programme>
+ <programme start="20261215153200 +0100" stop="20261215153800 +0100" channel="24HorasCatalunya.es">
+  <title>Teledeporte 1</title>
+  <sub-title>Deportes 1</sub-title>
+ </programme>
+ <programme start="20261215153800 +0100" stop="20261215153900 +0100" channel="24HorasCatalunya.es">
+  <title>El tiempo</title>
+ </programme>
+ <programme start="20261215153900 +0100" stop="20261215154900 +0100" channel="24HorasCatalunya.es">
+  <title>Informativo cataluña sobremesa resumen</title>
+ </programme>
+ <programme start="20261215154900 +0100" stop="20261215160000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215160000 +0100" stop="20261215163000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215163000 +0100" stop="20261215170000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215170000 +0100" stop="20261215200000 +0100" channel="24HorasCatalunya.es">
+  <title>La tarde en 24h</title>
+ </programme>
+ <programme start="20261215200000 +0100" stop="20261215202700 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215202700 +0100" stop="20261215203000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215203000 +0100" stop="20261215205000 +0100" channel="24HorasCatalunya.es">
+  <title>El vespre</title>
+ </programme>
+ <programme start="20261215205000 +0100" stop="20261215205800 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215205800 +0100" stop="20261215215000 +0100" channel="24HorasCatalunya.es">
+  <title>Telediario 2</title>
+ </programme>
+ <programme start="20261215215000 +0100" stop="20261215215500 +0100" channel="24HorasCatalunya.es">
+  <title>Teledeporte 2</title>
+  <sub-title>Deportes 2</sub-title>
+ </programme>
+ <programme start="20261215215500 +0100" stop="20261216003000 +0100" channel="24HorasCatalunya.es">
+  <title>La noche en 24h</title>
+ </programme>
+ <programme start="20261216003000 +0100" stop="20261216010000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216010000 +0100" stop="20261216013000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216013000 +0100" stop="20261216020000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216020000 +0100" stop="20261216023000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216023000 +0100" stop="20261216030000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216030000 +0100" stop="20261216033000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216033000 +0100" stop="20261216040000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216040000 +0100" stop="20261216043000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216043000 +0100" stop="20261216050000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216050000 +0100" stop="20261216053000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216053000 +0100" stop="20261216060000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261216060000 +0100" stop="20261216075000 +0100" channel="24HorasCatalunya.es">
+  <title>Telediario matinal</title>
+ </programme>
+ <programme start="20261216075000 +0100" stop="20261216090000 +0100" channel="24HorasCatalunya.es">
+  <title>La hora de la 1</title>
+ </programme>
+ <programme start="20261216090000 +0100" stop="20261216100000 +0100" channel="24HorasCatalunya.es">
+  <title>Sesion de control al presidente de la generalitat</title>
+ </programme>
+ <programme start="20261216100000 +0100" stop="20261216103500 +0100" channel="24HorasCatalunya.es">
+  <title>La hora de la 1</title>
+ </programme>
+ <programme start="20261216103500 +0100" stop="20261216110000 +0100" channel="24HorasCatalunya.es">
+  <title>Diario 24</title>
+ </programme>
+ <programme start="20261216110000 +0100" stop="20261216135500 +0100" channel="24HorasCatalunya.es">
+  <title>Diario 24</title>
+ </programme>
+ <programme start="20261216135500 +0100" stop="20261216142000 +0100" channel="24HorasCatalunya.es">
+  <title>Informativo sobremesa catalunya</title>
+ </programme>
+ <programme start="20261216142000 +0100" stop="20261216145500 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216145500 +0100" stop="20261216153200 +0100" channel="24HorasCatalunya.es">
+  <title>Telediario 1</title>
+ </programme>
+ <programme start="20261216153200 +0100" stop="20261216153800 +0100" channel="24HorasCatalunya.es">
+  <title>Teledeporte 1</title>
+  <sub-title>Deportes 1</sub-title>
+ </programme>
+ <programme start="20261216153800 +0100" stop="20261216153900 +0100" channel="24HorasCatalunya.es">
+  <title>El tiempo</title>
+ </programme>
+ <programme start="20261216153900 +0100" stop="20261216154900 +0100" channel="24HorasCatalunya.es">
+  <title>Informativo cataluña sobremesa resumen</title>
+ </programme>
+ <programme start="20261216154900 +0100" stop="20261216160000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216160000 +0100" stop="20261216163000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216163000 +0100" stop="20261216170000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216170000 +0100" stop="20261216200000 +0100" channel="24HorasCatalunya.es">
+  <title>La tarde en 24h</title>
+ </programme>
+ <programme start="20261216200000 +0100" stop="20261216202700 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216202700 +0100" stop="20261216203000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216203000 +0100" stop="20261216205000 +0100" channel="24HorasCatalunya.es">
+  <title>El vespre</title>
+ </programme>
+ <programme start="20261216205000 +0100" stop="20261216205800 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216205800 +0100" stop="20261216215000 +0100" channel="24HorasCatalunya.es">
+  <title>Telediario 2</title>
+ </programme>
+ <programme start="20261216215000 +0100" stop="20261216215500 +0100" channel="24HorasCatalunya.es">
+  <title>Teledeporte 2</title>
+  <sub-title>Deportes 2</sub-title>
+ </programme>
+ <programme start="20261216215500 +0100" stop="20261217003000 +0100" channel="24HorasCatalunya.es">
+  <title>La noche en 24h</title>
+ </programme>
+ <programme start="20261217003000 +0100" stop="20261217010000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261217010000 +0100" stop="20261217013000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261217013000 +0100" stop="20261217020000 +0100" channel="24HorasCatalunya.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261217020000 +0100" stop="20261217023000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261217023000 +0100" stop="20261217030000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261217030000 +0100" stop="20261217033000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261217033000 +0100" stop="20261217040000 +0100" channel="24HorasCatalunya.es">
+  <title>Metropolis</title>
+  <sub-title>Carta blanca a miguel álvarez-fernández</sub-title>
+ </programme>
+ <programme start="20261217040000 +0100" stop="20261217043000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261217043000 +0100" stop="20261217050000 +0100" channel="24HorasCatalunya.es">
+  <title>Conversatorios en casa de américa</title>
+ </programme>
+ <programme start="20261217050000 +0100" stop="20261217053000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
+ <programme start="20261217053000 +0100" stop="20261217063000 +0100" channel="24HorasCatalunya.es">
+  <title>TD internacional 24 horas</title>
+ </programme>
  <programme start="20261214052000 +0100" stop="20261214062000 +0100" channel="3sat.de">
   <title>Die Schweizergarde - Das geheime Leben im Vatikan</title>
   <desc>Die Soldaten der Schweizergarde, die in ihren einzigartigen Uniformen sofort erkennbar sind, schwören persönlich, den Papst zu schützen. Offiziell gegründet wurde die Schweizergarde 1506.
@@ -7751,6 +8341,894 @@ Doch je länger Charlotte in der winterlichen Idylle Lapplands bleibt und je bes
   <desc>Aktuelle Berichte aus Bayern, Hintergründe zu brisanten Themen, Geschichten, die unter die Haut gehen - das ist die Abendschau.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNC0wOS0yNg==/66f50093b69e85c94310d5fc_1729248495567.jpg?w=640" />
  </programme>
+ <programme start="20261214043200 +0100" stop="20261214054200 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(159)la huelga nuestra de cada dia</sub-title>
+ </programme>
+ <programme start="20261214054200 +0100" stop="20261214054800 +0100" channel="Clan.es">
+  <title>Mya go</title>
+  <sub-title>Mya go juega a imaginar (066)</sub-title>
+ </programme>
+ <programme start="20261214054800 +0100" stop="20261214055400 +0100" channel="Clan.es">
+  <title>Mya go</title>
+  <sub-title>Mya go y las fresas (067)</sub-title>
+ </programme>
+ <programme start="20261214055400 +0100" stop="20261214060000 +0100" channel="Clan.es">
+  <title>Mya go</title>
+  <sub-title>Mya go y las profesiones (068)</sub-title>
+ </programme>
+ <programme start="20261214060000 +0100" stop="20261214062300 +0100" channel="Clan.es">
+  <title>Superkitties</title>
+  <sub-title>Los superkitties y la navidad ratona</sub-title>
+ </programme>
+ <programme start="20261214062300 +0100" stop="20261214064400 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Atascados - mama pajaro</sub-title>
+ </programme>
+ <programme start="20261214064400 +0100" stop="20261214070500 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>La niñera de cricket - bill piruetas</sub-title>
+ </programme>
+ <programme start="20261214070500 +0100" stop="20261214071200 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Dragon</sub-title>
+ </programme>
+ <programme start="20261214071200 +0100" stop="20261214071900 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Chicas del bosque</sub-title>
+ </programme>
+ <programme start="20261214071900 +0100" stop="20261214072600 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Papa robot</sub-title>
+ </programme>
+ <programme start="20261214072600 +0100" stop="20261214075000 +0100" channel="Clan.es">
+  <title>La casa de mickey mouse</title>
+  <sub-title>Donald cuida de un huevo</sub-title>
+ </programme>
+ <programme start="20261214075000 +0100" stop="20261214081300 +0100" channel="Clan.es">
+  <title>Spidey y su superequipo</title>
+  <sub-title>Spidey lo limpia todo - ¡ay no, los tomates!</sub-title>
+ </programme>
+ <programme start="20261214081300 +0100" stop="20261214083600 +0100" channel="Clan.es">
+  <title>La princesa sofia</title>
+  <sub-title>Dos princesas y un bebe</sub-title>
+ </programme>
+ <programme start="20261214083600 +0100" stop="20261214084300 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Los caballitos</sub-title>
+ </programme>
+ <programme start="20261214084300 +0100" stop="20261214085000 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Hotel</sub-title>
+ </programme>
+ <programme start="20261214085000 +0100" stop="20261214085500 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>Bicicletas</sub-title>
+ </programme>
+ <programme start="20261214085500 +0100" stop="20261214090000 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>Secretos</sub-title>
+ </programme>
+ <programme start="20261214090000 +0100" stop="20261214090500 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>Volando una cometa</sub-title>
+ </programme>
+ <programme start="20261214090500 +0100" stop="20261214091000 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>Instrumentos musicales</sub-title>
+ </programme>
+ <programme start="20261214091000 +0100" stop="20261214091500 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>Ranas y gusanos y mariposas</sub-title>
+ </programme>
+ <programme start="20261214091500 +0100" stop="20261214092000 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>Disfraces</sub-title>
+ </programme>
+ <programme start="20261214092000 +0100" stop="20261214092400 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>Zapatos nuevos</sub-title>
+ </programme>
+ <programme start="20261214092400 +0100" stop="20261214094600 +0100" channel="Clan.es">
+  <title>Vera y el reino del arcoiris</title>
+  <sub-title>El miniyeti</sub-title>
+ </programme>
+ <programme start="20261214094600 +0100" stop="20261214100800 +0100" channel="Clan.es">
+  <title>Vera y el reino del arcoiris</title>
+  <sub-title>Monte resoplon</sub-title>
+ </programme>
+ <programme start="20261214100800 +0100" stop="20261214101300 +0100" channel="Clan.es">
+  <title>Agus y lui, churros y crafts</title>
+  <sub-title>Agamógrafo</sub-title>
+ </programme>
+ <programme start="20261214101300 +0100" stop="20261214101800 +0100" channel="Clan.es">
+  <title>Agus y lui, churros y crafts</title>
+  <sub-title>Instrumentos con cuerdas</sub-title>
+ </programme>
+ <programme start="20261214101800 +0100" stop="20261214102300 +0100" channel="Clan.es">
+  <title>Agus y lui, churros y crafts</title>
+  <sub-title>Paracaídas</sub-title>
+ </programme>
+ <programme start="20261214102300 +0100" stop="20261214104500 +0100" channel="Clan.es">
+  <title>La casa de muñecas de gabby</title>
+  <sub-title>Los detectives de la casa de muñecas</sub-title>
+ </programme>
+ <programme start="20261214104500 +0100" stop="20261214110700 +0100" channel="Clan.es">
+  <title>La casa de muñecas de gabby</title>
+  <sub-title>La busqueda del puzle de yogato</sub-title>
+ </programme>
+ <programme start="20261214110700 +0100" stop="20261214112800 +0100" channel="Clan.es">
+  <title>Academia unicornio</title>
+  <sub-title>Legados</sub-title>
+ </programme>
+ <programme start="20261214112800 +0100" stop="20261214114900 +0100" channel="Clan.es">
+  <title>Academia unicornio</title>
+  <sub-title>Tension desbocada</sub-title>
+ </programme>
+ <programme start="20261214114900 +0100" stop="20261214120000 +0100" channel="Clan.es">
+  <title>Isadora moon</title>
+  <sub-title>Cuidando a los nietos</sub-title>
+ </programme>
+ <programme start="20261214120000 +0100" stop="20261214121100 +0100" channel="Clan.es">
+  <title>Isadora moon</title>
+  <sub-title>El misterio de la mansión moon</sub-title>
+ </programme>
+ <programme start="20261214121100 +0100" stop="20261214122200 +0100" channel="Clan.es">
+  <title>Isadora moon</title>
+  <sub-title>Fiesta de pijamas de sirenas</sub-title>
+ </programme>
+ <programme start="20261214122200 +0100" stop="20261214123300 +0100" channel="Clan.es">
+  <title>Isadora moon</title>
+  <sub-title>La travesía del dragón de nieve</sub-title>
+ </programme>
+ <programme start="20261214123300 +0100" stop="20261214125500 +0100" channel="Clan.es">
+  <title>Dragones, los nueve reinos</title>
+  <sub-title>Dr. catastrofe</sub-title>
+ </programme>
+ <programme start="20261214125500 +0100" stop="20261214131600 +0100" channel="Clan.es">
+  <title>Dragones, los nueve reinos</title>
+  <sub-title>Volar en familia</sub-title>
+ </programme>
+ <programme start="20261214131600 +0100" stop="20261214140000 +0100" channel="Clan.es">
+  <title>The black diamond race</title>
+  <sub-title>El talento de shashee</sub-title>
+ </programme>
+ <programme start="20261214140000 +0100" stop="20261214142200 +0100" channel="Clan.es">
+  <title>Los casagrande</title>
+  <sub-title>En la picota / el embolado</sub-title>
+ </programme>
+ <programme start="20261214142200 +0100" stop="20261214144300 +0100" channel="Clan.es">
+  <title>Los casagrande</title>
+  <sub-title>Lalo land / los descuidadores</sub-title>
+ </programme>
+ <programme start="20261214144300 +0100" stop="20261214150400 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>El dia del desfile - hazlo tu mismo</sub-title>
+ </programme>
+ <programme start="20261214150400 +0100" stop="20261214152500 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Las chicas gargola - escandalo en el supermercado</sub-title>
+ </programme>
+ <programme start="20261214152500 +0100" stop="20261214154500 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Barry cuda - dulce descanso</sub-title>
+ </programme>
+ <programme start="20261214154500 +0100" stop="20261214160700 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Diferencias insignes/infiel por docenas</sub-title>
+ </programme>
+ <programme start="20261214160700 +0100" stop="20261214162900 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>De armas tomar / la foto completa</sub-title>
+ </programme>
+ <programme start="20261214162900 +0100" stop="20261214163600 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>La garra</sub-title>
+ </programme>
+ <programme start="20261214163600 +0100" stop="20261214164300 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>El mercadillo</sub-title>
+ </programme>
+ <programme start="20261214164300 +0100" stop="20261214170600 +0100" channel="Clan.es">
+  <title>La casa de mickey mouse</title>
+  <sub-title>Goofy, el fabricante de casas</sub-title>
+ </programme>
+ <programme start="20261214170600 +0100" stop="20261214172900 +0100" channel="Clan.es">
+  <title>Spidey y su superequipo</title>
+  <sub-title>Energia limpia - doc ock y los rocktobots</sub-title>
+ </programme>
+ <programme start="20261214172900 +0100" stop="20261214173600 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>El arroyo</sub-title>
+ </programme>
+ <programme start="20261214173600 +0100" stop="20261214174300 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Hadas</sub-title>
+ </programme>
+ <programme start="20261214174300 +0100" stop="20261214175000 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Trabajo</sub-title>
+ </programme>
+ <programme start="20261214175000 +0100" stop="20261214175700 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Esparrago</sub-title>
+ </programme>
+ <programme start="20261214175700 +0100" stop="20261214180400 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Shaun</sub-title>
+ </programme>
+ <programme start="20261214180400 +0100" stop="20261214181100 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>A la cama</sub-title>
+ </programme>
+ <programme start="20261214181100 +0100" stop="20261214182300 +0100" channel="Clan.es">
+  <title>Los amigos del bloque slip</title>
+  <sub-title>Terror en slip</sub-title>
+ </programme>
+ <programme start="20261214182300 +0100" stop="20261214183400 +0100" channel="Clan.es">
+  <title>Los amigos del bloque slip</title>
+  <sub-title>Vip en slip</sub-title>
+ </programme>
+ <programme start="20261214183400 +0100" stop="20261214185500 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Un ascensor muy movido - una mala influencia</sub-title>
+ </programme>
+ <programme start="20261214185500 +0100" stop="20261214191600 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Atascados - mama pajaro</sub-title>
+ </programme>
+ <programme start="20261214191600 +0100" stop="20261214193600 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>La niñera de cricket - bill piruetas</sub-title>
+ </programme>
+ <programme start="20261214193600 +0100" stop="20261214195800 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Cambio de aires / palabras mayores</sub-title>
+ </programme>
+ <programme start="20261214195800 +0100" stop="20261214201900 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>El paraiso de los inocentes/inseguridad laboral</sub-title>
+ </programme>
+ <programme start="20261214201900 +0100" stop="20261214204000 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Arggh, la casa de la verdad / sola en el garage</sub-title>
+ </programme>
+ <programme start="20261214204000 +0100" stop="20261214210200 +0100" channel="Clan.es">
+  <title>Los casagrande</title>
+  <sub-title>La mascarada / el kart del karma</sub-title>
+ </programme>
+ <programme start="20261214210200 +0100" stop="20261214212300 +0100" channel="Clan.es">
+  <title>Los casagrande</title>
+  <sub-title>La fuerza de la chancla / amor a peluda vista</sub-title>
+ </programme>
+ <programme start="20261214212300 +0100" stop="20261214214500 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Gafado / ranas salvajes</sub-title>
+ </programme>
+ <programme start="20261214214500 +0100" stop="20261214223000 +0100" channel="Clan.es">
+  <title>The black diamond race</title>
+  <sub-title>El diamante negro</sub-title>
+ </programme>
+ <programme start="20261214223000 +0100" stop="20261214232000 +0100" channel="Clan.es">
+  <title>Entre fantasmas</title>
+  <sub-title>Esperanza y compasion</sub-title>
+ </programme>
+ <programme start="20261214232000 +0100" stop="20261215000200 +0100" channel="Clan.es">
+  <title>Entre fantasmas</title>
+  <sub-title>Espiritu dividido</sub-title>
+ </programme>
+ <programme start="20261215000200 +0100" stop="20261215011900 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(154)españoles franco ha muerto</sub-title>
+ </programme>
+ <programme start="20261215011900 +0100" stop="20261215022400 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(155)¡a la calle que ya es hora!</sub-title>
+ </programme>
+ <programme start="20261215022400 +0100" stop="20261215032400 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(157) las noches blancas de oriol</sub-title>
+ </programme>
+ <programme start="20261215032400 +0100" stop="20261215043200 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(158)todos los chicos quieren ver chicas desnudas</sub-title>
+ </programme>
+ <programme start="20261215043200 +0100" stop="20261215054200 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(159)la huelga nuestra de cada dia</sub-title>
+ </programme>
+ <programme start="20261215054200 +0100" stop="20261215054800 +0100" channel="Clan.es">
+  <title>Mya go</title>
+  <sub-title>Mya go juega a imaginar (066)</sub-title>
+ </programme>
+ <programme start="20261215054800 +0100" stop="20261215055400 +0100" channel="Clan.es">
+  <title>Mya go</title>
+  <sub-title>Mya go y las fresas (067)</sub-title>
+ </programme>
+ <programme start="20261215055400 +0100" stop="20261215060000 +0100" channel="Clan.es">
+  <title>Mya go</title>
+  <sub-title>Mya go y las profesiones (068)</sub-title>
+ </programme>
+ <programme start="20261215060000 +0100" stop="20261215062300 +0100" channel="Clan.es">
+  <title>Superkitties</title>
+  <sub-title>La juguete-tastrofe / la iluminacion noctura</sub-title>
+ </programme>
+ <programme start="20261215062300 +0100" stop="20261215064400 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Operacion foto - el rescate de remy</sub-title>
+ </programme>
+ <programme start="20261215064400 +0100" stop="20261215070500 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Atracon en big city - la crisis del bestiabol</sub-title>
+ </programme>
+ <programme start="20261215070500 +0100" stop="20261215071200 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>La tienda de las teles</sub-title>
+ </programme>
+ <programme start="20261215071200 +0100" stop="20261215071900 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Pista de agua</sub-title>
+ </programme>
+ <programme start="20261215071900 +0100" stop="20261215072600 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Tierra a la sombra</sub-title>
+ </programme>
+ <programme start="20261215072600 +0100" stop="20261215075000 +0100" channel="Clan.es">
+  <title>La casa de mickey mouse</title>
+  <sub-title>A la orden, capitan mickey</sub-title>
+ </programme>
+ <programme start="20261215075000 +0100" stop="20261215081300 +0100" channel="Clan.es">
+  <title>Spidey y su superequipo</title>
+  <sub-title>El pirata pillo - robot malo</sub-title>
+ </programme>
+ <programme start="20261215081300 +0100" stop="20261215083600 +0100" channel="Clan.es">
+  <title>La princesa sofia</title>
+  <sub-title>La corona volante</sub-title>
+ </programme>
+ <programme start="20261215083600 +0100" stop="20261215084300 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>La bici</sub-title>
+ </programme>
+ <programme start="20261215084300 +0100" stop="20261215085000 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Cesar el conejo</sub-title>
+ </programme>
+ <programme start="20261215085000 +0100" stop="20261215085500 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>La fiesta del colegio</sub-title>
+ </programme>
+ <programme start="20261215085500 +0100" stop="20261215090000 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>El cumpleaños de mama pig</sub-title>
+ </programme>
+ <programme start="20261215090000 +0100" stop="20261215090500 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>El hada de los dientes</sub-title>
+ </programme>
+ <programme start="20261215090500 +0100" stop="20261215091000 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>El coche nuevo</sub-title>
+ </programme>
+ <programme start="20261215091000 +0100" stop="20261215091500 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>En busca del tesoro</sub-title>
+ </programme>
+ <programme start="20261215091500 +0100" stop="20261215092000 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>No muy bien</sub-title>
+ </programme>
+ <programme start="20261215092000 +0100" stop="20261215092400 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>Nieve</sub-title>
+ </programme>
+ <programme start="20261215092400 +0100" stop="20261215094600 +0100" channel="Clan.es">
+  <title>Vera y el reino del arcoiris</title>
+  <sub-title>El arbol amimi</sub-title>
+ </programme>
+ <programme start="20261215094600 +0100" stop="20261215100800 +0100" channel="Clan.es">
+  <title>Vera y el reino del arcoiris</title>
+  <sub-title>Rasca y comparte</sub-title>
+ </programme>
+ <programme start="20261215100800 +0100" stop="20261215101300 +0100" channel="Clan.es">
+  <title>Agus y lui, churros y crafts</title>
+  <sub-title>Animación analógica</sub-title>
+ </programme>
+ <programme start="20261215101300 +0100" stop="20261215101800 +0100" channel="Clan.es">
+  <title>Agus y lui, churros y crafts</title>
+  <sub-title>Molino</sub-title>
+ </programme>
+ <programme start="20261215101800 +0100" stop="20261215102300 +0100" channel="Clan.es">
+  <title>Agus y lui, churros y crafts</title>
+  <sub-title>Maqueta de papel</sub-title>
+ </programme>
+ <programme start="20261215102300 +0100" stop="20261215104500 +0100" channel="Clan.es">
+  <title>La casa de muñecas de gabby</title>
+  <sub-title>Superpensadores</sub-title>
+ </programme>
+ <programme start="20261215104500 +0100" stop="20261215110700 +0100" channel="Clan.es">
+  <title>La casa de muñecas de gabby</title>
+  <sub-title>La maquina de vasos de papel</sub-title>
+ </programme>
+ <programme start="20261215110700 +0100" stop="20261215112800 +0100" channel="Clan.es">
+  <title>Academia unicornio</title>
+  <sub-title>Malas compañías</sub-title>
+ </programme>
+ <programme start="20261215112800 +0100" stop="20261215114900 +0100" channel="Clan.es">
+  <title>Academia unicornio</title>
+  <sub-title>El examen final. parte 1</sub-title>
+ </programme>
+ <programme start="20261215114900 +0100" stop="20261215120000 +0100" channel="Clan.es">
+  <title>Isadora moon</title>
+  <sub-title>Viruela mágica</sub-title>
+ </programme>
+ <programme start="20261215120000 +0100" stop="20261215121100 +0100" channel="Clan.es">
+  <title>Isadora moon</title>
+  <sub-title>Mignonette se muda</sub-title>
+ </programme>
+ <programme start="20261215121100 +0100" stop="20261215122200 +0100" channel="Clan.es">
+  <title>Isadora moon</title>
+  <sub-title>La corona perdida</sub-title>
+ </programme>
+ <programme start="20261215122200 +0100" stop="20261215123300 +0100" channel="Clan.es">
+  <title>Isadora moon</title>
+  <sub-title>Isadora va al ballet</sub-title>
+ </programme>
+ <programme start="20261215123300 +0100" stop="20261215125500 +0100" channel="Clan.es">
+  <title>Dragones, los nueve reinos</title>
+  <sub-title>Magma sale a la superficie</sub-title>
+ </programme>
+ <programme start="20261215125500 +0100" stop="20261215131600 +0100" channel="Clan.es">
+  <title>Dragones, los nueve reinos</title>
+  <sub-title>El incendiacielos</sub-title>
+ </programme>
+ <programme start="20261215131600 +0100" stop="20261215140000 +0100" channel="Clan.es">
+  <title>The black diamond race</title>
+  <sub-title>La flor negra</sub-title>
+ </programme>
+ <programme start="20261215140000 +0100" stop="20261215142200 +0100" channel="Clan.es">
+  <title>Los casagrande</title>
+  <sub-title>Batido de frutas / prisioneros del balon</sub-title>
+ </programme>
+ <programme start="20261215142200 +0100" stop="20261215144300 +0100" channel="Clan.es">
+  <title>Los casagrande</title>
+  <sub-title>Un giro inesperado / problemas incisivos</sub-title>
+ </programme>
+ <programme start="20261215144300 +0100" stop="20261215150400 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>El legado familiar - malas artes</sub-title>
+ </programme>
+ <programme start="20261215150400 +0100" stop="20261215152500 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Apto para todos los cricket - un baile country muy</sub-title>
+ </programme>
+ <programme start="20261215152500 +0100" stop="20261215154500 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Luna de sangre</sub-title>
+ </programme>
+ <programme start="20261215154500 +0100" stop="20261215160700 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Hasta arriba / abriendo el cascaron</sub-title>
+ </programme>
+ <programme start="20261215160700 +0100" stop="20261215162900 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Página de fricción / animaladas</sub-title>
+ </programme>
+ <programme start="20261215162900 +0100" stop="20261215163600 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Las montañas azules</sub-title>
+ </programme>
+ <programme start="20261215163600 +0100" stop="20261215164300 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>La piscina</sub-title>
+ </programme>
+ <programme start="20261215164300 +0100" stop="20261215170600 +0100" channel="Clan.es">
+  <title>La casa de mickey mouse</title>
+  <sub-title>Bebe goofy</sub-title>
+ </programme>
+ <programme start="20261215170600 +0100" stop="20261215172900 +0100" channel="Clan.es">
+  <title>Spidey y su superequipo</title>
+  <sub-title>La aventura encantada de bootsie - demasiados truc</sub-title>
+ </programme>
+ <programme start="20261215172900 +0100" stop="20261215173600 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Tornado y el viejo perro lobo sabio</sub-title>
+ </programme>
+ <programme start="20261215173600 +0100" stop="20261215174300 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>La cama elastica</sub-title>
+ </programme>
+ <programme start="20261215174300 +0100" stop="20261215175000 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>El punto limpio</sub-title>
+ </programme>
+ <programme start="20261215175000 +0100" stop="20261215175700 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>El papá noel de la terraza</sub-title>
+ </programme>
+ <programme start="20261215175700 +0100" stop="20261215180400 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Modo baile</sub-title>
+ </programme>
+ <programme start="20261215180400 +0100" stop="20261215181100 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Bricobertizo</sub-title>
+ </programme>
+ <programme start="20261215181100 +0100" stop="20261215182300 +0100" channel="Clan.es">
+  <title>Los amigos del bloque slip</title>
+  <sub-title>Mi amigo bonzi</sub-title>
+ </programme>
+ <programme start="20261215182300 +0100" stop="20261215183400 +0100" channel="Clan.es">
+  <title>Los amigos del bloque slip</title>
+  <sub-title>Un fósil para la eternidad</sub-title>
+ </programme>
+ <programme start="20261215183400 +0100" stop="20261215185500 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Un ambiente muy caldeado - bill-ienigenas</sub-title>
+ </programme>
+ <programme start="20261215185500 +0100" stop="20261215191600 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Operacion foto - el rescate de remy</sub-title>
+ </programme>
+ <programme start="20261215191600 +0100" stop="20261215193600 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Atracon en big city - la crisis del bestiabol</sub-title>
+ </programme>
+ <programme start="20261215193600 +0100" stop="20261215195800 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Cambio de sentimientos / palizon sano</sub-title>
+ </programme>
+ <programme start="20261215195800 +0100" stop="20261215201900 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Tenso futuro / lynn se lleva el botín</sub-title>
+ </programme>
+ <programme start="20261215201900 +0100" stop="20261215204000 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Maestro de la persuasion / falsos amigos</sub-title>
+ </programme>
+ <programme start="20261215204000 +0100" stop="20261215210200 +0100" channel="Clan.es">
+  <title>Los casagrande</title>
+  <sub-title>La batalla de los yayos / el trastaniversario</sub-title>
+ </programme>
+ <programme start="20261215210200 +0100" stop="20261215212300 +0100" channel="Clan.es">
+  <title>Los casagrande</title>
+  <sub-title>Zooemergencia</sub-title>
+ </programme>
+ <programme start="20261215212300 +0100" stop="20261215214500 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>La lista interminable / fiestazo</sub-title>
+ </programme>
+ <programme start="20261215214500 +0100" stop="20261215223000 +0100" channel="Clan.es">
+  <title>The black diamond race</title>
+  <sub-title>Taller treviso</sub-title>
+ </programme>
+ <programme start="20261215223000 +0100" stop="20261215231200 +0100" channel="Clan.es">
+  <title>Entre fantasmas</title>
+  <sub-title>En las alas de una paloma</sub-title>
+ </programme>
+ <programme start="20261215231200 +0100" stop="20261215235400 +0100" channel="Clan.es">
+  <title>Entre fantasmas</title>
+  <sub-title>Corazones curados</sub-title>
+ </programme>
+ <programme start="20261215235400 +0100" stop="20261216010100 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(160)por la boca muere el pez</sub-title>
+ </programme>
+ <programme start="20261216010100 +0100" stop="20261216021900 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(161) borron y cuenta nueva</sub-title>
+ </programme>
+ <programme start="20261216021900 +0100" stop="20261216032900 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(163)la cigueña dijo "sí"</sub-title>
+ </programme>
+ <programme start="20261216032900 +0100" stop="20261216043900 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(164)fifty, fifty</sub-title>
+ </programme>
+ <programme start="20261216043900 +0100" stop="20261216054800 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(165)por un puñado de fotos</sub-title>
+ </programme>
+ <programme start="20261216054800 +0100" stop="20261216055400 +0100" channel="Clan.es">
+  <title>Mya go</title>
+  <sub-title>Mya go y las lecciones de bicicleta (069)</sub-title>
+ </programme>
+ <programme start="20261216055400 +0100" stop="20261216060000 +0100" channel="Clan.es">
+  <title>Mya go</title>
+  <sub-title>Mya go y la supermama (070)</sub-title>
+ </programme>
+ <programme start="20261216060000 +0100" stop="20261216062300 +0100" channel="Clan.es">
+  <title>Superkitties</title>
+  <sub-title>El lio de burbles / el problema con el palo</sub-title>
+ </programme>
+ <programme start="20261216062300 +0100" stop="20261216064400 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Las chicas gargola - escandalo en el supermercado</sub-title>
+ </programme>
+ <programme start="20261216064400 +0100" stop="20261216070500 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Barry cuda - dulce descanso</sub-title>
+ </programme>
+ <programme start="20261216070500 +0100" stop="20261216071200 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Cricket</sub-title>
+ </programme>
+ <programme start="20261216071200 +0100" stop="20261216071900 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>El cesto fantasma</sub-title>
+ </programme>
+ <programme start="20261216071900 +0100" stop="20261216072600 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>El fin de semana</sub-title>
+ </programme>
+ <programme start="20261216072600 +0100" stop="20261216075000 +0100" channel="Clan.es">
+  <title>La casa de mickey mouse</title>
+  <sub-title>Los mickey ejercicios de mickey</sub-title>
+ </programme>
+ <programme start="20261216075000 +0100" stop="20261216081300 +0100" channel="Clan.es">
+  <title>Spidey y su superequipo</title>
+  <sub-title>Spin salva la situacion - problemas con el agua</sub-title>
+ </programme>
+ <programme start="20261216081300 +0100" stop="20261216083600 +0100" channel="Clan.es">
+  <title>La princesa sofia</title>
+  <sub-title>El caballero silencioso</sub-title>
+ </programme>
+ <programme start="20261216083600 +0100" stop="20261216084300 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Juego de espias</sub-title>
+ </programme>
+ <programme start="20261216084300 +0100" stop="20261216085000 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Para llevar</sub-title>
+ </programme>
+ <programme start="20261216085000 +0100" stop="20261216085500 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>El castillo del viento</sub-title>
+ </programme>
+ <programme start="20261216085500 +0100" stop="20261216090000 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>Mi prima chloe</sub-title>
+ </programme>
+ <programme start="20261216090000 +0100" stop="20261216090500 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>Tortitas</sub-title>
+ </programme>
+ <programme start="20261216090500 +0100" stop="20261216091000 +0100" channel="Clan.es">
+  <title>Peppa pig</title>
+  <sub-title>Canguros</sub-title>
+ </programme>
+ <programme start="20261216091000 +0100" stop="20261216091700 +0100" channel="Clan.es">
+  <title>Momonsters</title>
+  <sub-title>Muñecos</sub-title>
+ </programme>
+ <programme start="20261216091700 +0100" stop="20261216092400 +0100" channel="Clan.es">
+  <title>Momonsters</title>
+  <sub-title>Futbol</sub-title>
+ </programme>
+ <programme start="20261216092400 +0100" stop="20261216094600 +0100" channel="Clan.es">
+  <title>Vera y el reino del arcoiris</title>
+  <sub-title>¿donde esta cumulo?</sub-title>
+ </programme>
+ <programme start="20261216094600 +0100" stop="20261216100800 +0100" channel="Clan.es">
+  <title>Vera y el reino del arcoiris</title>
+  <sub-title>Fiesta de pijamas</sub-title>
+ </programme>
+ <programme start="20261216100800 +0100" stop="20261216101300 +0100" channel="Clan.es">
+  <title>Agus y lui, churros y crafts</title>
+  <sub-title>Lengua de signos</sub-title>
+ </programme>
+ <programme start="20261216101300 +0100" stop="20261216101800 +0100" channel="Clan.es">
+  <title>Agus y lui, churros y crafts</title>
+  <sub-title>Coche globo</sub-title>
+ </programme>
+ <programme start="20261216101800 +0100" stop="20261216102300 +0100" channel="Clan.es">
+  <title>Agus y lui, churros y crafts</title>
+  <sub-title>Balanza</sub-title>
+ </programme>
+ <programme start="20261216102300 +0100" stop="20261216104500 +0100" channel="Clan.es">
+  <title>La casa de muñecas de gabby</title>
+  <sub-title>El baul de disfraces de la casa</sub-title>
+ </programme>
+ <programme start="20261216104500 +0100" stop="20261216110700 +0100" channel="Clan.es">
+  <title>La casa de muñecas de gabby</title>
+  <sub-title>Kika, la gaticornio</sub-title>
+ </programme>
+ <programme start="20261216110700 +0100" stop="20261216112800 +0100" channel="Clan.es">
+  <title>Academia unicornio</title>
+  <sub-title>El examen final. parte 2</sub-title>
+ </programme>
+ <programme start="20261216112800 +0100" stop="20261216114900 +0100" channel="Clan.es">
+  <title>Academia unicornio</title>
+  <sub-title>El retorno de grimoria</sub-title>
+ </programme>
+ <programme start="20261216114900 +0100" stop="20261216120000 +0100" channel="Clan.es">
+  <title>Isadora moon</title>
+  <sub-title>Escobas que se portan mal</sub-title>
+ </programme>
+ <programme start="20261216120000 +0100" stop="20261216121100 +0100" channel="Clan.es">
+  <title>Isadora moon</title>
+  <sub-title>La búsqueda del arcoíris</sub-title>
+ </programme>
+ <programme start="20261216121100 +0100" stop="20261216122200 +0100" channel="Clan.es">
+  <title>Isadora moon</title>
+  <sub-title>Delphina manda</sub-title>
+ </programme>
+ <programme start="20261216122200 +0100" stop="20261216123300 +0100" channel="Clan.es">
+  <title>Isadora moon</title>
+  <sub-title>Oscar encuentra a su boo</sub-title>
+ </programme>
+ <programme start="20261216123300 +0100" stop="20261216125500 +0100" channel="Clan.es">
+  <title>Dragones, los nueve reinos</title>
+  <sub-title>Y llego el frio</sub-title>
+ </programme>
+ <programme start="20261216125500 +0100" stop="20261216131600 +0100" channel="Clan.es">
+  <title>Dragones, los nueve reinos</title>
+  <sub-title>Territorio inexplorado</sub-title>
+ </programme>
+ <programme start="20261216131600 +0100" stop="20261216140000 +0100" channel="Clan.es">
+  <title>The black diamond race</title>
+  <sub-title>El diamante negro</sub-title>
+ </programme>
+ <programme start="20261216140000 +0100" stop="20261216142200 +0100" channel="Clan.es">
+  <title>Los casagrande</title>
+  <sub-title>Operacion estrella del pop</sub-title>
+ </programme>
+ <programme start="20261216142200 +0100" stop="20261216144300 +0100" channel="Clan.es">
+  <title>Los casagrande</title>
+  <sub-title>Preocupacion fisica / la cotillada</sub-title>
+ </programme>
+ <programme start="20261216144300 +0100" stop="20261216150400 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>En la piel de cricket - una pelea muy reñida</sub-title>
+ </programme>
+ <programme start="20261216150400 +0100" stop="20261216152500 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Noticias de ultima hora - ciberabusones</sub-title>
+ </programme>
+ <programme start="20261216152500 +0100" stop="20261216154500 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>La visita guiada de tilly - cena de amigos</sub-title>
+ </programme>
+ <programme start="20261216154500 +0100" stop="20261216160700 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Un caos muy familiar</sub-title>
+ </programme>
+ <programme start="20261216160700 +0100" stop="20261216162900 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Fotos para recordar / habitaciones en conflicto</sub-title>
+ </programme>
+ <programme start="20261216162900 +0100" stop="20261216163600 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Tiendas</sub-title>
+ </programme>
+ <programme start="20261216163600 +0100" stop="20261216164300 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Paseo en carro</sub-title>
+ </programme>
+ <programme start="20261216164300 +0100" stop="20261216170600 +0100" channel="Clan.es">
+  <title>La casa de mickey mouse</title>
+  <sub-title>El picnic de minnie</sub-title>
+ </programme>
+ <programme start="20261216170600 +0100" stop="20261216172900 +0100" channel="Clan.es">
+  <title>Spidey y su superequipo</title>
+  <sub-title>El gatito maltes - un dia con black panther</sub-title>
+ </programme>
+ <programme start="20261216172900 +0100" stop="20261216173600 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>El zoo</sub-title>
+ </programme>
+ <programme start="20261216173600 +0100" stop="20261216174300 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Mochileros</sub-title>
+ </programme>
+ <programme start="20261216174300 +0100" stop="20261216175000 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>La aventura</sub-title>
+ </programme>
+ <programme start="20261216175000 +0100" stop="20261216175700 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Pluma magica</sub-title>
+ </programme>
+ <programme start="20261216175700 +0100" stop="20261216180400 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Squash</sub-title>
+ </programme>
+ <programme start="20261216180400 +0100" stop="20261216181100 +0100" channel="Clan.es">
+  <title>Bluey</title>
+  <sub-title>Peluqueras</sub-title>
+ </programme>
+ <programme start="20261216181100 +0100" stop="20261216182300 +0100" channel="Clan.es">
+  <title>Los amigos del bloque slip</title>
+  <sub-title>Cociente fraternal</sub-title>
+ </programme>
+ <programme start="20261216182300 +0100" stop="20261216183400 +0100" channel="Clan.es">
+  <title>Los amigos del bloque slip</title>
+  <sub-title>Salvaje como john sauvage</sub-title>
+ </programme>
+ <programme start="20261216183400 +0100" stop="20261216185500 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Historias de garaje - rebelion en la granja</sub-title>
+ </programme>
+ <programme start="20261216185500 +0100" stop="20261216191600 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Las chicas gargola - escandalo en el supermercado</sub-title>
+ </programme>
+ <programme start="20261216191600 +0100" stop="20261216193600 +0100" channel="Clan.es">
+  <title>Los green en la gran ciudad</title>
+  <sub-title>Barry cuda - dulce descanso</sub-title>
+ </programme>
+ <programme start="20261216193600 +0100" stop="20261216195800 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>No es un chiste / aguafiestas</sub-title>
+ </programme>
+ <programme start="20261216195800 +0100" stop="20261216201900 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Leyendas / canguro superviviente</sub-title>
+ </programme>
+ <programme start="20261216201900 +0100" stop="20261216204000 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Concurso de lectura / desterrado</sub-title>
+ </programme>
+ <programme start="20261216204000 +0100" stop="20261216210200 +0100" channel="Clan.es">
+  <title>Los casagrande</title>
+  <sub-title>En la picota / el embolado</sub-title>
+ </programme>
+ <programme start="20261216210200 +0100" stop="20261216212300 +0100" channel="Clan.es">
+  <title>Los casagrande</title>
+  <sub-title>Lalo land / los descuidadores</sub-title>
+ </programme>
+ <programme start="20261216212300 +0100" stop="20261216214500 +0100" channel="Clan.es">
+  <title>Una casa de locos</title>
+  <sub-title>Boca sucia / admirador secreto</sub-title>
+ </programme>
+ <programme start="20261216214500 +0100" stop="20261216223000 +0100" channel="Clan.es">
+  <title>The black diamond race</title>
+  <sub-title>El secreto de pablo</sub-title>
+ </programme>
+ <programme start="20261216223000 +0100" stop="20261216232000 +0100" channel="Clan.es">
+  <title>Entre fantasmas</title>
+  <sub-title>Voces</sub-title>
+ </programme>
+ <programme start="20261216232000 +0100" stop="20261217000200 +0100" channel="Clan.es">
+  <title>Entre fantasmas</title>
+  <sub-title>Los niños perdidos</sub-title>
+ </programme>
+ <programme start="20261217000200 +0100" stop="20261217011300 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(166)una noche de gloria</sub-title>
+ </programme>
+ <programme start="20261217011300 +0100" stop="20261217022600 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(167)una pareja made in spain</sub-title>
+ </programme>
+ <programme start="20261217022600 +0100" stop="20261217034200 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(168)el coche nuevo del emperador</sub-title>
+ </programme>
+ <programme start="20261217034200 +0100" stop="20261217045300 +0100" channel="Clan.es">
+  <title>Cuentame como paso.</title>
+  <sub-title>(169)¿también tú, ricardo corazón de león?</sub-title>
+ </programme>
+ <programme start="20261217045300 +0100" stop="20261217051500 +0100" channel="Clan.es">
+  <title>Bakugan</title>
+  <sub-title>Llamando a la puerta de tu mente/</sub-title>
+ </programme>
+ <programme start="20261217051500 +0100" stop="20261217053700 +0100" channel="Clan.es">
+  <title>Bakugan</title>
+  <sub-title>Los secretos, las mentiras/</sub-title>
+ </programme>
+ <programme start="20261217053700 +0100" stop="20261217054800 +0100" channel="Clan.es">
+  <title>Gigantosaurus</title>
+  <sub-title>Piedra fuera</sub-title>
+ </programme>
+ <programme start="20261217054800 +0100" stop="20261217055400 +0100" channel="Clan.es">
+  <title>Mya go</title>
+  <sub-title>Mya go y el dia de cadadia (071)</sub-title>
+ </programme>
+ <programme start="20261217055400 +0100" stop="20261217065400 +0100" channel="Clan.es">
+  <title>Mya go</title>
+  <sub-title>Mya go va al bosque misterioso (072)</sub-title>
+ </programme>
  <programme start="20261214091500 +0000" stop="20261214100000 +0000" channel="DWEnglish.de">
   <title>DocFilm</title>
   <sub-title>From Hoarding to Diogenes Syndrome</sub-title>
@@ -11458,6 +12936,540 @@ Im heutigen Kidstutorial zeigt Katharina, wie man mit einem Trick der Ehrlich Br
  </programme>
  <programme start="20261217210000 +0100" stop="20261218060000 +0100" channel="KiKA.de">
   <title>Sendeschluss</title>
+ </programme>
+ <programme start="20261214044500 +0100" stop="20261214060000 +0100" channel="La1.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214060000 +0100" stop="20261214075000 +0100" channel="La1.es">
+  <title>Telediario matinal</title>
+ </programme>
+ <programme start="20261214075000 +0100" stop="20261214103500 +0100" channel="La1.es">
+  <title>La hora de la 1</title>
+ </programme>
+ <programme start="20261214103500 +0100" stop="20261214135500 +0100" channel="La1.es">
+  <title>Mañaneros 360</title>
+ </programme>
+ <programme start="20261214135500 +0100" stop="20261214142000 +0100" channel="La1.es">
+  <title>Informativo territorial 1</title>
+ </programme>
+ <programme start="20261214142000 +0100" stop="20261214145500 +0100" channel="La1.es">
+  <title>Mañaneros 360</title>
+ </programme>
+ <programme start="20261214145500 +0100" stop="20261214153000 +0100" channel="La1.es">
+  <title>Telediario 1</title>
+ </programme>
+ <programme start="20261214153000 +0100" stop="20261214153500 +0100" channel="La1.es">
+  <title>Teledeporte 1</title>
+ </programme>
+ <programme start="20261214153500 +0100" stop="20261214154000 +0100" channel="La1.es">
+  <title>El tiempo</title>
+ </programme>
+ <programme start="20261214154000 +0100" stop="20261214155000 +0100" channel="La1.es">
+  <title>Informativo territorial 2</title>
+ </programme>
+ <programme start="20261214155000 +0100" stop="20261214175000 +0100" channel="La1.es">
+  <title>Directo al grano</title>
+ </programme>
+ <programme start="20261214175000 +0100" stop="20261214184000 +0100" channel="La1.es">
+  <title>Valle salvaje</title>
+ </programme>
+ <programme start="20261214184000 +0100" stop="20261214194500 +0100" channel="La1.es">
+  <title>La promesa</title>
+ </programme>
+ <programme start="20261214194500 +0100" stop="20261214202500 +0100" channel="La1.es">
+  <title>Malas lenguas</title>
+ </programme>
+ <programme start="20261214202500 +0100" stop="20261214205500 +0100" channel="La1.es">
+  <title>Aqui la tierra</title>
+ </programme>
+ <programme start="20261214205500 +0100" stop="20261214215000 +0100" channel="La1.es">
+  <title>Telediario 2</title>
+ </programme>
+ <programme start="20261214215000 +0100" stop="20261214215500 +0100" channel="La1.es">
+  <title>Teledeporte 2</title>
+ </programme>
+ <programme start="20261214215500 +0100" stop="20261214231500 +0100" channel="La1.es">
+  <title>La revuelta</title>
+ </programme>
+ <programme start="20261214231500 +0100" stop="20261215003000 +0100" channel="La1.es">
+  <title>El escondite</title>
+  <sub-title>Tercera semifinal</sub-title>
+ </programme>
+ <programme start="20261215003000 +0100" stop="20261215015000 +0100" channel="La1.es">
+  <title>El escondite</title>
+  <sub-title>Segunda semifinal</sub-title>
+ </programme>
+ <programme start="20261215015000 +0100" stop="20261215044500 +0100" channel="La1.es">
+  <title>La noche en 24h</title>
+ </programme>
+ <programme start="20261215044500 +0100" stop="20261215060000 +0100" channel="La1.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261215060000 +0100" stop="20261215075000 +0100" channel="La1.es">
+  <title>Telediario matinal</title>
+ </programme>
+ <programme start="20261215075000 +0100" stop="20261215103500 +0100" channel="La1.es">
+  <title>La hora de la 1</title>
+ </programme>
+ <programme start="20261215103500 +0100" stop="20261215135500 +0100" channel="La1.es">
+  <title>Mañaneros 360</title>
+ </programme>
+ <programme start="20261215135500 +0100" stop="20261215142000 +0100" channel="La1.es">
+  <title>Informativo territorial 1</title>
+ </programme>
+ <programme start="20261215142000 +0100" stop="20261215145500 +0100" channel="La1.es">
+  <title>Mañaneros 360</title>
+ </programme>
+ <programme start="20261215145500 +0100" stop="20261215153000 +0100" channel="La1.es">
+  <title>Telediario 1</title>
+ </programme>
+ <programme start="20261215153000 +0100" stop="20261215153500 +0100" channel="La1.es">
+  <title>Teledeporte 1</title>
+ </programme>
+ <programme start="20261215153500 +0100" stop="20261215154000 +0100" channel="La1.es">
+  <title>El tiempo</title>
+ </programme>
+ <programme start="20261215154000 +0100" stop="20261215155000 +0100" channel="La1.es">
+  <title>Informativo territorial 2</title>
+ </programme>
+ <programme start="20261215155000 +0100" stop="20261215175000 +0100" channel="La1.es">
+  <title>Directo al grano</title>
+ </programme>
+ <programme start="20261215175000 +0100" stop="20261215184000 +0100" channel="La1.es">
+  <title>Valle salvaje</title>
+ </programme>
+ <programme start="20261215184000 +0100" stop="20261215194500 +0100" channel="La1.es">
+  <title>La promesa</title>
+ </programme>
+ <programme start="20261215194500 +0100" stop="20261215202500 +0100" channel="La1.es">
+  <title>Malas lenguas</title>
+ </programme>
+ <programme start="20261215202500 +0100" stop="20261215205000 +0100" channel="La1.es">
+  <title>Aqui la tierra</title>
+ </programme>
+ <programme start="20261215205000 +0100" stop="20261215225000 +0100" channel="La1.es">
+  <title>Futbol. copa del rey</title>
+  <sub-title>Previo nº 15 (20:52) real zaragoza / f c barcelona (21:00) telediario 2 nº714 (21:45)</sub-title>
+ </programme>
+ <programme start="20261215225000 +0100" stop="20261216000500 +0100" channel="La1.es">
+  <title>La cena de los idiotas</title>
+  <sub-title>El gran armario</sub-title>
+ </programme>
+ <programme start="20261216000500 +0100" stop="20261216012000 +0100" channel="La1.es">
+  <title>La cena de los idiotas</title>
+  <sub-title>Lo que la fama esconde</sub-title>
+ </programme>
+ <programme start="20261216012000 +0100" stop="20261216014000 +0100" channel="La1.es">
+  <title>Making of desposados</title>
+ </programme>
+ <programme start="20261216014000 +0100" stop="20261216043500 +0100" channel="La1.es">
+  <title>La noche en 24h</title>
+ </programme>
+ <programme start="20261216043500 +0100" stop="20261216060000 +0100" channel="La1.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261216060000 +0100" stop="20261216075000 +0100" channel="La1.es">
+  <title>Telediario matinal</title>
+ </programme>
+ <programme start="20261216075000 +0100" stop="20261216103500 +0100" channel="La1.es">
+  <title>La hora de la 1</title>
+ </programme>
+ <programme start="20261216103500 +0100" stop="20261216135500 +0100" channel="La1.es">
+  <title>Mañaneros 360</title>
+ </programme>
+ <programme start="20261216135500 +0100" stop="20261216142000 +0100" channel="La1.es">
+  <title>Informativo territorial 1</title>
+ </programme>
+ <programme start="20261216142000 +0100" stop="20261216145500 +0100" channel="La1.es">
+  <title>Mañaneros 360</title>
+ </programme>
+ <programme start="20261216145500 +0100" stop="20261216153000 +0100" channel="La1.es">
+  <title>Telediario 1</title>
+ </programme>
+ <programme start="20261216153000 +0100" stop="20261216153500 +0100" channel="La1.es">
+  <title>Teledeporte 1</title>
+ </programme>
+ <programme start="20261216153500 +0100" stop="20261216154000 +0100" channel="La1.es">
+  <title>El tiempo</title>
+ </programme>
+ <programme start="20261216154000 +0100" stop="20261216155000 +0100" channel="La1.es">
+  <title>Informativo territorial 2</title>
+ </programme>
+ <programme start="20261216155000 +0100" stop="20261216175000 +0100" channel="La1.es">
+  <title>Directo al grano</title>
+ </programme>
+ <programme start="20261216175000 +0100" stop="20261216184000 +0100" channel="La1.es">
+  <title>Valle salvaje</title>
+ </programme>
+ <programme start="20261216184000 +0100" stop="20261216194500 +0100" channel="La1.es">
+  <title>La promesa</title>
+ </programme>
+ <programme start="20261216194500 +0100" stop="20261216202500 +0100" channel="La1.es">
+  <title>Malas lenguas</title>
+ </programme>
+ <programme start="20261216202500 +0100" stop="20261216205500 +0100" channel="La1.es">
+  <title>Aqui la tierra</title>
+ </programme>
+ <programme start="20261216205500 +0100" stop="20261216215000 +0100" channel="La1.es">
+  <title>Telediario 2</title>
+ </programme>
+ <programme start="20261216215000 +0100" stop="20261216215500 +0100" channel="La1.es">
+  <title>Teledeporte 2</title>
+ </programme>
+ <programme start="20261216215500 +0100" stop="20261216231500 +0100" channel="La1.es">
+  <title>La revuelta</title>
+ </programme>
+ <programme start="20261216231500 +0100" stop="20261217004000 +0100" channel="La1.es">
+  <title>Hitster: el juego de los grandes éxitos</title>
+ </programme>
+ <programme start="20261217004000 +0100" stop="20261217021500 +0100" channel="La1.es">
+  <title>Hitster: el juego de los grandes éxitos</title>
+ </programme>
+ <programme start="20261217021500 +0100" stop="20261217051000 +0100" channel="La1.es">
+  <title>La noche en 24h</title>
+ </programme>
+ <programme start="20261217051000 +0100" stop="20261217061000 +0100" channel="La1.es">
+  <title>Noticias 24 h</title>
+ </programme>
+ <programme start="20261214034000 +0100" stop="20261214054000 +0100" channel="La2.es">
+  <title>Cine morlaix</title>
+ </programme>
+ <programme start="20261214054000 +0100" stop="20261214054500 +0100" channel="La2.es">
+  <title>La 2 express</title>
+ </programme>
+ <programme start="20261214054500 +0100" stop="20261214060000 +0100" channel="La2.es">
+  <title>Un pais para comerselo</title>
+  <sub-title>Lanzarote. abrazos de mar y de volcanes</sub-title>
+ </programme>
+ <programme start="20261214060000 +0100" stop="20261214063000 +0100" channel="La2.es">
+  <title>Un pais para comerselo</title>
+  <sub-title>Menorca. un huerto en el mar</sub-title>
+ </programme>
+ <programme start="20261214063000 +0100" stop="20261214064500 +0100" channel="La2.es">
+  <title>That's english</title>
+  <sub-title>27 - básico a2.2 - unit 5a: what a lovely day!</sub-title>
+ </programme>
+ <programme start="20261214064500 +0100" stop="20261214065500 +0100" channel="La2.es">
+  <title>That's english</title>
+  <sub-title>28 - básico a2.2 - unit 5b: what's the weather ...</sub-title>
+ </programme>
+ <programme start="20261214065500 +0100" stop="20261214071500 +0100" channel="La2.es">
+  <title>¡qué animal!</title>
+  <sub-title>Domésticos parte 2</sub-title>
+ </programme>
+ <programme start="20261214071500 +0100" stop="20261214074000 +0100" channel="La2.es">
+  <title>Pipper en ruta</title>
+  <sub-title>Donostia</sub-title>
+ </programme>
+ <programme start="20261214074000 +0100" stop="20261214081000 +0100" channel="La2.es">
+  <title>De seda y hierro</title>
+  <sub-title>A otra velocidad</sub-title>
+ </programme>
+ <programme start="20261214081000 +0100" stop="20261214090000 +0100" channel="La2.es">
+  <title>De parque en parque</title>
+  <sub-title>Parque nacional de ordesa y monte perdido</sub-title>
+ </programme>
+ <programme start="20261214090000 +0100" stop="20261214093000 +0100" channel="La2.es">
+  <title>Castillos de leyenda</title>
+  <sub-title>Maldiciones</sub-title>
+ </programme>
+ <programme start="20261214093000 +0100" stop="20261214095500 +0100" channel="La2.es">
+  <title>Aquí hay trabajo</title>
+  <sub-title>Salir de vacaciones con el imv y 2619 empleos</sub-title>
+ </programme>
+ <programme start="20261214095500 +0100" stop="20261214105500 +0100" channel="La2.es">
+  <title>La aventura del saber</title>
+ </programme>
+ <programme start="20261214105500 +0100" stop="20261214110000 +0100" channel="La2.es">
+  <title>La 2 express</title>
+ </programme>
+ <programme start="20261214110000 +0100" stop="20261214112000 +0100" channel="La2.es">
+  <title>Documental la carrera de la vida</title>
+  <sub-title>Corre como el viento</sub-title>
+ </programme>
+ <programme start="20261214112000 +0100" stop="20261214120000 +0100" channel="La2.es">
+  <title>Un pais para comerselo</title>
+  <sub-title>Asturias azul y verde</sub-title>
+ </programme>
+ <programme start="20261214120000 +0100" stop="20261214134000 +0100" channel="La2.es">
+  <title>El western de la 2 un dolar y una tumba</title>
+ </programme>
+ <programme start="20261214134000 +0100" stop="20261214143500 +0100" channel="La2.es">
+  <title>El cazador</title>
+ </programme>
+ <programme start="20261214143500 +0100" stop="20261214153500 +0100" channel="La2.es">
+  <title>El cazador</title>
+ </programme>
+ <programme start="20261214153500 +0100" stop="20261214163000 +0100" channel="La2.es">
+  <title>Saber y ganar</title>
+ </programme>
+ <programme start="20261214163000 +0100" stop="20261214172000 +0100" channel="La2.es">
+  <title>Grandes documentales argentina indomita</title>
+  <sub-title>Tierra de agua</sub-title>
+ </programme>
+ <programme start="20261214172000 +0100" stop="20261214175000 +0100" channel="La2.es">
+  <title>Grandes documentales la carrera de la vida</title>
+  <sub-title>Las defensas de las presas submarinas</sub-title>
+ </programme>
+ <programme start="20261214175000 +0100" stop="20261214195000 +0100" channel="La2.es">
+  <title>Malas lenguas</title>
+ </programme>
+ <programme start="20261214195000 +0100" stop="20261214202500 +0100" channel="La2.es">
+  <title>Sukha</title>
+ </programme>
+ <programme start="20261214202500 +0100" stop="20261214210000 +0100" channel="La2.es">
+  <title>Trivial pursuit</title>
+ </programme>
+ <programme start="20261214210000 +0100" stop="20261214213000 +0100" channel="La2.es">
+  <title>Trivial pursuit</title>
+ </programme>
+ <programme start="20261214213000 +0100" stop="20261214220500 +0100" channel="La2.es">
+  <title>Cifras y letras</title>
+ </programme>
+ <programme start="20261214220500 +0100" stop="20261214223500 +0100" channel="La2.es">
+  <title>Cifras y letras</title>
+ </programme>
+ <programme start="20261214223500 +0100" stop="20261215005500 +0100" channel="La2.es">
+  <title>Cine clásico irma la dulce</title>
+ </programme>
+ <programme start="20261215005500 +0100" stop="20261215030000 +0100" channel="La2.es">
+  <title>Cine el mayordomo</title>
+ </programme>
+ <programme start="20261215030000 +0100" stop="20261215032500 +0100" channel="La2.es">
+  <title>Los conciertos de radio 3</title>
+  <sub-title>Versiones invierno 1</sub-title>
+ </programme>
+ <programme start="20261215032500 +0100" stop="20261215034000 +0100" channel="La2.es">
+  <title>Making of desposados</title>
+ </programme>
+ <programme start="20261215034000 +0100" stop="20261215054000 +0100" channel="La2.es">
+  <title>Cine morlaix</title>
+ </programme>
+ <programme start="20261215054000 +0100" stop="20261215054500 +0100" channel="La2.es">
+  <title>La 2 express</title>
+ </programme>
+ <programme start="20261215054500 +0100" stop="20261215060000 +0100" channel="La2.es">
+  <title>Un pais para comerselo</title>
+  <sub-title>Lanzarote. abrazos de mar y de volcanes</sub-title>
+ </programme>
+ <programme start="20261215060000 +0100" stop="20261215063000 +0100" channel="La2.es">
+  <title>Un pais para comerselo</title>
+  <sub-title>Lanzarote. abrazos de mar y de volcanes</sub-title>
+ </programme>
+ <programme start="20261215063000 +0100" stop="20261215064500 +0100" channel="La2.es">
+  <title>That's english</title>
+  <sub-title>63 - básico a2.4 - unit 5a: bonfire night dinner</sub-title>
+ </programme>
+ <programme start="20261215064500 +0100" stop="20261215065500 +0100" channel="La2.es">
+  <title>That's english</title>
+  <sub-title>64 - básico a2.4 - unit 5b: how do you ...</sub-title>
+ </programme>
+ <programme start="20261215065500 +0100" stop="20261215073000 +0100" channel="La2.es">
+  <title>Pueblo de dios</title>
+  <sub-title>Malaui, casa para todos</sub-title>
+ </programme>
+ <programme start="20261215073000 +0100" stop="20261215075500 +0100" channel="La2.es">
+  <title>Documental la carrera de la vida</title>
+  <sub-title>Las defensas</sub-title>
+ </programme>
+ <programme start="20261215075500 +0100" stop="20261215084500 +0100" channel="La2.es">
+  <title>De parque en parque</title>
+  <sub-title>Parque nacional del teide</sub-title>
+ </programme>
+ <programme start="20261215084500 +0100" stop="20261215093000 +0100" channel="La2.es">
+  <title>Agrosfera</title>
+ </programme>
+ <programme start="20261215093000 +0100" stop="20261215095500 +0100" channel="La2.es">
+  <title>Aquí hay trabajo</title>
+ </programme>
+ <programme start="20261215095500 +0100" stop="20261215105500 +0100" channel="La2.es">
+  <title>La aventura del saber</title>
+ </programme>
+ <programme start="20261215105500 +0100" stop="20261215111500 +0100" channel="La2.es">
+  <title>Zoom tendencias</title>
+ </programme>
+ <programme start="20261215111500 +0100" stop="20261215121000 +0100" channel="La2.es">
+  <title>Un pais para comerselo</title>
+  <sub-title>Burgos, raices</sub-title>
+ </programme>
+ <programme start="20261215121000 +0100" stop="20261215133500 +0100" channel="La2.es">
+  <title>El western de la 2 plomo sobre dallas</title>
+ </programme>
+ <programme start="20261215133500 +0100" stop="20261215143500 +0100" channel="La2.es">
+  <title>El cazador</title>
+ </programme>
+ <programme start="20261215143500 +0100" stop="20261215153500 +0100" channel="La2.es">
+  <title>El cazador</title>
+ </programme>
+ <programme start="20261215153500 +0100" stop="20261215162500 +0100" channel="La2.es">
+  <title>Saber y ganar</title>
+ </programme>
+ <programme start="20261215162500 +0100" stop="20261215172500 +0100" channel="La2.es">
+  <title>Grandes documentales eslovenia salvaje</title>
+ </programme>
+ <programme start="20261215172500 +0100" stop="20261215175000 +0100" channel="La2.es">
+  <title>Grandes documentales la carrera de la vida</title>
+  <sub-title>La carrera a ras del suelo</sub-title>
+ </programme>
+ <programme start="20261215175000 +0100" stop="20261215194500 +0100" channel="La2.es">
+  <title>Malas lenguas</title>
+ </programme>
+ <programme start="20261215194500 +0100" stop="20261215202500 +0100" channel="La2.es">
+  <title>Sukha</title>
+ </programme>
+ <programme start="20261215202500 +0100" stop="20261215205500 +0100" channel="La2.es">
+  <title>Trivial pursuit</title>
+ </programme>
+ <programme start="20261215205500 +0100" stop="20261215213000 +0100" channel="La2.es">
+  <title>Trivial pursuit</title>
+ </programme>
+ <programme start="20261215213000 +0100" stop="20261215220000 +0100" channel="La2.es">
+  <title>Cifras y letras</title>
+ </programme>
+ <programme start="20261215220000 +0100" stop="20261215223500 +0100" channel="La2.es">
+  <title>Cifras y letras</title>
+ </programme>
+ <programme start="20261215223500 +0100" stop="20261216003000 +0100" channel="La2.es">
+  <title>Version española</title>
+ </programme>
+ <programme start="20261216003000 +0100" stop="20261216015000 +0100" channel="La2.es">
+  <title>Cine gaza mon amour</title>
+ </programme>
+ <programme start="20261216015000 +0100" stop="20261216022000 +0100" channel="La2.es">
+  <title>Los conciertos de radio 3</title>
+  <sub-title>Versiones invierno 2</sub-title>
+ </programme>
+ <programme start="20261216022000 +0100" stop="20261216035500 +0100" channel="La2.es">
+  <title>Cine pequeña flor</title>
+ </programme>
+ <programme start="20261216035500 +0100" stop="20261216045000 +0100" channel="La2.es">
+  <title>Documental altas capacidades (out of the box)</title>
+ </programme>
+ <programme start="20261216045000 +0100" stop="20261216052000 +0100" channel="La2.es">
+  <title>¡qué animal!</title>
+  <sub-title>Vida extrema</sub-title>
+ </programme>
+ <programme start="20261216052000 +0100" stop="20261216053000 +0100" channel="La2.es">
+  <title>La 2 express</title>
+ </programme>
+ <programme start="20261216053000 +0100" stop="20261216060000 +0100" channel="La2.es">
+  <title>La aventura del saber</title>
+ </programme>
+ <programme start="20261216060000 +0100" stop="20261216063000 +0100" channel="La2.es">
+  <title>La aventura del saber</title>
+ </programme>
+ <programme start="20261216063000 +0100" stop="20261216064500 +0100" channel="La2.es">
+  <title>That's english</title>
+  <sub-title>105 - intermedio b1.2 - unit 5a: this sporting ...</sub-title>
+ </programme>
+ <programme start="20261216064500 +0100" stop="20261216065500 +0100" channel="La2.es">
+  <title>That's english</title>
+  <sub-title>106 - intermedio b1.2 - unit 5b: try your luck...</sub-title>
+ </programme>
+ <programme start="20261216065500 +0100" stop="20261216071000 +0100" channel="La2.es">
+  <title>La 2 express</title>
+ </programme>
+ <programme start="20261216071000 +0100" stop="20261216074000 +0100" channel="La2.es">
+  <title>Zoom tendencias</title>
+ </programme>
+ <programme start="20261216074000 +0100" stop="20261216081000 +0100" channel="La2.es">
+  <title>Flash moda</title>
+  <sub-title>Covarrubias the one i</sub-title>
+ </programme>
+ <programme start="20261216081000 +0100" stop="20261216090000 +0100" channel="La2.es">
+  <title>De parque en parque</title>
+  <sub-title>Parque nacional islas atlánticas de galicia</sub-title>
+ </programme>
+ <programme start="20261216090000 +0100" stop="20261216093000 +0100" channel="La2.es">
+  <title>Pagina dos</title>
+  <sub-title>Roberto saviano</sub-title>
+ </programme>
+ <programme start="20261216093000 +0100" stop="20261216095500 +0100" channel="La2.es">
+  <title>Aquí hay trabajo</title>
+ </programme>
+ <programme start="20261216095500 +0100" stop="20261216105500 +0100" channel="La2.es">
+  <title>La aventura del saber</title>
+ </programme>
+ <programme start="20261216105500 +0100" stop="20261216112000 +0100" channel="La2.es">
+  <title>Documental la carrera de la vida</title>
+  <sub-title>Las defensas</sub-title>
+ </programme>
+ <programme start="20261216112000 +0100" stop="20261216120000 +0100" channel="La2.es">
+  <title>Un pais para comerselo</title>
+  <sub-title>Salamanca. tierra de frontera</sub-title>
+ </programme>
+ <programme start="20261216120000 +0100" stop="20261216134000 +0100" channel="La2.es">
+  <title>El western de la 2 california</title>
+ </programme>
+ <programme start="20261216134000 +0100" stop="20261216143500 +0100" channel="La2.es">
+  <title>El cazador</title>
+ </programme>
+ <programme start="20261216143500 +0100" stop="20261216153500 +0100" channel="La2.es">
+  <title>El cazador</title>
+ </programme>
+ <programme start="20261216153500 +0100" stop="20261216162500 +0100" channel="La2.es">
+  <title>Saber y ganar</title>
+ </programme>
+ <programme start="20261216162500 +0100" stop="20261216172000 +0100" channel="La2.es">
+  <title>Grandes documentales planeta helado II</title>
+  <sub-title>Mundos helados</sub-title>
+ </programme>
+ <programme start="20261216172000 +0100" stop="20261216175000 +0100" channel="La2.es">
+  <title>Grandes documentales asesinos salvajes</title>
+  <sub-title>Mordedura</sub-title>
+ </programme>
+ <programme start="20261216175000 +0100" stop="20261216194500 +0100" channel="La2.es">
+  <title>Malas lenguas</title>
+ </programme>
+ <programme start="20261216194500 +0100" stop="20261216210000 +0100" channel="La2.es">
+  <title>Gala comite olimpico español</title>
+  <sub-title>Gala coe 2026</sub-title>
+ </programme>
+ <programme start="20261216210000 +0100" stop="20261216213500 +0100" channel="La2.es">
+  <title>Trivial pursuit</title>
+ </programme>
+ <programme start="20261216213500 +0100" stop="20261216220500 +0100" channel="La2.es">
+  <title>Cifras y letras</title>
+ </programme>
+ <programme start="20261216220500 +0100" stop="20261216223500 +0100" channel="La2.es">
+  <title>Cifras y letras</title>
+ </programme>
+ <programme start="20261216223500 +0100" stop="20261216233500 +0100" channel="La2.es">
+  <title>Documaster ingenieria romana. acueductos</title>
+ </programme>
+ <programme start="20261216233500 +0100" stop="20261217002500 +0100" channel="La2.es">
+  <title>Documaster ingenieria romana los acueductos II</title>
+ </programme>
+ <programme start="20261217002500 +0100" stop="20261217012500 +0100" channel="La2.es">
+  <title>Documaster ingenieria romana. minas</title>
+ </programme>
+ <programme start="20261217012500 +0100" stop="20261217021500 +0100" channel="La2.es">
+  <title>Documentos TV</title>
+  <sub-title>Elon musk y el oro blanco argentino</sub-title>
+ </programme>
+ <programme start="20261217021500 +0100" stop="20261217024500 +0100" channel="La2.es">
+  <title>Metropolis</title>
+  <sub-title>Abigail lazkoz</sub-title>
+ </programme>
+ <programme start="20261217024500 +0100" stop="20261217031500 +0100" channel="La2.es">
+  <title>Los conciertos de radio 3</title>
+  <sub-title>Versiones invierno 3</sub-title>
+ </programme>
+ <programme start="20261217031500 +0100" stop="20261217033000 +0100" channel="La2.es">
+  <title>Making of desposados</title>
+ </programme>
+ <programme start="20261217033000 +0100" stop="20261217045500 +0100" channel="La2.es">
+  <title>Cine rock bottom</title>
+ </programme>
+ <programme start="20261217045500 +0100" stop="20261217052000 +0100" channel="La2.es">
+  <title>Documental la carrera de la vida</title>
+  <sub-title>La carrera a ras del suelo</sub-title>
+ </programme>
+ <programme start="20261217052000 +0100" stop="20261217053000 +0100" channel="La2.es">
+  <title>La 2 express</title>
+ </programme>
+ <programme start="20261217053000 +0100" stop="20261217063000 +0100" channel="La2.es">
+  <title>La aventura del saber</title>
  </programme>
  <programme start="20261214052500 +0100" stop="20261214061500 +0100" channel="MDRSachsen.de">
   <title>Rote Rosen (1899)</title>
@@ -24348,6 +26360,129 @@ Das Nachmittagsbuffet des SWR Fernsehens bietet Wissenswertes aller Sparten. Mit
   <title>SWR Aktuell Rheinland-Pfalz</title>
   <desc>SWR Aktuell informiert über die aktuelle Nachrichtenlage.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNg==/681a336f7c15fa6d77cb2250_1746547572970.jpg?w=640" />
+ </programme>
+ <programme start="20261214050000 +0100" stop="20261214060000 +0100" channel="Teledeporte.es">
+  <title>Futbol liga femenina 2026-2027</title>
+ </programme>
+ <programme start="20261214060000 +0100" stop="20261214073000 +0100" channel="Teledeporte.es">
+  <title>Tenis campeonato españa final femenina</title>
+ </programme>
+ <programme start="20261214073000 +0100" stop="20261214090500 +0100" channel="Teledeporte.es">
+  <title>Baloncesto bsr superliga j7 extremadura-juventut</title>
+ </programme>
+ <programme start="20261214090500 +0100" stop="20261214091000 +0100" channel="Teledeporte.es">
+  <title>Telediario matinal</title>
+ </programme>
+ <programme start="20261214091000 +0100" stop="20261214113000 +0100" channel="Teledeporte.es">
+  <title>Tenis campeonato españa final masculina</title>
+ </programme>
+ <programme start="20261214113000 +0100" stop="20261214125000 +0100" channel="Teledeporte.es">
+  <title>Balonmano cto europa fem alemania-francia</title>
+ </programme>
+ <programme start="20261214125000 +0100" stop="20261214135000 +0100" channel="Teledeporte.es">
+  <title>Estudio estadio 2026-2027 (2026)</title>
+ </programme>
+ <programme start="20261214135000 +0100" stop="20261214142000 +0100" channel="Teledeporte.es">
+  <title>Estudio estadio 2026-2027 (2026)</title>
+ </programme>
+ <programme start="20261214142000 +0100" stop="20261214150000 +0100" channel="Teledeporte.es">
+  <title>Estadio 2</title>
+ </programme>
+ <programme start="20261214150000 +0100" stop="20261214153500 +0100" channel="Teledeporte.es">
+  <title>Futbol cto mundo sub17 final españa - italia</title>
+ </programme>
+ <programme start="20261214153500 +0100" stop="20261214154700 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA ea sports j16 real madrid-osasuna</title>
+ </programme>
+ <programme start="20261214154700 +0100" stop="20261214160100 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA ea sports j16 at madrid - valencia</title>
+ </programme>
+ <programme start="20261214160100 +0100" stop="20261214161500 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA ea sports j16 rc depotivo-athletic</title>
+ </programme>
+ <programme start="20261214161500 +0100" stop="20261214162900 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA ea sports j16 r.sociedad-getafe</title>
+ </programme>
+ <programme start="20261214162900 +0100" stop="20261214164300 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA ea sports j16 malaga-fc barcelona</title>
+ </programme>
+ <programme start="20261214164300 +0100" stop="20261214165700 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA ea sports j16 elche - sevilla</title>
+ </programme>
+ <programme start="20261214165700 +0100" stop="20261214171100 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA ea sports j16 levante - depor alaves</title>
+ </programme>
+ <programme start="20261214171100 +0100" stop="20261214172500 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA ea sports j16 villareal-r.vallecano</title>
+ </programme>
+ <programme start="20261214172500 +0100" stop="20261214185500 +0100" channel="Teledeporte.es">
+  <title>Balonmano cto europa fem españa-noruega</title>
+ </programme>
+ <programme start="20261214185500 +0100" stop="20261214190500 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA hypermotion j18 valladolid-tenerife</title>
+ </programme>
+ <programme start="20261214190500 +0100" stop="20261214191500 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA hypermotion j18 granada-girona</title>
+ </programme>
+ <programme start="20261214191500 +0100" stop="20261214192500 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA hypermotion j18 mallorca-burgos</title>
+ </programme>
+ <programme start="20261214192500 +0100" stop="20261214210500 +0100" channel="Teledeporte.es">
+  <title>Hockey hierba pro league masc españa-alemania</title>
+ </programme>
+ <programme start="20261214210500 +0100" stop="20261214211500 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA hypermotion j18 cordoba-castellon</title>
+ </programme>
+ <programme start="20261214211500 +0100" stop="20261214230000 +0100" channel="Teledeporte.es">
+  <title>Futbol cto mundo sub17 final españa - italia</title>
+ </programme>
+ <programme start="20261214230000 +0100" stop="20261215000000 +0100" channel="Teledeporte.es">
+  <title>Estudio estadio 2026-2027 (2026)</title>
+ </programme>
+ <programme start="20261215000000 +0100" stop="20261215003000 +0100" channel="Teledeporte.es">
+  <title>Estudio estadio 2026-2027 (2026)</title>
+ </programme>
+ <programme start="20261215003000 +0100" stop="20261215004200 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA hypermotion j18 eibar-r.sporting</title>
+ </programme>
+ <programme start="20261215004200 +0100" stop="20261215005400 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA hypermotion j18 granada-girona</title>
+ </programme>
+ <programme start="20261215005400 +0100" stop="20261215010600 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA hypermotion j18 cordoba-castellon</title>
+ </programme>
+ <programme start="20261215010600 +0100" stop="20261215011800 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA hypermotion j18 mallorca-burgos</title>
+ </programme>
+ <programme start="20261215011800 +0100" stop="20261215013000 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA hypermotion j18 valladolid-tenerife</title>
+ </programme>
+ <programme start="20261215013000 +0100" stop="20261215014200 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA hypermotion j18 oviedo-r.sociedad b</title>
+ </programme>
+ <programme start="20261215014200 +0100" stop="20261215015500 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA hypermotion j18 las palmas-celta</title>
+ </programme>
+ <programme start="20261215015500 +0100" stop="20261215020700 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA ea sports j16 real madrid-osasuna</title>
+ </programme>
+ <programme start="20261215020700 +0100" stop="20261215021900 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA ea sports j16 malaga-fc barcelona</title>
+ </programme>
+ <programme start="20261215021900 +0100" stop="20261215023100 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA ea sports j16 at madrid - valencia</title>
+ </programme>
+ <programme start="20261215023100 +0100" stop="20261215024300 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA ea sports j16 betis -r.racing</title>
+ </programme>
+ <programme start="20261215024300 +0100" stop="20261215025500 +0100" channel="Teledeporte.es">
+  <title>Futbol LALIGA ea sports j16 rc depotivo-athletic</title>
+ </programme>
+ <programme start="20261215025500 +0100" stop="20261215050000 +0100" channel="Teledeporte.es">
+  <title>Hockey hierba pro league fem españa-alemania</title>
+ </programme>
+ <programme start="20261215050000 +0100" stop="20261215060000 +0100" channel="Teledeporte.es">
+  <title>Futbol liga femenina 2026-2027</title>
  </programme>
  <programme start="20261213224500 +0100" stop="20261214124500 +0100" channel="WDR.de">
   <title>WDR 2 Weihnachtswunder</title>

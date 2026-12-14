@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://bigpercaso.github.io/lumitvpro/frei/epg.xml"
 # Lumi TV Pro – freie Sender. Offizielle, kostenlose Livestreams der Sender selbst.
 #EXTINF:-1 tvg-id="La1.es" tvg-chno="1" tvg-name="La 1" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/La1.es.png" group-title="Generalistas",La 1
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
