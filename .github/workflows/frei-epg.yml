@@ -1,0 +1,24 @@
+name: TV-Programm freie Sender
+# Schreibt frei/epg.xml neu (tools/frei_epg.py) – nur aus offenen Programmdaten der Sender (ARD, DW).
+# Alle 4 Stunden, weil DW nur die nächsten ~12 Stunden liefert. Ändert nur frei/epg.xml.
+on:
+  schedule:
+    - cron: "41 */4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: frei-epg
+jobs:
+  epg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/frei_epg.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add frei/epg.xml
+          git diff --cached --quiet || { git commit -m "TV-Programm freie Sender erneuert"; git pull --rebase -q; git push; }

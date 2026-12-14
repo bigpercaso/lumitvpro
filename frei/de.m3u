@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://bigpercaso.github.io/lumitvpro/frei/epg.xml"
 # Lumi TV Pro – freie Sender. Offizielle, kostenlose Livestreams der Sender selbst.
 #EXTINF:-1 tvg-id="DasErste.de" tvg-chno="1" tvg-name="Das Erste" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/DasErste.de.png" group-title="Vollprogramm",Das Erste
 https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8

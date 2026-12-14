@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://bigpercaso.github.io/lumitvpro/frei/epg.xml"
 # Lumi TV Pro – freie Sender. Offizielle, kostenlose Livestreams der Sender selbst.
 #EXTINF:-1 tvg-id="Phoenix.de" tvg-chno="1" tvg-name="phoenix" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/Phoenix.de.png" group-title="Nachrichten",phoenix
 https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
