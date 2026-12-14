@@ -1,0 +1,7 @@
+CBSNews247.us|CBS News 24/7|News|https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8|free
+ScrippsNews.us|Scripps News|News|https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8|free
+CBSNewsNewYork.us|CBS News New York|Local News|https://newyo9h67ea3.airspace-cdn.cbsivideo.com/live/manifest.m3u8|free
+CBSNewsLosAngeles.us|CBS News Los Angeles|Local News|https://losandd87138.airspace-cdn.cbsivideo.com/live/manifest.m3u8|free
+CBSNewsChicago.us|CBS News Chicago|Local News|https://chicad94bd07.airspace-cdn.cbsivideo.com/live/manifest.m3u8|free
+BloombergTV.us|Bloomberg TV|Business|https://www.bloomberg.com/media-manifest/streams/us.m3u8|free
+PBSKids.us|PBS Kids|Kids|https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8|free

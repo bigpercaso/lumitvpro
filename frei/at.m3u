@@ -1,0 +1,28 @@
+#EXTM3U
+# Lumi TV Pro – freie Sender. Offizielle, kostenlose Livestreams der Sender selbst.
+#EXTINF:-1 tvg-id="Phoenix.de" tvg-chno="1" tvg-name="phoenix" group-title="Nachrichten",phoenix
+https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
+#EXTINF:-1 tvg-id="DWEnglish.de" tvg-chno="2" tvg-name="DW English" group-title="Nachrichten",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-id="3sat.de" tvg-chno="3" tvg-name="3sat" group-title="Kultur",3sat
+https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8
+#EXTINF:-1 tvg-id="ARTE.de" tvg-chno="4" tvg-name="arte" group-title="Kultur",arte
+https://arteliveext.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
+#EXTINF:-1 tvg-id="ARDalpha.de" tvg-chno="5" tvg-name="ARD alpha" group-title="Kultur",ARD alpha
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="BRFernsehenSued.de" tvg-chno="6" tvg-name="BR Fernsehen Süd" group-title="Regional",BR Fernsehen Süd
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="BRFernsehenNord.de" tvg-chno="7" tvg-name="BR Fernsehen Nord" group-title="Regional",BR Fernsehen Nord
+https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="HRFernsehen.de" tvg-chno="8" tvg-name="hr-fernsehen" group-title="Regional",hr-fernsehen
+https://hr-live.ard-mcdn.de/hr/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="RadioBremenTV.de" tvg-chno="9" tvg-name="Radio Bremen TV" group-title="Regional",Radio Bremen TV
+https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
+#EXTINF:-1 tvg-id="SRFernsehen.de" tvg-chno="10" tvg-name="SR Fernsehen" group-title="Regional",SR Fernsehen
+https://sr-live.ard-mcdn.de/sr/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="SWRBadenWuerttemberg.de" tvg-chno="11" tvg-name="SWR BW" group-title="Regional",SWR BW
+https://mcdn.swr.de/swr/swrbwd/master.m3u8
+#EXTINF:-1 tvg-id="SWRRheinlandPfalz.de" tvg-chno="12" tvg-name="SWR RP" group-title="Regional",SWR RP
+https://mcdn.swr.de/swr/swrrpd/master.m3u8
+#EXTINF:-1 tvg-id="WDR.de" tvg-chno="13" tvg-name="WDR Fernsehen" group-title="Regional",WDR Fernsehen
+https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8

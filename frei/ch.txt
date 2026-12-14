@@ -1,0 +1,13 @@
+Phoenix.de|phoenix|Nachrichten|https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8|free
+DWEnglish.de|DW English|Nachrichten|https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8|free
+3sat.de|3sat|Kultur|https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8|dach
+ARTE.de|arte|Kultur|https://arteliveext.akamaized.net/hls/live/2030993/artelive_de/index.m3u8|free
+ARDalpha.de|ARD alpha|Kultur|https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8|free
+BRFernsehenSued.de|BR Fernsehen Süd|Regional|https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8|free
+BRFernsehenNord.de|BR Fernsehen Nord|Regional|https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8|free
+HRFernsehen.de|hr-fernsehen|Regional|https://hr-live.ard-mcdn.de/hr/live/hls/de/master.m3u8|free
+RadioBremenTV.de|Radio Bremen TV|Regional|https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8|free
+SRFernsehen.de|SR Fernsehen|Regional|https://sr-live.ard-mcdn.de/sr/live/hls/de/master.m3u8|free
+SWRBadenWuerttemberg.de|SWR BW|Regional|https://mcdn.swr.de/swr/swrbwd/master.m3u8|free
+SWRRheinlandPfalz.de|SWR RP|Regional|https://mcdn.swr.de/swr/swrrpd/master.m3u8|free
+WDR.de|WDR Fernsehen|Regional|https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8|free

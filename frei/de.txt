@@ -1,0 +1,27 @@
+DasErste.de|Das Erste|Vollprogramm|https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8|geo
+ZDF.de|ZDF|Vollprogramm|https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8|?
+ZDFneo.de|ZDFneo|Vollprogramm|https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8|?
+ONE.de|ONE|Vollprogramm|https://mcdn-one.ard.de/ardone/hls/master.m3u8|geo
+ZDFinfo.de|ZDFinfo|Nachrichten|https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8|?
+tagesschau24.de|tagesschau24|Nachrichten|https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8|?
+Phoenix.de|phoenix|Nachrichten|https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8|free
+DWEnglish.de|DW English|Nachrichten|https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8|free
+3sat.de|3sat|Kultur|https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8|dach
+ARTE.de|arte|Kultur|https://arteliveext.akamaized.net/hls/live/2030993/artelive_de/index.m3u8|free
+ARDalpha.de|ARD alpha|Kultur|https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8|free
+KiKA.de|KiKA|Kinder|https://kika-live.ard-mcdn.de/kika/live/hls/de/master.m3u8|geo
+BRFernsehenSued.de|BR Fernsehen Süd|Regional|https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8|free
+BRFernsehenNord.de|BR Fernsehen Nord|Regional|https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8|free
+HRFernsehen.de|hr-fernsehen|Regional|https://hr-live.ard-mcdn.de/hr/live/hls/de/master.m3u8|free
+MDRSachsen.de|MDR Fernsehen|Regional|https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master.m3u8|geo
+NDRNiedersachsen.de|NDR Niedersachsen|Regional|https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8|geo
+NDRHamburg.de|NDR Hamburg|Regional|https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8|geo
+NDRMecklenburgVorpommern.de|NDR Mecklenburg-Vorpommern|Regional|https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8|geo
+NDRSchleswigHolstein.de|NDR Schleswig-Holstein|Regional|https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8|geo
+RadioBremenTV.de|Radio Bremen TV|Regional|https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8|free
+rbbBerlin.de|rbb Berlin|Regional|https://rbb-live.ard-mcdn.de/rbb/berlin/hls/de/master.m3u8|geo
+rbbBrandenburg.de|rbb Brandenburg|Regional|https://rbb-live.ard-mcdn.de/rbb/brandenburg/hls/de/master.m3u8|geo
+SRFernsehen.de|SR Fernsehen|Regional|https://sr-live.ard-mcdn.de/sr/live/hls/de/master.m3u8|free
+SWRBadenWuerttemberg.de|SWR BW|Regional|https://mcdn.swr.de/swr/swrbwd/master.m3u8|free
+SWRRheinlandPfalz.de|SWR RP|Regional|https://mcdn.swr.de/swr/swrrpd/master.m3u8|free
+WDR.de|WDR Fernsehen|Regional|https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8|free

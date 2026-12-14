@@ -1,0 +1,56 @@
+#EXTM3U
+# Lumi TV Pro – freie Sender. Offizielle, kostenlose Livestreams der Sender selbst.
+#EXTINF:-1 tvg-id="DasErste.de" tvg-chno="1" tvg-name="Das Erste" group-title="Vollprogramm",Das Erste
+https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="ZDF.de" tvg-chno="2" tvg-name="ZDF" group-title="Vollprogramm",ZDF
+https://zdf-hls-15.akamaized.net/hls/live/2016498/de/high/master.m3u8
+#EXTINF:-1 tvg-id="ZDFneo.de" tvg-chno="3" tvg-name="ZDFneo" group-title="Vollprogramm",ZDFneo
+https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8
+#EXTINF:-1 tvg-id="ONE.de" tvg-chno="4" tvg-name="ONE" group-title="Vollprogramm",ONE
+https://mcdn-one.ard.de/ardone/hls/master.m3u8
+#EXTINF:-1 tvg-id="ZDFinfo.de" tvg-chno="5" tvg-name="ZDFinfo" group-title="Nachrichten",ZDFinfo
+https://zdf-hls-17.akamaized.net/hls/live/2016500/de/high/master.m3u8
+#EXTINF:-1 tvg-id="tagesschau24.de" tvg-chno="6" tvg-name="tagesschau24" group-title="Nachrichten",tagesschau24
+https://tagesschau-live.ard-mcdn.de/tagesschau/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="Phoenix.de" tvg-chno="7" tvg-name="phoenix" group-title="Nachrichten",phoenix
+https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
+#EXTINF:-1 tvg-id="DWEnglish.de" tvg-chno="8" tvg-name="DW English" group-title="Nachrichten",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-id="3sat.de" tvg-chno="9" tvg-name="3sat" group-title="Kultur",3sat
+https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/high/master.m3u8
+#EXTINF:-1 tvg-id="ARTE.de" tvg-chno="10" tvg-name="arte" group-title="Kultur",arte
+https://arteliveext.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
+#EXTINF:-1 tvg-id="ARDalpha.de" tvg-chno="11" tvg-name="ARD alpha" group-title="Kultur",ARD alpha
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="KiKA.de" tvg-chno="12" tvg-name="KiKA" group-title="Kinder",KiKA
+https://kika-live.ard-mcdn.de/kika/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="BRFernsehenSued.de" tvg-chno="13" tvg-name="BR Fernsehen Süd" group-title="Regional",BR Fernsehen Süd
+https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="BRFernsehenNord.de" tvg-chno="14" tvg-name="BR Fernsehen Nord" group-title="Regional",BR Fernsehen Nord
+https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="HRFernsehen.de" tvg-chno="15" tvg-name="hr-fernsehen" group-title="Regional",hr-fernsehen
+https://hr-live.ard-mcdn.de/hr/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="MDRSachsen.de" tvg-chno="16" tvg-name="MDR Fernsehen" group-title="Regional",MDR Fernsehen
+https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="NDRNiedersachsen.de" tvg-chno="17" tvg-name="NDR Niedersachsen" group-title="Regional",NDR Niedersachsen
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8
+#EXTINF:-1 tvg-id="NDRHamburg.de" tvg-chno="18" tvg-name="NDR Hamburg" group-title="Regional",NDR Hamburg
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
+#EXTINF:-1 tvg-id="NDRMecklenburgVorpommern.de" tvg-chno="19" tvg-name="NDR Mecklenburg-Vorpommern" group-title="Regional",NDR Mecklenburg-Vorpommern
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8
+#EXTINF:-1 tvg-id="NDRSchleswigHolstein.de" tvg-chno="20" tvg-name="NDR Schleswig-Holstein" group-title="Regional",NDR Schleswig-Holstein
+https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8
+#EXTINF:-1 tvg-id="RadioBremenTV.de" tvg-chno="21" tvg-name="Radio Bremen TV" group-title="Regional",Radio Bremen TV
+https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
+#EXTINF:-1 tvg-id="rbbBerlin.de" tvg-chno="22" tvg-name="rbb Berlin" group-title="Regional",rbb Berlin
+https://rbb-live.ard-mcdn.de/rbb/berlin/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="rbbBrandenburg.de" tvg-chno="23" tvg-name="rbb Brandenburg" group-title="Regional",rbb Brandenburg
+https://rbb-live.ard-mcdn.de/rbb/brandenburg/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="SRFernsehen.de" tvg-chno="24" tvg-name="SR Fernsehen" group-title="Regional",SR Fernsehen
+https://sr-live.ard-mcdn.de/sr/live/hls/de/master.m3u8
+#EXTINF:-1 tvg-id="SWRBadenWuerttemberg.de" tvg-chno="25" tvg-name="SWR BW" group-title="Regional",SWR BW
+https://mcdn.swr.de/swr/swrbwd/master.m3u8
+#EXTINF:-1 tvg-id="SWRRheinlandPfalz.de" tvg-chno="26" tvg-name="SWR RP" group-title="Regional",SWR RP
+https://mcdn.swr.de/swr/swrrpd/master.m3u8
+#EXTINF:-1 tvg-id="WDR.de" tvg-chno="27" tvg-name="WDR Fernsehen" group-title="Regional",WDR Fernsehen
+https://wdr-live.ard-mcdn.de/wdr/live/hls/de/master.m3u8
