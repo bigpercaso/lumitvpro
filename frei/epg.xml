@@ -9414,6 +9414,11 @@ Doch je länger Charlotte in der winterlichen Idylle Lapplands bleibt und je bes
   <sub-title>News</sub-title>
   <icon src="https://static.dw.com/image/69105246_605.webp" />
  </programme>
+ <programme start="20261214220200 +0000" stop="20261214223000 +0000" channel="DWEnglish.de">
+  <title>The Day</title>
+  <sub-title>News in Review</sub-title>
+  <icon src="https://static.dw.com/image/69105278_605.webp" />
+ </programme>
  <programme start="20261214053000 +0100" stop="20261214090000 +0100" channel="DasErste.de">
   <title>ARD-Morgenmagazin</title>
   <sub-title>Moderation: Susan Link und Till Nassif</sub-title>
