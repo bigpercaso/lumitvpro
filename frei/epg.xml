@@ -90,9 +90,6 @@
  <channel id="tagesschau24.de">
   <display-name>tagesschau24</display-name>
  </channel>
- <programme start="20261214050000 +0100" stop="20261214053000 +0100" channel="24Horas.es">
-  <title>TD internacional 24 horas</title>
- </programme>
  <programme start="20261214053000 +0100" stop="20261214060000 +0100" channel="24Horas.es">
   <title>TD internacional 24 horas</title>
  </programme>
@@ -353,9 +350,6 @@
   <title>TD internacional 24 horas</title>
  </programme>
  <programme start="20261217053000 +0100" stop="20261217063000 +0100" channel="24Horas.es">
-  <title>TD internacional 24 horas</title>
- </programme>
- <programme start="20261214050000 +0100" stop="20261214053000 +0100" channel="24HorasCatalunya.es">
   <title>TD internacional 24 horas</title>
  </programme>
  <programme start="20261214053000 +0100" stop="20261214060000 +0100" channel="24HorasCatalunya.es">
@@ -2392,12 +2386,6 @@ Film von Lisa Knittel</desc>
   <sub-title>Moderation: Lisa Knittel</sub-title>
   <desc>Von den rund 200 Skigebieten des Landes ist das schwedische Åre in der Provinz Jämtland mit knapp 100 Pistenkilometern das größte. Die knapp 3.000 Einwohner sprechen nicht über ihre Karriere oder verabreden sich zum Kaffee. In Åre geht es um Schneehöhen, um die spannendste Abfahrt. Sozialer Treffpunkt: Loipe, Lift oder Gipfel. Das schwedische Wintersportparadies mit einem ungewöhnlichen Blick und tollen Bildern und Geschichten im Schnee. Moderation: Lisa Knittel</desc>
   <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:9286c581b8b6252b/16x9?imwidth=1920&amp;ch=89ba32a0801264f8&amp;w=640" />
- </programme>
- <programme start="20261214051500 +0100" stop="20261214053000 +0100" channel="ARDalpha.de">
-  <title>alpha-centauri</title>
-  <sub-title>Was steckt im Krebsnebel?</sub-title>
-  <desc>Geschichtenerzählen und Astrophysik - das sind seine beiden großen Leidenschaften: Harald Lesch ist Professor für theoretische Astrophysik an der Ludwig-Maximilians-Universität München und unterrichtet Naturphilosophie an der Hochschule für Philosophie S.J. in München. Außerdem ist er Mitglied der Kommission "Astronomie in Unterricht und Lehramt". Seine Hauptforschungsgebiete sind kosmische Plasmaphysik, Schwarze Löcher und Neutronensterne. In der Sendereihe "alpha-Centauri" erklärt Professor Lesch die Grundzüge des Universums, untersucht ferne Galaxien und bringt uns unser Sonnensystem näher.</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyNS0wMi0wNQ==/67a3526585b486d154d5baeb_1738756684456.jpg?w=640" />
  </programme>
  <programme start="20261214053000 +0100" stop="20261214060000 +0100" channel="ARDalpha.de">
   <title>Bob Ross - The Joy of Painting</title>
@@ -9425,12 +9413,6 @@ Doch je länger Charlotte in der winterlichen Idylle Lapplands bleibt und je bes
   <title>DW News</title>
   <sub-title>News</sub-title>
   <icon src="https://static.dw.com/image/69105246_605.webp" />
- </programme>
- <programme start="20261214044500 +0100" stop="20261214053000 +0100" channel="DasErste.de">
-  <title>extra 3</title>
-  <sub-title>Satiresendung</sub-title>
-  <desc>Der Grins: Siegmund ist Ministerpräsident | Kein Böllerverbot: Deutschland hat nen Knall | Musikalischer Jahresrückblick - Christian Ehring zeigt den Irrsinn der Woche.</desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:a36fd176c4f4f93b/16x9?imwidth=1920&amp;ch=a5312ef20b78d110&amp;w=640" />
  </programme>
  <programme start="20261214053000 +0100" stop="20261214090000 +0100" channel="DasErste.de">
   <title>ARD-Morgenmagazin</title>
@@ -20873,21 +20855,6 @@ Wir folgen damit einer Maßgabe der Medienpolitik.
 Wir danken für Ihre langjährige Treue zu ONE. Serien-Highlights, Filme, Shows &amp; Comedy finden Sie weiterhin in der ARD Mediathek.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNi0wNy0wNg==/6a4b5786aa4e5c80a410a2f4_1783322502140.jpg?w=640" />
  </programme>
- <programme start="20261214051500 +0100" stop="20261214053000 +0100" channel="Phoenix.de">
-  <title>Plastikmüll statt Paradies</title>
-  <sub-title>Bali versinkt im Müll</sub-title>
-  <desc>Wir produzieren mehr Plastik als je zuvor – doch weniger als zehn Prozent werden weltweit recycelt. Warum wird überhaupt so viel Plastik hergestellt? Und welche Lösungen könnten helfen, die Plastikflut zu stoppen?
-
-Plastikflut ohne Ende – wie unser Konsum die Umwelt belastet
-Die Welt produziert mehr Plastik als je zuvor: Allein im Jahr 2023 waren es über 413 Millionen Tonnen – mehr als doppelt so viel wie vor zwanzig Jahren. Diese Menge würde ausreichen, um mehr als eine halbe Million olympische Schwimmbecken zu füllen.
-
-Und das Problem wächst weiter. Prognosen zufolge wird sich die Plastikproduktion in den nächsten zwei Jahrzehnten verdoppeln – mit einer Verdreifachung der Umweltverschmutzung. Hauptverursacher sind Verpackungen: Fast 40 Prozent des weltweiten Plastikverbrauchs entfallen auf Einwegprodukte wie Flaschen, Versandtaschen oder Snackverpackungen.
-
-Auch die Modeindustrie trägt zur Mikroplastikbelastung bei – synthetische Fasern wie Polyester lösen sich bei jedem Waschgang.
-
-In „phoenix plus“ ergänzen wir mehrmals täglich unsere Ereignis-Berichterstattung. Hier macht phoenix das, wofür der Sender steht: Themen vertiefen. Mit eigenen Reportagen, ausgewählten Beiträgen von ARD und ZDF und Expertengesprächen beleuchten wir ein Thema von vielen Seiten und liefern ein Plus an Information. Die Themen sind immer relevant und aktuell: Das Spektrum reicht vom veränderten Parteiensystem in Deutschland über den Korea-Konflikt, die Politik der Trump-Regierung im Westen und der Putin-Präsidentschaft im Osten bis zur Bedeutung des deutschen Vereinswesens für unsere Gesellschaft und der Arbeit der Geheimdienste. „phoenix plus“ bietet diese Schwerpunkte in einer Länge von 30, 45, 60 oder 75 Minuten. Kurzum: Auch hier zeigt phoenix das ganze Bild – damit Sie sich eine fundierte Meinung bilden können.</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyNS0wMi0wNw==/67a5ecce7664d8ce7970eb2a_1738928222134.jpg?w=640" />
- </programme>
  <programme start="20261214053000 +0100" stop="20261214090000 +0100" channel="Phoenix.de">
   <title>ARD-Morgenmagazin</title>
   <sub-title>Moderation: Susan Link und Till Nassif</sub-title>
@@ -23265,12 +23232,6 @@ Im Gespräch mit Inka Schneider blickt Anja Reschke auf die aktuellen Themen in 
 Jeden Abend pünktlich 18:45 Uhr nimmt ein prominenter Gast bei uns Platz - dazu informiert "DAS! Rote Sofa" täglich, was im Norden Gesprächsthema ist.</desc>
   <icon src="https://programm-api.ard.de/images/external/images.ndr.de/xy3rUbXq7AivKcAUk9Bbng_das-rote-sofa-102.webp?width=1920&amp;w=640" />
  </programme>
- <programme start="20261214052000 +0100" stop="20261214053000 +0100" channel="SRFernsehen.de">
-  <title>Wintersonne über dem Schwarzwald</title>
-  <desc>Impressionen von einem sonnigen Wintertag in der tiefverschneiten Feldberg-Region des Hochschwarzwalds. Ein junges Paar bricht am Münsterplatz in Freiburg auf, um einen Skiausflug zu unternehmen und trifft dabei auf Schulkinder, die auf Skiern zur Storenschule fahren und auf Bergbauern, die das Leben auf einem Schwarzwaldhof im Winter zeigen. Schwarz-weiß-Film aus dem Jahr 1947, mit schönen Landschaftsaufnahmen, der seinen Reiz aus der zeitlichen Distanz bezieht.
-
-Ein Film von Manfred R. Köhler</desc>
- </programme>
  <programme start="20261214053000 +0100" stop="20261214054500 +0100" channel="SRFernsehen.de">
   <title>History for future</title>
   <sub-title>Kein Fast Fashion bei den Römern</sub-title>
@@ -24355,10 +24316,6 @@ Das Nachmittagsbuffet des SWR Fernsehens bietet Wissenswertes aller Sparten. Mit
   <desc>SWR Aktuell informiert über die aktuelle Nachrichtenlage.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNg==/681a336f7c15fa6d77cb2250_1746547572970.jpg?w=640" />
  </programme>
- <programme start="20261214052000 +0100" stop="20261214053000 +0100" channel="SWRBadenWuerttemberg.de">
-  <title>Wintersonne über dem Schwarzwald</title>
-  <desc>Impressionen von einem sonnigen Wintertag in der tiefverschneiten Feldberg-Region des Hochschwarzwalds. Ein junges Paar bricht am Münsterplatz in Freiburg auf, um einen Skiausflug zu unternehmen und trifft dabei auf Schulkinder, die auf Skiern zur Storen-Schule fahren sowie auf Bergbäuerinnen und auf Bergbauern, die das Leben auf einem Schwarzwaldhof im Winter zeigen. Es ist Schwarzweiß-Film von 1947, der seinen Reiz aus der zeitlichen Distanz bezieht. Mit schönen Landschaftsaufnahmen.</desc>
- </programme>
  <programme start="20261214053000 +0100" stop="20261214054500 +0100" channel="SWRBadenWuerttemberg.de">
   <title>History for future</title>
   <sub-title>Kein Fast Fashion bei den Römern</sub-title>
@@ -25357,10 +25314,6 @@ Das Nachmittagsbuffet des SWR Fernsehens bietet Wissenswertes aller Sparten. Mit
   <title>SWR Aktuell Rheinland-Pfalz</title>
   <desc>SWR Aktuell informiert über die aktuelle Nachrichtenlage.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyNS0wNS0wNg==/681a336f7c15fa6d77cb2250_1746547572970.jpg?w=640" />
- </programme>
- <programme start="20261214052000 +0100" stop="20261214053000 +0100" channel="SWRRheinlandPfalz.de">
-  <title>Wintersonne über dem Schwarzwald</title>
-  <desc>Impressionen von einem sonnigen Wintertag in der tiefverschneiten Feldberg-Region des Hochschwarzwalds. Ein junges Paar bricht am Münsterplatz in Freiburg auf, um einen Skiausflug zu unternehmen und trifft dabei auf Schulkinder, die auf Skiern zur Storen-Schule fahren sowie auf Bergbäuerinnen und auf Bergbauern, die das Leben auf einem Schwarzwaldhof im Winter zeigen. Es ist Schwarzweiß-Film von 1947, der seinen Reiz aus der zeitlichen Distanz bezieht. Mit schönen Landschaftsaufnahmen.</desc>
  </programme>
  <programme start="20261214053000 +0100" stop="20261214054500 +0100" channel="SWRRheinlandPfalz.de">
   <title>History for future</title>
@@ -27054,15 +27007,6 @@ Der virtuose Gitarrist und ausdrucksstarke Sänger Torsten Goods verbindet techn
   <desc>Die Lokalzeit-Studios versorgen Sie mit Nachrichten und Berichten aus Ihrer Nähe und informieren Sie über alles, was Sie wissen wollen.</desc>
   <icon src="https://programm-api.ard.de/images/MjAyMy0wOS0yMg==/650d42c3d3d5140008460077_1695367875288.jpg?w=640" />
  </programme>
- <programme start="20261214051500 +0100" stop="20261214053000 +0100" channel="rbbBerlin.de">
-  <title>Guck mal Retro - Netz und Reuse</title>
-  <desc>Ein altes ehrliches Handwerk ist die Fischerei. Doch die Anzahl der Fischermeister ist überschaubar, nur noch wenige stellen im Jahr 1962 ihre Netze an Havel und Spree. Wie seit hunderten von Jahren bringen sie ihre zappelnde Ernte ein. Von außen betrachtet eine einzige Idylle, für die Fischer ein Knochenjob.
-Probleme nämlich gibt es zu Hauf. Zu warme Sommer oder zu eisige Winter, kalter Regen, Schadstoffe im Wasser, vermüllte oder verschlammte Gewässer, gerissene Netze, fehlender Nachwuchs der bereit wäre, die harte Arbeit der Alten weiterzuführen – alles der Gegenwart sehr ähnlich. 
-Von Hecht, Aal und Zander, Barsch, Schlei oder Karpfen allein können die Fischer schlecht leben, so dass es notwendig wird, auch auf Krebse zu gehen. Und das obwohl die Berliner Gewässer 1959 ertragreicher sind als beispielsweise der Bodensee. Damit das so bleibt wird mit dem Einsetzen von Jungfischen kräftig nachgeholfen. Und in der Lausitz kommen zum Wohlergehen der Peitzer Zuchtkarpfen sogar anderthalb Millionen Injektionen zum Einsatz.
-Seien Sie dabei wenn der Fischer Willi Hoffmann vor den Toren Berlins einen Riesenwels aus dem Krüpelsee zieht und ein altes Vorurteil besprochen wird, wonach Fischer und Seeleute oft Nichtschwimmer sind. In schwarz und in weiß.
-</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyNS0xMC0xNQ==/68ef938bb97133ebb853c7ad_1761646630641.jpg?w=640" />
- </programme>
  <programme start="20261214053000 +0100" stop="20261214060000 +0100" channel="rbbBerlin.de">
   <title>rbb UM6 - Das Ländermagazin</title>
   <sub-title>mit Sport</sub-title>
@@ -28054,15 +27998,6 @@ Mit 22 Jahren erhält John W. Müller die Diagnose Knochenkrebs. 14 Chemotherapi
   <desc>Nikolassee im Berliner Südwesten gehört zum Bezirk Steglitz-Zehlendorf. Der Grunewald grenzt an den Ortsteil mit seinen ruhigen Straßen und vielen Villen. Der Nikolassee und die Insel Schwanenwerder laden zum Spazieren ein. Zu Nikolassee gehören auch das Strandbad Wannsee, das Museumsdorf Düppel und die ehemalige Raststätte Dreilinden.</desc>
   <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:c8e858fb0cffb483/16x9?imwidth=1920&amp;ch=7ed79501c69350e2&amp;w=640" />
  </programme>
- <programme start="20261214051500 +0100" stop="20261214053000 +0100" channel="rbbBrandenburg.de">
-  <title>Guck mal Retro - Netz und Reuse</title>
-  <desc>Ein altes ehrliches Handwerk ist die Fischerei. Doch die Anzahl der Fischermeister ist überschaubar, nur noch wenige stellen im Jahr 1962 ihre Netze an Havel und Spree. Wie seit hunderten von Jahren bringen sie ihre zappelnde Ernte ein. Von außen betrachtet eine einzige Idylle, für die Fischer ein Knochenjob.
-Probleme nämlich gibt es zu Hauf. Zu warme Sommer oder zu eisige Winter, kalter Regen, Schadstoffe im Wasser, vermüllte oder verschlammte Gewässer, gerissene Netze, fehlender Nachwuchs der bereit wäre, die harte Arbeit der Alten weiterzuführen – alles der Gegenwart sehr ähnlich. 
-Von Hecht, Aal und Zander, Barsch, Schlei oder Karpfen allein können die Fischer schlecht leben, so dass es notwendig wird, auch auf Krebse zu gehen. Und das obwohl die Berliner Gewässer 1959 ertragreicher sind als beispielsweise der Bodensee. Damit das so bleibt wird mit dem Einsetzen von Jungfischen kräftig nachgeholfen. Und in der Lausitz kommen zum Wohlergehen der Peitzer Zuchtkarpfen sogar anderthalb Millionen Injektionen zum Einsatz.
-Seien Sie dabei wenn der Fischer Willi Hoffmann vor den Toren Berlins einen Riesenwels aus dem Krüpelsee zieht und ein altes Vorurteil besprochen wird, wonach Fischer und Seeleute oft Nichtschwimmer sind. In schwarz und in weiß.
-</desc>
-  <icon src="https://programm-api.ard.de/images/MjAyNS0xMC0xNQ==/68ef938bb97133ebb853c7ad_1761646630641.jpg?w=640" />
- </programme>
  <programme start="20261214053000 +0100" stop="20261214060000 +0100" channel="rbbBrandenburg.de">
   <title>rbb UM6 - Das Ländermagazin</title>
   <sub-title>mit Sport</sub-title>
@@ -29053,12 +28988,6 @@ Mit 22 Jahren erhält John W. Müller die Diagnose Knochenkrebs. 14 Chemotherapi
   <sub-title>Heute aus Berlin - Nikolassee</sub-title>
   <desc>Nikolassee im Berliner Südwesten gehört zum Bezirk Steglitz-Zehlendorf. Der Grunewald grenzt an den Ortsteil mit seinen ruhigen Straßen und vielen Villen. Der Nikolassee und die Insel Schwanenwerder laden zum Spazieren ein. Zu Nikolassee gehören auch das Strandbad Wannsee, das Museumsdorf Düppel und die ehemalige Raststätte Dreilinden.</desc>
   <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:c8e858fb0cffb483/16x9?imwidth=1920&amp;ch=7ed79501c69350e2&amp;w=640" />
- </programme>
- <programme start="20261214050200 +0100" stop="20261214053000 +0100" channel="tagesschau24.de">
-  <title>hessenschau</title>
-  <sub-title>Moderation: Kristin Gesang</sub-title>
-  <desc>Rheingaulinie fährt wieder / Mehr Energiesperren in Hessen / Weitergedreht: Demokratiezug fährt in Kassel öfter / Adventskalender: Im Satelliten-Kontrollzentrum / Schönblöd – der satirische Wochenrückblick</desc>
-  <icon src="https://api.ardmediathek.de/image-service/image-collections/urn:ard:image-collection:8759dc37226f3a18/16x9?imwidth=1920&amp;ch=6528da2451763e2e&amp;w=640" />
  </programme>
  <programme start="20261214053000 +0100" stop="20261214090000 +0100" channel="tagesschau24.de">
   <title>ARD-Morgenmagazin</title>
