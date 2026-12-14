@@ -1,18 +1,18 @@
 #EXTM3U
 # Lumi TV Pro – freie Sender. Offizielle, kostenlose Livestreams der Sender selbst.
-#EXTINF:-1 tvg-id="TV2000.it" tvg-chno="1" tvg-name="TV2000" group-title="Generalisti",TV2000
+#EXTINF:-1 tvg-id="TV2000.it" tvg-chno="1" tvg-name="TV2000" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/TV2000.it.png" group-title="Generalisti",TV2000
 https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
-#EXTINF:-1 tvg-id="Rai3TGRFriuliVeneziaGiulia.it" tvg-chno="2" tvg-name="Rai 3 TGR Friuli Venezia Giulia" group-title="Regionali",Rai 3 TGR Friuli Venezia Giulia
+#EXTINF:-1 tvg-id="Rai3TGRFriuliVeneziaGiulia.it" tvg-chno="2" tvg-name="Rai 3 TGR Friuli Venezia Giulia" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/Rai3TGRFriuliVeneziaGiulia.it.png" group-title="Regionali",Rai 3 TGR Friuli Venezia Giulia
 https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai3BISFJK.it" tvg-chno="3" tvg-name="Rai 3 BIS FJK" group-title="Regionali",Rai 3 BIS FJK
+#EXTINF:-1 tvg-id="Rai3BISFJK.it" tvg-chno="3" tvg-name="Rai 3 BIS FJK" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/Rai3BISFJK.it.png" group-title="Regionali",Rai 3 BIS FJK
 https://tgrfriulibis-live.akamaized.net/hls/live/2025579/tgrfriulibis/tgrfriulibis/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai3TGRBolzano.it" tvg-chno="4" tvg-name="Rai 3 TGR Bolzano" group-title="Regionali",Rai 3 TGR Bolzano
+#EXTINF:-1 tvg-id="Rai3TGRBolzano.it" tvg-chno="4" tvg-name="Rai 3 TGR Bolzano" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/Rai3TGRBolzano.it.png" group-title="Regionali",Rai 3 TGR Bolzano
 https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8
-#EXTINF:-1 tvg-id="Rai3TGRTrento.it" tvg-chno="5" tvg-name="Rai 3 TGR Trento" group-title="Regionali",Rai 3 TGR Trento
+#EXTINF:-1 tvg-id="Rai3TGRTrento.it" tvg-chno="5" tvg-name="Rai 3 TGR Trento" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/Rai3TGRTrento.it.png" group-title="Regionali",Rai 3 TGR Trento
 https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
-#EXTINF:-1 tvg-id="Teleromagna.it" tvg-chno="6" tvg-name="Teleromagna" group-title="Regionali",Teleromagna
+#EXTINF:-1 tvg-id="Teleromagna.it" tvg-chno="6" tvg-name="Teleromagna" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/Teleromagna.it.png" group-title="Regionali",Teleromagna
 https://livetr.teleromagna.it/teleromagna/live/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleMia.it" tvg-chno="7" tvg-name="TeleMia" group-title="Regionali",TeleMia
+#EXTINF:-1 tvg-id="TeleMia.it" tvg-chno="7" tvg-name="TeleMia" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/TeleMia.it.png" group-title="Regionali",TeleMia
 https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8
-#EXTINF:-1 tvg-id="SenatoTV.it" tvg-chno="8" tvg-name="Senato TV" group-title="Istituzionali",Senato TV
+#EXTINF:-1 tvg-id="SenatoTV.it" tvg-chno="8" tvg-name="Senato TV" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/SenatoTV.it.png" group-title="Istituzionali",Senato TV
 https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8

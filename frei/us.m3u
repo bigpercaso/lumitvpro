@@ -1,16 +1,16 @@
 #EXTM3U
 # Lumi TV Pro – freie Sender. Offizielle, kostenlose Livestreams der Sender selbst.
-#EXTINF:-1 tvg-id="CBSNews247.us" tvg-chno="1" tvg-name="CBS News 24/7" group-title="News",CBS News 24/7
+#EXTINF:-1 tvg-id="CBSNews247.us" tvg-chno="1" tvg-name="CBS News 24/7" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/CBSNews247.us.png" group-title="News",CBS News 24/7
 https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8
-#EXTINF:-1 tvg-id="ScrippsNews.us" tvg-chno="2" tvg-name="Scripps News" group-title="News",Scripps News
+#EXTINF:-1 tvg-id="ScrippsNews.us" tvg-chno="2" tvg-name="Scripps News" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/ScrippsNews.us.png" group-title="News",Scripps News
 https://content.uplynk.com/channel/4bb4901b934c4e029fd4c1abfc766c37.m3u8
-#EXTINF:-1 tvg-id="CBSNewsNewYork.us" tvg-chno="3" tvg-name="CBS News New York" group-title="Local News",CBS News New York
+#EXTINF:-1 tvg-id="CBSNewsNewYork.us" tvg-chno="3" tvg-name="CBS News New York" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/CBSNewsNewYork.us.png" group-title="Local News",CBS News New York
 https://newyo9h67ea3.airspace-cdn.cbsivideo.com/live/manifest.m3u8
-#EXTINF:-1 tvg-id="CBSNewsLosAngeles.us" tvg-chno="4" tvg-name="CBS News Los Angeles" group-title="Local News",CBS News Los Angeles
+#EXTINF:-1 tvg-id="CBSNewsLosAngeles.us" tvg-chno="4" tvg-name="CBS News Los Angeles" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/CBSNewsLosAngeles.us.png" group-title="Local News",CBS News Los Angeles
 https://losandd87138.airspace-cdn.cbsivideo.com/live/manifest.m3u8
-#EXTINF:-1 tvg-id="CBSNewsChicago.us" tvg-chno="5" tvg-name="CBS News Chicago" group-title="Local News",CBS News Chicago
+#EXTINF:-1 tvg-id="CBSNewsChicago.us" tvg-chno="5" tvg-name="CBS News Chicago" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/CBSNewsChicago.us.png" group-title="Local News",CBS News Chicago
 https://chicad94bd07.airspace-cdn.cbsivideo.com/live/manifest.m3u8
-#EXTINF:-1 tvg-id="BloombergTV.us" tvg-chno="6" tvg-name="Bloomberg TV" group-title="Business",Bloomberg TV
+#EXTINF:-1 tvg-id="BloombergTV.us" tvg-chno="6" tvg-name="Bloomberg TV" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/BloombergTV.us.png" group-title="Business",Bloomberg TV
 https://www.bloomberg.com/media-manifest/streams/us.m3u8
-#EXTINF:-1 tvg-id="PBSKids.us" tvg-chno="7" tvg-name="PBS Kids" group-title="Kids",PBS Kids
+#EXTINF:-1 tvg-id="PBSKids.us" tvg-chno="7" tvg-name="PBS Kids" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/PBSKids.us.png" group-title="Kids",PBS Kids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8

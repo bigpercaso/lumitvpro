@@ -1,32 +1,32 @@
 #EXTM3U
 # Lumi TV Pro – freie Sender. Offizielle, kostenlose Livestreams der Sender selbst.
-#EXTINF:-1 tvg-id="La1.es" tvg-chno="1" tvg-name="La 1" group-title="Generalistas",La 1
+#EXTINF:-1 tvg-id="La1.es" tvg-chno="1" tvg-name="La 1" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/La1.es.png" group-title="Generalistas",La 1
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
-#EXTINF:-1 tvg-id="La2.es" tvg-chno="2" tvg-name="La 2" group-title="Generalistas",La 2
+#EXTINF:-1 tvg-id="La2.es" tvg-chno="2" tvg-name="La 2" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/La2.es.png" group-title="Generalistas",La 2
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8
-#EXTINF:-1 tvg-id="24Horas.es" tvg-chno="3" tvg-name="24 Horas" group-title="Noticias",24 Horas
+#EXTINF:-1 tvg-id="24Horas.es" tvg-chno="3" tvg-name="24 Horas" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/24Horas.es.png" group-title="Noticias",24 Horas
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
-#EXTINF:-1 tvg-id="24HorasCatalunya.es" tvg-chno="4" tvg-name="24 Horas Catalunya" group-title="Noticias",24 Horas Catalunya
+#EXTINF:-1 tvg-id="24HorasCatalunya.es" tvg-chno="4" tvg-name="24 Horas Catalunya" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/24HorasCatalunya.es.png" group-title="Noticias",24 Horas Catalunya
 https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
-#EXTINF:-1 tvg-id="3CatInfo.es" tvg-chno="5" tvg-name="3CatInfo" group-title="Noticias",3CatInfo
+#EXTINF:-1 tvg-id="3CatInfo.es" tvg-chno="5" tvg-name="3CatInfo" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/3CatInfo.es.png" group-title="Noticias",3CatInfo
 https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8
-#EXTINF:-1 tvg-id="Teledeporte.es" tvg-chno="6" tvg-name="Teledeporte" group-title="Deportes",Teledeporte
+#EXTINF:-1 tvg-id="Teledeporte.es" tvg-chno="6" tvg-name="Teledeporte" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/Teledeporte.es.png" group-title="Deportes",Teledeporte
 https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
-#EXTINF:-1 tvg-id="Clan.es" tvg-chno="7" tvg-name="Clan" group-title="Infantil",Clan
+#EXTINF:-1 tvg-id="Clan.es" tvg-chno="7" tvg-name="Clan" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/Clan.es.png" group-title="Infantil",Clan
 https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8
-#EXTINF:-1 tvg-id="Telemadrid.es" tvg-chno="8" tvg-name="Telemadrid" group-title="Autonómicas",Telemadrid
+#EXTINF:-1 tvg-id="Telemadrid.es" tvg-chno="8" tvg-name="Telemadrid" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/Telemadrid.es.png" group-title="Autonómicas",Telemadrid
 https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8
-#EXTINF:-1 tvg-id="ETB1.es" tvg-chno="9" tvg-name="ETB 1" group-title="Autonómicas",ETB 1
+#EXTINF:-1 tvg-id="ETB1.es" tvg-chno="9" tvg-name="ETB 1" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/ETB1.es.png" group-title="Autonómicas",ETB 1
 https://cdn1.etbon.eus/etb1/index.m3u8
-#EXTINF:-1 tvg-id="ETB2.es" tvg-chno="10" tvg-name="ETB 2" group-title="Autonómicas",ETB 2
+#EXTINF:-1 tvg-id="ETB2.es" tvg-chno="10" tvg-name="ETB 2" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/ETB2.es.png" group-title="Autonómicas",ETB 2
 https://cdn1.etbon.eus/etb2/index.m3u8
-#EXTINF:-1 tvg-id="GaliciaTVEuropa.es" tvg-chno="11" tvg-name="Galicia TV Europa" group-title="Autonómicas",Galicia TV Europa
+#EXTINF:-1 tvg-id="GaliciaTVEuropa.es" tvg-chno="11" tvg-name="Galicia TV Europa" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/GaliciaTVEuropa.es.png" group-title="Autonómicas",Galicia TV Europa
 https://crtvg-europa.flumotion.cloud/playlist.m3u8
-#EXTINF:-1 tvg-id="TVG2.es" tvg-chno="12" tvg-name="TVG2" group-title="Autonómicas",TVG2
+#EXTINF:-1 tvg-id="TVG2.es" tvg-chno="12" tvg-name="TVG2" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/TVG2.es.png" group-title="Autonómicas",TVG2
 https://crtvg-tvg2.flumotion.cloud/playlist.m3u8
-#EXTINF:-1 tvg-id="TelevisionCanaria.es" tvg-chno="13" tvg-name="Televisión Canaria" group-title="Autonómicas",Televisión Canaria
+#EXTINF:-1 tvg-id="TelevisionCanaria.es" tvg-chno="13" tvg-name="Televisión Canaria" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/TelevisionCanaria.es.png" group-title="Autonómicas",Televisión Canaria
 https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="3CatCameresdeltemps.es" tvg-chno="14" tvg-name="3Cat Càmeres del temps" group-title="Autonómicas",3Cat Càmeres del temps
+#EXTINF:-1 tvg-id="3CatCameresdeltemps.es" tvg-chno="14" tvg-name="3Cat Càmeres del temps" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/3CatCameresdeltemps.es.png" group-title="Autonómicas",3Cat Càmeres del temps
 https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
-#EXTINF:-1 tvg-id="CanalParlamento.es" tvg-chno="15" tvg-name="Canal Parlamento" group-title="Institucional",Canal Parlamento
+#EXTINF:-1 tvg-id="CanalParlamento.es" tvg-chno="15" tvg-name="Canal Parlamento" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/CanalParlamento.es.png" group-title="Institucional",Canal Parlamento
 https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8

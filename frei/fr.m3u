@@ -1,12 +1,12 @@
 #EXTM3U
 # Lumi TV Pro – freie Sender. Offizielle, kostenlose Livestreams der Sender selbst.
-#EXTINF:-1 tvg-id="France24.fr" tvg-chno="1" tvg-name="France 24" group-title="Information",France 24
+#EXTINF:-1 tvg-id="France24.fr" tvg-chno="1" tvg-name="France 24" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/France24.fr.png" group-title="Information",France 24
 https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="France24English.fr" tvg-chno="2" tvg-name="France 24 English" group-title="Information",France 24 English
+#EXTINF:-1 tvg-id="France24English.fr" tvg-chno="2" tvg-name="France 24 English" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/France24English.fr.png" group-title="Information",France 24 English
 https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="TV5MondeInfo.fr" tvg-chno="3" tvg-name="TV5MONDE Info" group-title="Information",TV5MONDE Info
+#EXTINF:-1 tvg-id="TV5MondeInfo.fr" tvg-chno="3" tvg-name="TV5MONDE Info" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/TV5MondeInfo.fr.png" group-title="Information",TV5MONDE Info
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8
-#EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-chno="4" tvg-name="TV5MONDE Europe" group-title="Généralistes",TV5MONDE Europe
+#EXTINF:-1 tvg-id="TV5MondeEurope.fr" tvg-chno="4" tvg-name="TV5MONDE Europe" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/TV5MondeEurope.fr.png" group-title="Généralistes",TV5MONDE Europe
 https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/index.m3u8
-#EXTINF:-1 tvg-id="ARTE.fr" tvg-chno="5" tvg-name="ARTE" group-title="Culture",ARTE
+#EXTINF:-1 tvg-id="ARTE.fr" tvg-chno="5" tvg-name="ARTE" tvg-logo="https://bigpercaso.github.io/lumitvpro/frei/logo/ARTE.fr.png" group-title="Culture",ARTE
 https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8
